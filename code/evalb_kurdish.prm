@@ -1,0 +1,25 @@
+##------------------------------------------##
+## Parameter file for EVALB, Central Kurdish ##
+##------------------------------------------##
+## Same settings as COLLINS.prm of the EVALB distribution, except for the tags that are deleted: the punctuation tags
+## of this treebank instead of those of the Penn Treebank, and no equivalence between ADVP and PRT.
+DEBUG 0
+MAX_ERROR 10
+CUTOFF_LEN 1000
+LABELED 1
+DELETE_LABEL TOP
+DELETE_LABEL ROOT
+DELETE_LABEL SENT
+DELETE_LABEL COMMA
+DELETE_LABEL COMA
+DELETE_LABEL PUNC
+DELETE_LABEL SYM
+DELETE_LABEL CLBR
+DELETE_LABEL OPBR
+DELETE_LABEL_FOR_LENGTH SENT
+DELETE_LABEL_FOR_LENGTH COMMA
+DELETE_LABEL_FOR_LENGTH COMA
+DELETE_LABEL_FOR_LENGTH PUNC
+DELETE_LABEL_FOR_LENGTH SYM
+DELETE_LABEL_FOR_LENGTH CLBR
+DELETE_LABEL_FOR_LENGTH OPBR

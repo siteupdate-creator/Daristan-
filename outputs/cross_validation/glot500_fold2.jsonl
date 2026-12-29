@@ -1,0 +1,600 @@
+{"id": 3, "prediction": "(S (NP-SUB (NN-DE کارگوزارەکە)) (VP (ADVP (RB لەنێو) (NP-D (NN-DE خانووەکە))) (VP (VBI-PRPB کاردەکات))) (SENT .))"}
+{"id": 4, "prediction": "(S (NP-SUB (NP-D (NN-DE وەستاکە))) (VP (ADVP (RB لەبن) (NP-D (NN-DE سێبەرەکە))) (VP (VBI دانیشتووە))) (SENT .))"}
+{"id": 12, "prediction": "(S (NP-SUB (NNP دلێر)) (VP (VBI مرد)) (SENT .))"}
+{"id": 17, "prediction": "(S (NP (CNUM دوو) (AVP (JJ خۆشەویستەکە))) (VP (NP (NN-PRPB زەواجیان)) (VP (VBT کرد))) (SENT .))"}
+{"id": 18, "prediction": "(S (NP-SUB (CNUM سێ) (NN-DE زاناکە)) (VP (NP-D (NN-DE-PRPB پرۆژەکەیان)) (VBT پێشکەشکرد)) (SENT .))"}
+{"id": 19, "prediction": "(S (NP (CNUM دوو) (NN-DE براکە)) (VP (NP (NN-INDE-PRPB ماڵێکیان)) (VBT کڕی)) (SENT .))"}
+{"id": 34, "prediction": "(S (NP (NN پڵنگ)) (VP (NP (NN-INDE ئاژەڵێکی)) (VP (JJ-VBE گۆشتخۆرە))) (SENT .))"}
+{"id": 35, "prediction": "(S (NP (NN سەگ)) (VP (NP (NN-INDE ئاژەڵێکی)) (VP (JJ-VBE بەوەفایە))) (SENT .))"}
+{"id": 37, "prediction": "(S (NP (NN فیل)) (VP (NP (NN-INDE ئاژەڵێکی)) (VP (JJ-VBE گەورەیە))) (SENT .))"}
+{"id": 47, "prediction": "(S (NP (PRPS من)) (VP (NP (NN-PRPB کەلوپەلەم)) (VP (PP (IN بۆ) (NN-DE کارەباچیەکە)) (VBT برد))) (SENT .))"}
+{"id": 49, "prediction": "(S (NP (PRPS ئەو)) (VP (NP (NN-PRPB سەرینی)) (VP (PP (IN بۆ) (PRPS من)) (VBT هێنا))) (SENT .))"}
+{"id": 59, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-INDE-PRPB کتێبێکم)) (VP (PP (IN بۆ) (PRPD ڕۆژین)) (VBT هێنا))) (SENT .))"}
+{"id": 67, "prediction": "(S (NP (CNUM دوو) (NN-DE جوتیارەکە)) (VP (NP-D (NN-DE-PRPB داربەڕووەکەیان)) (VP (VBT بڕی))) (SENT .))"}
+{"id": 79, "prediction": "(S (NP-SUB (NNP شیلان)) (VP (VP (VBI چوو)) (PP (IN بۆ) (NN زانکۆ))) (SENT .))"}
+{"id": 85, "prediction": "(S (NP-SUB (PRPS تۆ)) (VP (VBI-PRPB هاتی)) (SENT .))"}
+{"id": 93, "prediction": "(S (NP-SUB (NP-D (NN-INDE دارێکی)) (AVP (JJ گەورە))) (VP (PP (IN لە) (NN-DE گردەکە)) (VP (VBI ڕواوە))) (SENT .))"}
+{"id": 97, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-INDE ئاوێکی) (NP (JJ-PRPB ساردم))) (VP (IN بۆ) (VBT بێنە))) (SENT .))"}
+{"id": 102, "prediction": "(S (NP-SUB (NN ئاوی) (NP-D (NN-DE زەریاکە))) (VP (ADVP (RB زۆر)) (VP (JJ-VBE سوێرە))) (SENT .))"}
+{"id": 103, "prediction": "(S (NP-SUB (NN هەوای) (NN-DE شارەکە)) (VP (ADVP (RB زۆر)) (VP (JJ-VBE پیسە))) (SENT .))"}
+{"id": 104, "prediction": "(S (NP-SUB (NN-TA ئاوی) (NP-D (NN-DE کانیاوەکە))) (VP (ADVP (RB زۆر)) (VP (JJ-VBE سازگارە))) (SENT .))"}
+{"id": 117, "prediction": "(S (NP-SUB (NP-D (PRPM ئەم) (NN-DE پیاوە)) (AVP (JJ قەشەنگە))) (VP (NN-VBE وەرزشوانە)) (SENT .))"}
+{"id": 124, "prediction": "(S (NP-SUB (PRPM ئەو) (NN-DE پیاوە)) (VP (JJ-VBE مامە)) (SENT .))"}
+{"id": 128, "prediction": "(S (NP-SUB (CNUM یەک) (NN کەس)) (VP (RB لێرە) (VBE بوو)) (SENT .))"}
+{"id": 134, "prediction": "(S (NP-EMP (EMP )) (VP (NP (JJ کەمێک) (NN-PRPB گۆشتم)) (VP (IN بۆ) (VBT بهێنە))) (SENT .))"}
+{"id": 138, "prediction": "(S (NP-EMP (EMP )) (VP (NP (PRPD-PRPB هەندێکم)) (VP (IN بۆ) (VP (VBT-PRPB بهێنە)))) (SENT .))"}
+{"id": 139, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-INDE-PRPB کەمێکم)) (VP (IN بۆ) (VBT هێنا))) (SENT .))"}
+{"id": 140, "prediction": "(S (NP-SUB (RB-PRPB قیچەکم)) (VP (IN بۆ) (VBT برد)) (SENT .))"}
+{"id": 143, "prediction": "(S (NP-SUB (NN-DE پرتەقاڵەکە)) (VP (AVP (JJ کەمێک)) (VP (AVP (JJ ترش)) (VBE بوو))) (SENT .))"}
+{"id": 149, "prediction": "(S (NP-SUB (PRPS من)) (VP (ADVP (RB لەژێر) (NP-D (NN-DE دارەکە))) (VP (VBI-PRPB دانیشتبووم))) (SENT .))"}
+{"id": 151, "prediction": "(S (NP-SUB (NN-PRPB برام)) (VP (NN-VBE مامۆستایە)) (SENT .))"}
+{"id": 163, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN هەڵوژەی) (NP (JJ-PRPB ترشم))) (VBT خواردووە)) (SENT .))"}
+{"id": 167, "prediction": "(S (NP-SUB (NN-TA ئاوی) (JJ گەرم)) (VP (NP (NN دەست)) (VP (VBT-PRPB دەسوتێنێت))) (SENT .))"}
+{"id": 176, "prediction": "(S (NP-SUB (NNP دیندار)) (VP (JJ-VBE زیرەکە)) (SENT .))"}
+{"id": 177, "prediction": "(S (NP-SUB (NNP ئاڵان)) (VP (NN-VBE دکتۆرە)) (SENT .))"}
+{"id": 179, "prediction": "(S (NP-SUB (PRPS ئەو)) (VP (NN-VBE دوکاندارە)) (SENT .))"}
+{"id": 182, "prediction": "(S (NP-SUB (PRPS ئێوە)) (VP (JJ-VBE تەمبەڵن)) (SENT .))"}
+{"id": 188, "prediction": "(S (NP-SUB (PRPS ئەو)) (VP (ADVP (RB بەپەلە)) (VP (VBI هات))) (SENT .))"}
+{"id": 193, "prediction": "(S (NP-SUB (NN-DE کورەکە)) (VP (ADVP (RB بەیەکەم)) (VP (VBI دەرچوو))) (SENT .))"}
+{"id": 197, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-DE-PB کراسەکەم)) (VP (PP (IN لە) (NNP ئازاد)) (VBT کڕی))) (SENT .))"}
+{"id": 198, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PLPB کەلوپەلەکانم)) (VP (PP (IN لە) (RB دەرەوە)) (VBT هێنا))) (SENT .))"}
+{"id": 199, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-DE-PB مۆبایلەکەم)) (VP (PP (IN لە) (NN بازار)) (VBT فرۆشت))) (SENT .))"}
+{"id": 200, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB جانتاکەم)) (VP (PP (IN لە) (NN-PX تەکسیدا)) (VBT ونکرد))) (SENT .))"}
+{"id": 204, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-PRPB زانکۆمان)) (VP (PP (IN لە) (RB نزیک)) (VP (NN-VBE بازارە)))) (SENT .))"}
+{"id": 206, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-PRPB خانوومان)) (VP (PP (IN لە) (RB دەرەوەی)) (VBE شارە))) (SENT .))"}
+{"id": 210, "prediction": "(S (NP-SUB (NN-DE کتێبخانەکە)) (VP (PP (IN لە) (RB بەردەم)) (VP (NP (NN باخی)) (VP (JJ-VBE گەورەیە)))) (SENT .))"}
+{"id": 212, "prediction": "(S (NP-SUB (NN-DE کارگەکە)) (VP (PP (IN لە) (RB خوار)) (VP (NN زانکۆی) (VP (NN-VBE سۆرانە)))) (SENT .))"}
+{"id": 213, "prediction": "(S (NP-SUB (NN-DE خواردنگەکە)) (VP (PP (IN لە) (RB تەنیشت)) (VP (NN ماڵی) (VP (NN-VBE کاروانە)))) (SENT .))"}
+{"id": 214, "prediction": "(S (NP-SUB (NN میوانخانە)) (VP (PP (IN لە) (NNP رۆژئاوای)) (VP (NN گردی) (VP (NNP-VBE هەڵەبجەیە)))) (SENT .))"}
+{"id": 216, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-DE-PB سەیارەکەم)) (VP (PP (IN بە) (NP (NN-INDE کوڕێکی) (JJ گەنج))) (VBT فرۆشت))) (SENT .))"}
+{"id": 218, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-DE-PB خانووەکەم)) (VP (PP (IN بە) (NP (NN-INDE ئۆتۆمبێڵێکی) (JJ جوان))) (VBT گۆڕی))) (SENT .))"}
+{"id": 224, "prediction": "(S (NP-SUB (PRPS من)) (VP (PP (IN لە) (NNP بۆکانەوە)) (VP (VBI-PRPB گەڕامەوە))) (SENT .))"}
+{"id": 229, "prediction": "(S (NP-SUB (NNP هەڤاڵ)) (VP (PP (ADVP (RB بەیانی) (RB زوو)) (PP (IN لە) (NN کتێبخانە))) (VP (NP (NN-PRPB پەرتووکی)) (VP (PP (IN بۆ) (NN-DE مامۆستاکە)) (VBT هێنا)))) (SENT .))"}
+{"id": 263, "prediction": "(S (NP-SUB (NN-DE-PL پێشمەرگەکان)) (VP (PP (IN وەک) (NN شێر)) (VP (NP (RB بەسەر) (NN-PX دوژمندا)) (VP (VBI-PRPB سەرکەوتن)))) (SENT .))"}
+{"id": 267, "prediction": "(S (NP-SUB (PRPR خۆم)) (VP (ADVP (RB سبەی)) (VP (VBI-PRPB دێم))) (SENT .))"}
+{"id": 276, "prediction": "(S (NP-SUB (NNP سازگار)) (VP (AVP (RB زۆر) (RB درەنگ)) (VP (VBI رۆیشت))) (SENT .))"}
+{"id": 281, "prediction": "(S (NP-SUB (NN ڕاوێژ)) (VP (ADVP (RB زووتر)) (VP (VBI رۆیشت))) (SENT .))"}
+{"id": 284, "prediction": "(S (NP-SUB (NN ڕەوەند)) (VP (ADVP (RB کەمتر)) (VP (VBI-PRPB دەڕوات))) (SENT .))"}
+{"id": 289, "prediction": "(S (NP-SUB (NNP خەڵات)) (VP (PP (IN بە) (NP (ADVP (RB جوانترین)) (NN شێوە))) (VP (NP (NN-DE-PRPB سفرەکەی)) (VBT ڕازاندەوە))) (SENT .))"}
+{"id": 292, "prediction": "(S (NP-SUB (NN-DE شیرەکە)) (VP (VBI هەڵچوو)) (SENT .))"}
+{"id": 297, "prediction": "(S (NP-EMP (EMP )) (VP (ADVP (RB هەرگیز)) (VP (PP (IN لە) (NN بازار)) (VP (NP (NN-PRPB نانم)) (VBT نەخواردووە)))) (SENT .))"}
+{"id": 298, "prediction": "(S (NP (NN-DE دیوارەکە)) (VP (NP (NN-DE-PB سەگەکەی)) (VP (VBT ڕاونا))) (SENT .))"}
+{"id": 302, "prediction": "(S (NP-SUB (NP-SUB (PRPM ئەوە)) (NP-D (NN-DE کچە))) (VP (NN-VBE جوانەکەیە)) (SENT .))"}
+{"id": 303, "prediction": "(S (NP-EMP (EMP )) (VP (VP (VBT-PRPB دەیانێرم)) (PP (IN بۆ) (NN بازار))) (SENT .))"}
+{"id": 304, "prediction": "(S (NP-SUB (PRPS ئێمە)) (VP (VBT-PRPB سورمانکردنەوە)) (SENT .))"}
+{"id": 311, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB نامەکەم)) (VBT دڕاند))) (SL-CC (CC و) (SL (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB نامەکەم)) (VP (VBT سوتاند))))) (SENT .)))"}
+{"id": 313, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NP-D (NN-INDE کورسییەک)) (CC و) (NP (NN-INDE-PRPB مێزێکم))) (VBT کڕی)) (SENT .))"}
+{"id": 316, "prediction": "(S (NP-SUB (NP-D (NN-INDE مزگەوتێکی)) (NP (NN-TA شاری) (NNP هەولێر))) (VP (VBT نۆژەنکرایەوە)) (SENT .))"}
+{"id": 320, "prediction": "(S (VP (NP-SUB (NN نێرگز)) (VP (PP (IN بە) (NN دەست)) (VP (NP (NN-DE-PB نانەکەی)) (VP (VBT-PRPB دەخوات))))) (SENT .))"}
+{"id": 325, "prediction": "(S (NP-SUB (PRPS من)) (VP (NP (NN-DE-PB کۆترەکەم)) (VP (PP (IN لە) (NN-DE منداڵەکە)) (VBT سەند))) (SENT .))"}
+{"id": 328, "prediction": "(S (NP-SUB (PRPS من)) (VP (NP (NN-DE-PLPB بارەکانم)) (VP (PP (IN بە) (NP-D (NN-DE-PL کرێکارەکان))) (VBT داگرت))) (SENT .))"}
+{"id": 334, "prediction": "(S (Sc (SR (NP-SUB (NNP کارۆخ)) (VP (VBT-PRPB دەیەوێت)) (COMMA ،)) (SL (NP-SUB (PRPS ئەو)) (VP (NP (PRPR-PRPB خۆی)) (VP (NP-D (NN-DE کارەکە)) (VP (VBT-PRPB تەواوبکات))))) (SENT .)))"}
+{"id": 342, "prediction": "(S (Sc (SR (NP-SUB (PRPS ئێمە)) (VP (VBI-PRPB دانیشتبووین)) (COMMA ،)) (SL-CC (CC بەڵام) (SL (NP-SUB (PRPS ئەوان)) (VP (VBI-PRPB یاریاندەکرد)))) (SENT .)))"}
+{"id": 345, "prediction": "(S (NP-EMP (EMP )) (VP (VBI کەوتەخوارەوە)) (SENT ؟))"}
+{"id": 349, "prediction": "(S (NP-SUB (NNP ئەحمەد)) (VP (AVP (JJ چۆن)) (VP (NP-D (NN-INDE پیاوێک)) (VBE بوو))) (SENT !))"}
+{"id": 356, "prediction": "(S (NP-SUB (NN باران)) (VP (ADVP (RB گەلێک) (RB بەخوڕ)) (VP (VBI-PRPB دەبارێت))) (SENT .))"}
+{"id": 372, "prediction": "(S (NP-SUB (NN-TA برای) (PRPS تۆ)) (VP (NP-D (NN-INDE چیرۆکێكی)) (VP (VBT نوسیوە))) (SENT .))"}
+{"id": 381, "prediction": "(S (Sc (SR (NP-SUB (PRPS ئەو)) (VP (NP (PRPS-PRPB منی)) (VBT بینی))) (SL-CC (CC و) (SL (NP-EMP (EMP )) (VP (NP (NN-PRPB سڵاوی)) (VP (VBT-PRPB لێنەکردم))))) (SENT .)))"}
+{"id": 383, "prediction": "(S (NP-EMP (EMP )) (VP (NP (IN-PRPB بۆم)) (VP (VBT-PRPB بخوێنەروە))) (SENT .))"}
+{"id": 389, "prediction": "(S (NP-SUB (CNUM بیست) (NN خوێندکار)) (VP (IN لە) (VP (NN-DE-VBE پۆلەکەدان))) (SENT .))"}
+{"id": 392, "prediction": "(S (NP-SUB (CNUM بیستوچوار) (NN قوتابی)) (VP (IN لە) (VP (NN-DE-VBE پۆلەکەدان))) (SENT .))"}
+{"id": 394, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NP (CNUM بیستوئەوەندە) (NN ساڵە)) (NP (PRPR-PRPB تۆم))) (VP (VBT نەبینیوە))) (SENT .))"}
+{"id": 395, "prediction": "(S (NP-SUB (NNP بێکەس)) (VP (NP-D (NN-INDE شاعێرێکی)) (VP (JJ-VBE بەناوبانگە))) (SENT .))"}
+{"id": 397, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NP-D (NN-DE-PL بییە)) (JJ سەوزەکان)) (VP (VBT-PRPB مەبرنەوە))) (SENT .))"}
+{"id": 404, "prediction": "(S (NP-EMP (EMP )) (VP (PP (IN بە) (NP (INF ماندووبوونی) (PRPR-PRPB خۆم))) (VP (VBI-PRPB دەرچووم))) (SENT .))"}
+{"id": 408, "prediction": "(S (NP-EMP (EMP )) (VP (RB بەجوانی) (VP (VBT-PRPB وەڵامبدەرەوە))) (SENT .))"}
+{"id": 409, "prediction": "(S (NP-SUB (NNP بەختیار)) (VP (NN-TA قوتابیی) (VP (AVP (JJR هەرە) (JJ زیرەکی)) (VP (JJD ئەم) (NN-VBE قوتابخانەیە)))) (SENT .))"}
+{"id": 410, "prediction": "(S (NP-EMP (EMP )) (VP (ADVP (RB بەخۆشی)) (VP (VBI-PRPB بژی))) (SENT .))"}
+{"id": 413, "prediction": "(S (NP-SUB (NN بەرخ) (CC و) (NN کاریلە)) (VP (NP (NN-PRPB دەمیان)) (VP (PP (IN لە) (NP (NN-TA گیای) (NN بەهار))) (VBI نابوو))) (SENT .))"}
+{"id": 418, "prediction": "(S (NP-SUB (NN بەفر)) (VP (PP (IN لە) (NNP کوردستان)) (VP (VBI-PRPB دەبارێت))) (SENT .))"}
+{"id": 420, "prediction": "(S (NP-SUB (NN بەفری) (NP-D (NN-DE-PL شاخەکان))) (VP (PP (IN لە) (NN-PX بەهاردا)) (VP (VBI-PRPB دەتوێتەوە))) (SENT .))"}
+{"id": 421, "prediction": "(S (NP-SUB (NNP بەناز)) (VP (ADVP (RB زۆر)) (VP (ADVP (RB خێرا)) (VP (VBI ڕۆیشت)))) (SENT .))"}
+{"id": 433, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-PRPB پارەم)) (VP (VBT هەبوو))) (SENT .))"}
+{"id": 435, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-PRPB پارەم)) (VBT هەیە)) (SENT .))"}
+{"id": 437, "prediction": "(S (NP-SUB (NN پاکوخاوێنی) (NN نەخۆشی)) (VP (VBT-PRPB بڵاوناکاتەوە)) (SENT .))"}
+{"id": 438, "prediction": "(S (NP-SUB (NN-DE پانتۆلەکە)) (VP (PP (IN بۆ) (NN ژیلە)) (VP (VBE-PRPB دەبێت))) (SENT .))"}
+{"id": 439, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB پرتەقاڵەکەم)) (VP (VP (IN بۆ) (VP (VBT-PRPB هەڵبگرە))) (SP (CC یان) (VP (NN-INDE-VBE هەرمێکە))))) (SENT .))"}
+{"id": 459, "prediction": "(S (NP-EMP (EMP )) (VP (ADVP (RB پێرێ)) (VP (VP (VBI-PRPB چووم)) (PP (IN بۆ) (NNP کەرکوک)))) (SENT .))"}
+{"id": 464, "prediction": "(S (NP-SUB (NN-DE-PL پێشمەرگەکان)) (VP (ADVP (RB پۆل پۆل)) (VP (NP (RB لەژێر) (NN-PX باراندا)) (VP (ADVP (RB بەدڵسۆزی)) (VP (VBT-PRPB مەشقیاندەکرد))))) (SENT .))"}
+{"id": 471, "prediction": "(S (SR (NP-EMP (EMP )) (VP (VBT-PRPB پێموایە))) (SL (NP-SUB (ADVP (RB ئەمساڵ)) (NP (PRPD-PRPB هەمووتان))) (VP (VBI-PRPB دەردەچن))) (SENT .))"}
+{"id": 474, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NP-D (NN-DE پێنووسە)) (JJ-PRPB سەوزەکەتم)) (VBT برد)) (SENT .))"}
+{"id": 476, "prediction": "(S (NP-EMP (EMP )) (VP (VBT-PRPB پێیانبگەن)) (SENT .))"}
+{"id": 480, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE پەخشانەکە)) (VP (VBT-PRPB بخوێنەوە))) (SENT .))"}
+{"id": 481, "prediction": "(S (NP-SUB (NN-TA پەرلەمانی) (NNP کوردستان)) (VP (VBT-PRPB بپارێزن)) (SENT .))"}
+{"id": 488, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-DE-PL تابلۆکانی) (NP-D (NN-DE-PRPB ژوورەکەم))) (VP (VBT هەڵواسیوەتەوە))) (SENT .))"}
+{"id": 492, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB تاقیکردنەوەکەم)) (VP (PP (IN لە) (NP (NN-TA تاقیگەی) (NP-D (NN-DE ئەمانەدا)))) (VBT ئەنجامدا))) (SENT .))"}
+{"id": 522, "prediction": "(S (SR (NP-EMP (EMP )) (VP (ADVP (RB جاران)) (VP (NP (AVP (JJ هەموو)) (NP (NN-PRPB بەخیلییان))) (VP (PP (IN بە) (NN مامۆستا)) (VBT دەبرد)))) (COMMA ،)) (SL-CC (CC بەڵام) (SL (NP-SUB (ADVP (RB ئێستا)) (NP (PRPD کەس))) (VP (NP (NN-PRPB بەخیلییان)) (VP (VBT-PRPB پێنابات))))) (SENT .))"}
+{"id": 528, "prediction": "(S (NP-SUB (NNP جوان)) (VP (NP (NP-D (NN-DE-PL شیعرەکانی)) (NP (PRPS-PRPB ئەمانەی))) (VBT خوێندەوە)) (SENT .))"}
+{"id": 531, "prediction": "(S (Sc (SR (NP-SUB (NN-PL جوتیاران)) (VP (NP (NN-PL داربەڕووان)) (VP (VBT-PRPB ناچێنن))) (COMMA ،)) (SL-CC (CC چونکە) (SL (NP (PRPR-PRPB خۆیان)) (VP (PP (IN لە) (NN-PL دارستانان)) (VP (JJ-VBE شیندەبن))))) (SENT .)))"}
+{"id": 536, "prediction": "(S (NP-SUB (NN-DE جوتیارەکە)) (VP (NP (NN تەماشای) (NP (PRPS-PRPB ئێمەی))) (VBT دەکرد)) (SENT .))"}
+{"id": 537, "prediction": "(S (NP-SUB (NN جۆ)) (VP (PP (IN لە) (NN گەنم)) (VP (JJ-VBE هەرزانترە))) (SENT .))"}
+{"id": 544, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-PRPB چاوم)) (VP (PP (IN بە) (NN-DE پیاوەکە)) (VBI کەوت))) (SENT .))"}
+{"id": 555, "prediction": "(S (NP-EMP (EMP )) (VP (NP (CNUM هەشت) (NP (NN-PRPB پێنوسم))) (VBT وەرگرت)) (SENT .))"}
+{"id": 559, "prediction": "(S (VP (NP-SUB (NN-TA چیرۆکی) (PRPT کێ)) (VP (VBI خوێنرایەوه))) (SENT ؟))"}
+{"id": 565, "prediction": "(S (NP-EMP (EMP )) (VP (NP (AVP (JJ چەند)) (NP (NP-D (NN-INDE جوتیارێکی)) (AVP (JJ-PRPB چالاکمان)))) (VBT هەیە)) (SENT .))"}
+{"id": 587, "prediction": "(S (Sc (SR (NP-SUB (NN-DE خوێندکارەکە)) (VP (CNUM یەکەم) (VP (VBE-PRPB دەبێت))) (COMMA ،)) (SL-CC (CC چونکە) (SL (NP-EMP (EMP )) (VP (ADVP (RB زۆر)) (VP (VBT-PRPB کۆششدەکات))))) (SENT .)))"}
+{"id": 606, "prediction": "(S (NP-SUB (NN خەڵک)) (VP (PP (IN لە) (NP (NP-D (NN-DE-PL گوندەکانی)) (NP (NN-DE-PX دەوروبەریش)))) (VP (NP (NN-PRPB ڕوویان)) (VP (PP (IN لە) (NP (AVP (JJD ئەو)) (NN-DE سەیرانگایە))) (VBT کرد)))) (SENT .))"}
+{"id": 609, "prediction": "(S (NP-SUB (NN دار)) (VP (PP (IN بە) (NN گەورەیی)) (VP (VBI-PRPB ناچەمێتەوە))) (SENT .))"}
+{"id": 610, "prediction": "(S (NP-SUB (NNP دارگوێز)) (VP (PP (IN لە) (NNP کورستان)) (VP (VBI-PRPB دەڕوێت))) (SENT .))"}
+{"id": 611, "prediction": "(S (NP-SUB (NNP دارا)) (VP (NP (NN خشت)) (VP (VBT-PRPB دەبڕێت))) (SENT .))"}
+{"id": 615, "prediction": "(S (NP-SUB (NN-DE داڕشتنەکە)) (VP (ADVP (RB جوان)) (VP (VBT نووسرا))) (SENT .))"}
+{"id": 620, "prediction": "(S (NP-SUB (NN-TA سامانی) (NN ئاژەڵ)) (VP (PP (IN لەگەڵ) (NP (NN-TA سامانی) (NP-C (NP (NN کشتوکاڵ)) (CC و) (NP (INF چاندن))))) (COMMA ،) (VP (NP (NN-TA بەردی) (NP (NN-TA بناغەی) (NP (NN-TA ئابووریی) (NN وڵات)))) (VP (PP (IN لە) (NNP-PX کوردستاندا)) (VP (VBT-PRPB پێکدەهێنن))))) (SENT .))"}
+{"id": 623, "prediction": "(S (NP-SUB (NNP سۆما)) (VP (NP (NN گوڵەباخ)) (VP (VBT ئاودەدات))) (SENT .))"}
+{"id": 630, "prediction": "(S (NP-SUB (NN-TA سێوی) (AVP (JJ باش))) (VP (VBT-PRPB بکڕە)) (SENT .))"}
+{"id": 634, "prediction": "(S (NP-SUB (NP (CNUM سەد) (NN پارچە)) (NN زەوی)) (VP (PP (IN بە) (NP (ADVP (RB سەر)) (NN-PX مامۆستایاندا))) (VBT دابەشکرا)) (SENT .))"}
+{"id": 635, "prediction": "(S (NP-SUB (CNUM سەد) (NN فەرمانبەر)) (VP (NP (NN خانەنشین)) (VBE-PRPB بوون)) (SENT .))"}
+{"id": 645, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NP-D (NN-DE شاتووە)) (JJ-PRPB سوورەکەم)) (VBT خوارد)) (SENT .))"}
+{"id": 649, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NP (NN شاری)) (AVP (JJ زۆر) (JJ-PRPB گەورەم))) (VBT بینی)) (SENT .))"}
+{"id": 654, "prediction": "(S (NP-SUB (NNP شایی) (CC و) (NNP گۆڤەند)) (VP (VBT دەستیپێکرد)) (SENT .))"}
+{"id": 657, "prediction": "(S (NP-SUB (NNP شنۆ)) (VP (PP (IN لە) (INF خوێندن)) (VP (VBI-PRPB دواناکەوێت))) (SENT .))"}
+{"id": 661, "prediction": "(S (NP-SUB (NNP شێرۆ)) (VP (PP (IN لە) (NN-PL میرانی)) (VP (AVP (JJR بچووکتر)) (VBE بوو))) (SENT .))"}
+{"id": 671, "prediction": "(S (NP-SUB (NP (CNUM شەش) (NN مانگە)) (NN-DE باخەکە)) (VP (VBT-PRPB ئاو دەدرێ)) (SENT .))"}
+{"id": 674, "prediction": "(S (NP-SUB (NN شەوی) (NN زستان)) (VP (VP (NP (AVP (JJS ناخۆشترین)) (NP (NN کات))) (VBE بوو)) (NP (RB لەلای) (NP (AVP (JJD ئەم)) (NP (NP-D (NN-DE دایکە)) (AVP (JJ هەژارە)))))) (SENT .))"}
+{"id": 686, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB قاوەکە)) (VP (ADVP (RB بە) (RB گەرمی)) (VP (VBT-PRPB بخۆ)))) (SENT .))"}
+{"id": 691, "prediction": "(S (NP-SUB (NN-PL قوتابیان)) (VP (PP (IN لە) (NP (NN-TA ڕۆژی) (NP (NN-TA نمایشی) (NN-PX وەرزشیدا)))) (VP (ADVP (RB چۆن)) (VP (VBI-PRPB دەڕۆیشتن)))) (SENT ؟))"}
+{"id": 699, "prediction": "(S (NP-SUB (NNP قەراج)) (VP (NP-D (NN-INDE دەشتێکی)) (VP (AVP (JJ پانوبەرین)) (CC و) (VP (JJ-VBE بەپیتە)))) (SENT .))"}
+{"id": 701, "prediction": "(S (NP-SUB (NN-TA قەڵای) (NNP دمدم)) (VP (PP (IN لە) (NP (CNUM پێنج) (NN بەش))) (VP (VBI پێکهاتووە))) (SENT .))"}
+{"id": 706, "prediction": "(S (NP-SUB (NNP کابرا)) (VP (NN-TA جێگەی) (VP (NN-VBE متمانەیە))) (SENT .))"}
+{"id": 707, "prediction": "(S (NP-SUB (NN-INDE کابرایەک)) (VP (NP-D (NN-INDE-PRPB ڕەزێکی)) (VP (VBT کێڵا))) (SENT .))"}
+{"id": 713, "prediction": "(S (NP-SUB (NNP کارزان)) (VP (NP (NN-DE-PB وانەکەی)) (VBT خوێند)) (SENT .))"}
+{"id": 716, "prediction": "(S (NP-SUB (NN-TA کاری) (NN قوتابی)) (VP (NN-VBE خوێندنە)) (SENT .))"}
+{"id": 731, "prediction": "(S (SR (NP-SUB (NN-DE-PL کانیاوەکان)) (VP (VBI-PRPB دەبوژێنەوە)) (COMMA ،)) (SL-CC (CC ئەگەر) (SL (NP-SUB (NN باران)) (VP (VBI-PRPB ببارێت)))) (SENT .))"}
+{"id": 740, "prediction": "(S (NP-SUB (NNP-TA کاوەی) (AVP (JJ ئاسنگەر))) (VP (NP (NN-PRPB شۆڕشی)) (VP (PP (IN لە) (NP (NN-TA دژی) (NN زۆرداری))) (VBT بەرپاکرد))) (SENT .))"}
+{"id": 743, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-TA کتێبی) (JJ بەسوود)) (VP (VBT-PRPB بخوێنەوە))) (SENT .))"}
+{"id": 758, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB کتێبەکەی)) (VP (NP (PRPS-PRPB بۆمان)) (VBT ناردووە))) (SENT .))"}
+{"id": 773, "prediction": "(S (NP-SUB (NN کورد)) (VP (PP (IN بە) (NNP ئازادی)) (VP (NP (NN-PL ئەندامانی) (NN-PRPB پەرلەمانی)) (VBT هەڵبژارد))) (SENT .))"}
+{"id": 774, "prediction": "(S (NP-SUB (NNP کوردستان)) (VP (PP (IN بە) (NP (PRPS ئێوەی) (AVP (JJ تێکۆشەر)))) (VP (VBI-PRPB سەردەکەوێت))) (SENT .))"}
+{"id": 776, "prediction": "(S (NP (NNP-PRPB کوردستانمان)) (VP (ADVP (RB زۆر)) (VP (VBT-PRPB خۆشدەوێت))) (SENT .))"}
+{"id": 781, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-INDE-PRPB کوڕێکم)) (VBT دیت)) (SENT .))"}
+{"id": 782, "prediction": "(S (NP-SUB (NN کوڕینە)) (VP (ADVP (RB ئەمڕۆ)) (VP (NN-TA ڕۆژی) (VP (NN-VBE تێکۆشانە)))) (SENT .))"}
+{"id": 790, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB کۆترەکەت)) (VP (VBT فڕاند))) (SENT .))"}
+{"id": 794, "prediction": "(S (NP-SUB (PRPT کێ)) (VP (NP (NN-TA شاری) (NNP سلێمانی)) (VBT دروستکرد)) (SENT ؟))"}
+{"id": 797, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB کێشەکەم)) (VP (ADVP (RB ژیرانە)) (VBT چارەسەرکرد))) (SENT .))"}
+{"id": 800, "prediction": "(S (SR-CC (CC کە) (SR (NP-EMP (EMP )) (VP (NP-SUB (NP (NN-PRPB چاوم)) (PP (IN بە) (PRPS تۆ))) (VBI کەوت)))) (SL (NP-EMP (EMP )) (VP (NP-DT (NN-TA تووشی) (NP-D (NN-INDE دەریایەک))) (VP (NP-C (NN خەفەت) (CC و) (NN پەژارە)) (VBE-PRPB بووم)))) (SENT .))"}
+{"id": 804, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN-DE زەنگەکە)) (VP (VBT لێدرا)) (COMMA ،))) (SL (NP-SUB (NN-DE-PL خوێندکارەکان)) (VP (VBI-PRPB چوونەژوورەوە)))) (SENT .))"}
+{"id": 809, "prediction": "(S (Sc (SR (NP-SUB (NNP کەرکوک)) (VP (CC کە) (VP (PP (IN لە) (NN-PX مێژودا)) (VP (PP (IN بە) (NNP ئارابخا)) (VBT-PRPB ناوبراوە)))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NP-D (NN-INDE شارێکی)) (VP (NN-VBE کوردستانییە)))) (SENT .)))"}
+{"id": 811, "prediction": "(S (NP-SUB (PRPD کەس)) (VP (VBI-PRPB نەچێتەدەرەوە)) (SENT .))"}
+{"id": 813, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB کەوەکەی)) (VP (ADVP (RB خەسرەو)) (VP (VBI فڕی)))) (SENT .))"}
+{"id": 816, "prediction": "(S (NP-EMP (EMP )) (VP (ADVP (RB کەی)) (VP (PP (IN بە) (NP (NN-TA ئاواتی) (NP (AVP (JJ دێرینی)) (NP (PRPR-PRPB خۆتان))))) (VP (VBI-PRPB دەگەن)))) (SENT ؟))"}
+{"id": 823, "prediction": "(S (NP-SUB (NNP گوڵناز)) (VP (NP-D (NN-INDE کچێکی)) (VP (JJ-VBE باڵابەرزە))) (SENT .))"}
+{"id": 837, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB گوندەکەتان)) (VP (VBT ئاوەدانکرایەوە))) (SENT .))"}
+{"id": 842, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB گۆڤارەکەم)) (VP (VBT هەڵگرتبوو))) (SENT .))"}
+{"id": 848, "prediction": "(S (NP-SUB (NP-SUB (NN-DE-PL گەزۆ)) (AVP (JJ نایابەکان))) (VP (VBT-PRPB فرۆشران)) (SENT .))"}
+{"id": 849, "prediction": "(S (NP-SUB (INF-TA گەشەکردنی) (NP (JJD ئەو) (NP-D (NN-DE سامانە)))) (VP (NN-TA مایەی) (VP (INF-TA بەرەوپێشچوونی) (NP (NN-TA باری) (NN-TA ئابوری) (NN-VBE وڵاتە)))) (SENT .))"}
+{"id": 850, "prediction": "(S (NP-SUB (NN گەل)) (VP (NP (PRPS-PRPB ئێمەی)) (VBT هەڵبژاردووە)) (SENT .))"}
+{"id": 851, "prediction": "(S (NP-SUB (NN گەڵای) (NN-DE دارەکە)) (VP (VBT-PRPB هەڵوەری)) (SENT .))"}
+{"id": 857, "prediction": "(S (NP-SUB (NN-TA گەلی) (NNP کوردستان)) (VP (PP (IN لە) (NP (CNUM پێنجی) (NN-PX ئاداردا))) (VP (ADVP (RB شێرانە)) (VBI ڕاپەری))) (SENT .))"}
+{"id": 858, "prediction": "(S (NP-SUB (NN گەلی) (JJ مافخوراو)) (VP (VBI-PRPB تێدەکۆشێت)) (SENT .))"}
+{"id": 863, "prediction": "(S (NP-SUB (NN-DE-PL لاوەکان)) (VP (ADVP (RBF (RBF دەستە) (RBF دەستە))) (VP (VBI-PRPB دەهاتن))) (SENT .))"}
+{"id": 867, "prediction": "(S (NP-EMP (EMP )) (VP (PP (IN لە) (NP (NN باخی) (PRPR-PRPB خۆت))) (VP (NP (NN نەمام)) (VP (VBT-PRPB بڕوێنە)))) (SENT .))"}
+{"id": 876, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (PP (IN لە) (NN خەڵکی)) (VBI-PRPB ببورە)) (COMMA ،)) (SL-CC (CC بەڵام) (SL (NP-EMP (EMP )) (VP (PP (IN لە) (NP (PRPR-PRPB خۆت))) (VP (VBT-PRPB مەبورە))))) (SENT .)))"}
+{"id": 878, "prediction": "(S (NP-SUB (PP (IN لە) (CNUM دەدا)) (NP (CNUM نۆی) (NP (NN-PL خوێندکاران)))) (VP (PP (IN لە) (NP-D (NN-DE تاقیکردنەوەکە))) (VP (VBT-PRPB بەشداریدەکەن))) (SENT .))"}
+{"id": 883, "prediction": "(S (NP-SUB (PP (IN لە) (NP (NN-TA هەرێمی) (NNP کورستان))) (NP (CNUM سەدان) (NP-C (NN شار) (CC و) (NN گوند)))) (VP (VBT-PRPB نۆژەنکرانەوە)) (SENT .))"}
+{"id": 884, "prediction": "(S (NP-SUB (IN لە) (NP (CNUM هەزارا) (CNUM سەد) (CC و) (NP (NP-C (CNUM بیست) (CC و) (CNUM سێی)) (NP (NN-DE-PL-TA گوندەکانی) (NP (JJD ئەم) (NP-D (NN-DE سنورە))))))) (VP (VBT-PRPB ئاوەدانکراونەتەوە)) (SENT .))"}
+{"id": 888, "prediction": "(S (NP-SUB (PP (IN لە) (NP (NN-TA سەردەمی) (NN-PX ئێستادا))) (NP-C (NN کوڕان) (CC و) (NN-PL کچان))) (VP (NP (NN ڕوو)) (VP (PP (IN لە) (NN-PL قوتابخانان)) (VP (VBT-PRPB دەکەن)))) (SENT .))"}
+{"id": 900, "prediction": "(S (NP-EMP (EMP )) (VP (AUXW لەوانەیە) (VP (NP-D (NN-DE-PRPB خانووەکەیان)) (VP (VBT-PRPB کڕیبێت)))) (SENT .))"}
+{"id": 904, "prediction": "(S (NP-SUB (NN-TA ماسیی) (AVP (JJ گەورە))) (VP (PP (IN لە) (NP-D (NN-DE-PX ڕوبارەکەدا))) (VBI هەیە)) (SENT .))"}
+{"id": 906, "prediction": "(S (NP-SUB (NN-TA ماڵی) (PRPS ئێوە)) (VP (AVP (JJ خۆش)) (VBE بوو)) (SENT .))"}
+{"id": 911, "prediction": "(S (NP-D (NP-SUB (NN-DE-PRPB مامۆستاکەمان)) (VP (VP (VBI-PRPB دێت)) (PP (IN بۆ) (NP (INF-TA سەیرکردنی) (NP-D (NN-DE پێشانگەکە)))))) (SENT .))"}
+{"id": 926, "prediction": "(S (NP-SUB (NN-TA مرۆڤی) (AVP (JJ زانا))) (VP (VBI-PRPB پێشدەکەوێت)) (SENT .))"}
+{"id": 931, "prediction": "(S (NP-SUB (NN-TA مرۆڤی) (AVP (JJ نیشتمانپەروەر))) (VP (AVP (JJ سەرفراز)) (VP (VBE-PRPB دەبێت))) (SENT .))"}
+{"id": 936, "prediction": "(S (Sc (SR (NP-SUB (PRPS من)) (VP (VBT-PRPB خواردوومەتەوە)) (COMMA ،)) (SL-CC (CC کەچیی) (SL (NP-EMP (EMP )) (VP (NP (PRPS-PRPB ئەوی)) (VBT گرتووە)))) (SENT .)))"}
+{"id": 944, "prediction": "(S (NP-SUB (PRPS من)) (VP (PP (IN لە) (NP (NN-TA وانەی) (NN بیرکاری))) (VP (NP (NUM ٩٦)) (VBT هێناوە))) (SENT .))"}
+{"id": 954, "prediction": "(S (Sc (SR (NP-SUB (PRPS من)) (VP (NP (CNUM یەکەم) (NP (NN-PRPB جارم))) (VBE بوو)) (COMMA ،)) (SL-CC (CC کە) (SL (NP-EMP (EMP )) (VP (VP (VBI-PRPB دەچووم)) (PP (IN بۆ) (NP (AVP (JJD ئەو)) (NP (NN-TA جۆرە) (NN-PX ڕاوە))))))) (SENT .)))"}
+{"id": 957, "prediction": "(S (Sc (SR (NP-SUB (NN-DE-PL مناڵەکان)) (VP (VBI-PRPB نووستوون))) (SL-CC (CC بەڵام) (SL (NP-SUB (NN-PRPB باوکیان)) (VP (NP (NN-TA سەیری) (NN تەلەفزیۆن)) (VP (VBT-PRPB دەکات))))) (SENT .)))"}
+{"id": 969, "prediction": "(S (NP (NN-DE منداڵەکە)) (VP (NP (RB لەسەر) (NN-DE کورسییەکە)) (VP (VBI دانیشتووە))) (SENT .))"}
+{"id": 980, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PLPB میوانەکانمان)) (VBT گەیاندبوو)) (SENT .))"}
+{"id": 988, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NP-D (NN-INDE میوەیەکی)) (AVP (JJ-PRPB زۆرم))) (VBT کڕی)) (SENT .))"}
+{"id": 1008, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NP (NN نان)) (CC و) (NP-D (NN-DE-PRPB سەموونەکەت))) (VBT خوارد)) (SENT .))"}
+{"id": 1010, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-TA نانی) (AVP-C (AVP (JJ سووتاو)) (CC و) (NP (NN ماستی) (AVP (JJ ترشاو))))) (VP (VBT-PRPB مەخۆ))) (SENT .))"}
+{"id": 1015, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PLPB نوسینەکانم)) (VBT کۆکردەوە)) (SENT .))"}
+{"id": 1017, "prediction": "(S (NP-SUB (NN-TA نووسەری) (AVP (JJ بەتوانا))) (VP (NP (NN بەرهەمی)) (VP (JJ-VBE زۆرە))) (SENT .))"}
+{"id": 1025, "prediction": "(S (NP-EMP (EMP )) (VP (NP (CNUM نیوەی) (NP (NN-DE-PLPB مەڕەکانی))) (VBT فرۆشتووە)) (SENT .))"}
+{"id": 1027, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (IN نە) (VP (NN نان) (VBT-PRPB دەخوات))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (IN نە) (VP (VBT-PRPB دەخەوێت)))) (SENT .)))"}
+{"id": 1034, "prediction": "(S (NP-SUB (NNP نەسرین)) (VP (ADVP (RB مانگا)) (VP (VBI-PRPB دەدۆشێت))) (SENT .))"}
+{"id": 1036, "prediction": "(S (NP-SUB (NN نەمام) (CC و) (NN هاوڕێ)) (VP (JJ-VBE دڵسۆزن)) (SENT .))"}
+{"id": 1041, "prediction": "(S (NP-SUB (NNP نەوزاد)) (VP (NP (NN وانە)) (VP (VBT-PRPB دەخوێنێت))) (SENT .))"}
+{"id": 1043, "prediction": "(S (NP-SUB (NN-DE-PRPB هاوڕێکەم)) (VP (VP (VBI چوو)) (PP (IN بۆ) (NP (NN سەیرانگای) (NN دوکان)))) (SENT .))"}
+{"id": 1047, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-TA هاوکاریی) (NP (NP-D (NN-DE پیاوە)) (AVP (JJ نابیناکە)))) (VP (VBT-PRPB دەکەم))) (SENT .))"}
+{"id": 1051, "prediction": "(S (NP-SUB (NN هونەر)) (VP (NN کتێب) (VP (VBT-PRPB دەخوێنێتەوە))) (SENT .))"}
+{"id": 1061, "prediction": "(S (Sc (VP-P (VP (AVP (JJ هێندە)) (VP (VBT-PRPB هەوڵمدا))) (COMMA ،)) (SP (CC تا) (VP (VBI-PRPB پێگەیشتم))) (SENT .)))"}
+{"id": 1065, "prediction": "(S (NP-SUB (AVP (JJ هەر)) (NP (PRPD کەسێک))) (VP (NN-TA کاری) (VP (NN-TA تایبەتی) (VP (NP (PRPR-PRPB خۆی)) (VBT هەیە)))) (SENT .))"}
+{"id": 1070, "prediction": "(S (NP-SUB (NN هەستی) (NN نەتەوایەتی)) (VP (JJ-VBE پیرۆزە)) (SENT .))"}
+{"id": 1078, "prediction": "(S (NP-SUB (NN-TA کۆمپانیای) (NNP تێسلا)) (VP (PP (IN لە) (NNP سڕبیا)) (VP (NP (NP-D (NN-INDE ئۆتۆمبێلێکی)) (AVP (JJ کارەبایی))) (VP (VBT-PRPB بەرهەمدەهێنێت)))) (SENT .))"}
+{"id": 1086, "prediction": "(S (Sc (SR (NP-SUB (JJ هەموو)) (VP (VBI-PRPB گەیشتن)) (COMMA ،)) (SL-CC (CC کەچیی) (SL (VP (NP-SUB (PRPS ئەو)) (VP (VBI نەگەیشت))))) (SENT .)))"}
+{"id": 1094, "prediction": "(S (Sc (SR (NP-SUB (NN هەنگ)) (VP (NP (NN شیلەی) (NN گوڵ)) (VP (VBT-PRPB دەمژێت)))) (SL-CC (CC و) (SL (NP-EMP (EMP )) (VP (NP (NN هەنگوین)) (VP (VBT-PRPB دروستدەکات))))) (SENT .)))"}
+{"id": 1098, "prediction": "(S (NP-SUB (NN هەور)) (VP (ADVP (RB لەناکاو)) (VP (VP (VBI کردی)) (PP (IN بە) (NP-C (NN هەورە تریشقە) (CC و) (NP (NN لێزمەی) (NN باران)))))) (SENT .))"}
+{"id": 1100, "prediction": "(S (NP-SUB (NNP هەولێر)) (VP (PP (IN بە) (NP-D (NN-INDE یەکێک))) (VP (PP (IN لە) (NP (AVP (JJS کۆنترین)) (NP (NN-PL-TA شارەکانی) (NN جیهان)))) (VBT-PRPB دادەنرێت))) (SENT .))"}
+{"id": 1101, "prediction": "(S (NP-SUB (NNP هەولێر)) (VP (NN-TA پایتەختی) (VP (NN-TA هەرێمی) (VP (JJ فیدڕاڵی) (NNP-TA کوردستانی) (NNP-VBE عیراقە)))) (SENT .))"}
+{"id": 1112, "prediction": "(S (VP (NP-SUB (NN-DE-PRPB وڵاتەکەمان)) (VP (PP (IN بە) (NN زانست)) (VP (VBI-PRPB پێشدەکەوێت)))) (SENT .))"}
+{"id": 1113, "prediction": "(S (NP-SUB (NN-DE وێنەکە)) (VP (VBT-PRPB مەشێوێنە)) (SENT .))"}
+{"id": 1115, "prediction": "(S (NP-SUB (NN-DE وێنەگرەکە)) (VP (NP (CNUM دوو) (NP (NN-PRPB وێنەی))) (VP (PP (IN بۆ)) (VBT-PRPB گرتین))) (SENT .))"}
+{"id": 1116, "prediction": "(S (NP-SUB (NN-DE وێنەگرەکە)) (VP (JJ-VBE شارەزایه)) (SENT .))"}
+{"id": 1123, "prediction": "(S (SR (NP-EMP (EMP )) (VP (CC یا) (VP (VBT-PRPB بخوێنە))) (COMMA ،)) (SL-CC (CC یا) (VP (NP (NN واز)) (VP (PP (IN لە) (INF خوێندن)) (VP (VBT-PRPB بهێنە))))) (SENT .))"}
+{"id": 1127, "prediction": "(S (Sc (SR (NP-SUB (NNP ئاراس)) (VP-P (VP (VP (VBI نەهاتە)) (NN قوتابخانە)) (COMMA ،))) (SL-CC (CC چونکە) (SL (NP-EMP (EMP )) (VP (NP (NN نەخۆش)) (VBE بوو)))) (SENT .)))"}
+{"id": 1137, "prediction": "(S (Sc (SR (NP-SUB (NNP ئازاد)) (VP (AVP (CNUM چەندەمین)) (VP (NN-VBE قوتابییه))) (COMMA ،)) (SL-CC (CC کە) (SL (NP-EMP (EMP )) (VP (PP (IN لە) (NN-PX ڕێزماندا)) (VBI دەرچووە)))) (SENT ؟)))"}
+{"id": 1149, "prediction": "(S (NP-SUB (NP-DT (NN-DE-PL یاساکانی)) (NP (NN-TA پەرلەمانی) (NN-TA هەرێم) (NNP کوردستان))) (VP (JJ-VBE-PB زۆرن)) (SENT .))"}
+{"id": 1155, "prediction": "(S (NP-SUB (NN-TA كەلتوری) (NNP بەریتانیا)) (VP (NP-D (NN-INDE كەلتورێكی)) (VP (AVP (JJ دەوڵەمەند)) (VP (CC و) (VP (JJ-VBE هەمەڕەنگە))))) (SENT .))"}
+{"id": 1159, "prediction": "(S (SR (NP-EMP (EMP )) (VP (CC یان) (VP (VBI-PRPB وەرە))) (COMMA ،)) (SL-CC (CC یان) (SL (NP-EMP (EMP )) (VP (VP (VBI-PRPB بڕۆ)) (PP (IN بۆ) (NN بازار))))) (SENT .))"}
+{"id": 1160, "prediction": "(S (Sc (SR (NP-SUB (NN-TA یانەی) (NNP ڕیاڵ مەدرید)) (VP (NP-D (NN-INDE یانەیەکی)) (VP (JJ-VBE بەهێزە))) (COMMA ،)) (SL-CC (CC بەڵام) (SL (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB جامەکەی)) (VP (VBT بەدەستنەهێنا))))) (SENT .)))"}
+{"id": 1163, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE ئاهەنگەکە)) (VP (VBT-PRPB دەستپێدەکەین))) (SENT .))"}
+{"id": 1165, "prediction": "(S (NP-SUB (NN ئاو)) (VP (NP (NN جێی) (NN نەوت)) (VP (VBT-PRPB دەگرێتەوە))) (SENT .))"}
+{"id": 1168, "prediction": "(S (NP-SUB (NP-D (NP-D (NN داتا)) (NN-DE-PL ئابورییە)) (AVP (AVP (JJ لاوازەکانی)) (NNP چین))) (VP (NP (NN-PRPB کاریگەریان)) (VP (PP (IN لەسەر) (NN بازاڕ)) (VBT دروستکردووە))) (SENT .))"}
+{"id": 1176, "prediction": "(S (NP-SUB (NN-TA ئاوی) (NP (NN-PL-TA کانیانی) (NP (JJD ئەو) (NP-D (NN-DE دەڤەرە))))) (VP (PP (IN لە) (NN-PX هاویندا)) (VP (NP (NN تەزی)) (VP (CC و) (VP (VBT-PRPB ساردن))))) (SENT .))"}
+{"id": 1179, "prediction": "(S (NP-SUB (NN-TA ئاوی) (NNP کوردستان)) (VP (VBI-PRPB بەفیڕۆدەچێت)) (SENT .))"}
+{"id": 1181, "prediction": "(S (NP-SUB (NN-DE ئاوەکە)) (VP (VP (PRPB-VBE نابێت)) (PP (IN بە) (NN سەهۆڵ))) (SENT .))"}
+{"id": 1184, "prediction": "(S (NP-SUB (ADVP (RB ئایا)) (NN-DE منداڵەکە)) (VP (NP (NN-DE-PB شیرەکەی)) (VBT خواردەوە)) (SENT ؟))"}
+{"id": 1187, "prediction": "(S (NP-SUB (CNUM چوار) (IN بۆ) (NP (NP (CNUM پێنچ) (CNUM ملیۆن)) (NN هیندی))) (VP (PP (IN لە) (NP (JJD ئەم) (NP-D (NN-DE وڵاتەدا)))) (VP (VBI-PRPB دەژین))) (SENT .))"}
+{"id": 1202, "prediction": "(S (NP-SUB (NN-TA شاری) (NNP لەندەن)) (VP (ADVP (RB هەمیشە)) (VP (NP (NN-TA نزیكەی) (NP (CNUM (CNUM دوو) (CNUM ملیۆن)) (NP (NN-PRPB گەشتیاری)))) (VBE تێدایە))) (SENT .))"}
+{"id": 1204, "prediction": "(S (NP-SUB (NP (PRPS ئێمەی)) (AVP (JJ ئازا))) (VP (PP (IN لە) (NN دوژمن)) (VP (VBI-PRPB ناترسین))) (SENT .))"}
+{"id": 1213, "prediction": "(S (Sc (SR (NP-SUB (NNP عێراق)) (VP (PP (IN لە) (NP (NN-TA دژی) (NP (NNP ئێران)))) (VP (NP (NN-PRPB جەنگی)) (VBI داگیرساند)))) (SL-CC (CC و) (SL (NP-SUB (NN جەنگ)) (VP (PP (IN لە) (NP (NN-TA ساڵی) (NUM 1988))) (VBI وەستا)))) (SENT .)))"}
+{"id": 1220, "prediction": "(S (Sc (SR (NP-SUB (NP-SUB (UH ئەرێ) (NN مامۆستا)) (COMMA ،)) (VP (NP (NN-PRPB ڕێگام)) (VP (VBT-PRPB دەدەیت))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (VBI-PRPB بچمەدەرەوە))) (SENT ؟)))"}
+{"id": 1222, "prediction": "(S (VP (NP-SUB (NN-DE-PRPB ئەسپەکەم)) (VP (VBT زینکردووە))) (SENT .))"}
+{"id": 1226, "prediction": "(S (NP-SUB (NNP ئەڤین)) (VP (PP (PP (IN لە) (AVP (JJ گشت))) (NP (NN-PL قوتابیان))) (VP (JJR-VBE زیرەکترە))) (SENT .))"}
+{"id": 1228, "prediction": "(S (NP-SUB (NN-TA شاری) (NNP سۆران)) (VP (NP (NN-TA خاوه‌نى) (NP (CNUM سێ) (NP (NN-TA قەڵای) (AVP (JJ گەورە))))) (VP (PRPB-VBE بووه))) (SENT .))"}
+{"id": 1230, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-DE وانەکە)) (VP (ADVP (RB باش)) (VP (VBT-PRPB بخوێنیت))) (COMMA ،))) (SL (NP-EMP (EMP )) (VP (VBI-PRPB دەردەچیت))) (SENT .)))"}
+{"id": 1235, "prediction": "(S (NP-EMP (EMP )) (NP (AVP (JJ ئەم)) (NP (NP-D (NN-DE زوڵمە)) (JJ-PRPB قبولنەکەیت))) (VP (NN-VBE خودایە)) (SENT !))"}
+{"id": 1242, "prediction": "(S (ADVP (RB ئەمڕۆ)) (VP (AUXV دەبێت) (VP (NP (NNP-TA کوردستانی) (NNP باشور)) (VP (PP (IN لە) (NP (AVP (JJ هەموو)) (NP-D (NN-DE-PX لایەکەوە)))) (VBI-PRPB پێشبکەوێت)))) (SENT .))"}
+{"id": 1243, "prediction": "(S (VP (NP-SUB (ADVP (RB ئەمرۆ)) (NNP کاوە)) (VP (VP (VBI-PRPB دەچیتە)) (NNP زاخۆ))) (SENT .))"}
+{"id": 1248, "prediction": "(S (NP-SUB (PRPM ئەمە)) (VP (PP (IN بۆ) (NP-C (NN نزا) (CC و) (NN پاڕانەوە))) (VP (VBI-PRPB بەکاردێت))) (SENT .))"}
+{"id": 1262, "prediction": "(S (NP-SUB (INF-TA درووستبوونی) (NP (NP-D (NN-INDE گرێیەکی)) (AVP (JJ نوێ)))) (VP (PP (IN لە) (NN-PX لەشدا)) (VP (NP (NN-PRPB پێویستی)) (VP (PP (IN بە) (NP (INF-TA سەردانکردنی) (NN پزیشک))) (VBT هەیە)))) (SENT .))"}
+{"id": 1266, "prediction": "(S (Sc (SR (NP-SUB (AVP (JJ ئەو)) (NP-D (NN-DE کەسەی))) (VP (NP (INF مەلەکردن)) (VP (VBT-PRPB دەزانێت))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (PP (IN لە) (NP (AVP (JJ ئەو)) (NP (NN-TA جۆرە) (NN-PX ڕاوەدا)))) (VP (VBI-PRPB پەکیناکەوێت)))) (SENT .)))"}
+{"id": 1275, "prediction": "(S (NP-SUB (PRPS ئەو)) (VP (NP (NN-TA ئارەزووی) (AVP (JJ گەشتیاری))) (VP (VBT-PRPB دەکات))) (SENT .))"}
+{"id": 1279, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL خانەكانی)) (NP (INF-TA پێكهێنەری) (NN ئێسك))) (VP (PP (IN بۆ) (NN نوێبوونەوە)) (VP (NP (NN-PRPB پێویستیان)) (VP (PP (IN بە) (NP (NUM ٣) (NN مانگ))) (VBT هەیە)))) (SENT .))"}
+{"id": 1289, "prediction": "(S (NP-SUB (PRPS ئەوان)) (VP (ADVP (RB ئێستا)) (VP (NP (NN-DE-PB نانەکەیان)) (VP (VBT-PRPB دەخۆن)))) (SENT .))"}
+{"id": 1290, "prediction": "(S (NP-SUB (PRPM ئەوانە)) (VP (VBT-PRPB دەناسم)) (SENT .))"}
+{"id": 1292, "prediction": "(S (Sc (SR (NP-SUB (PRPM ئەوە)) (VP (NP (PRPR-PRPB خۆت)) (VP (VBI-PRPB بوویت))) (COMMA ،)) (SL-CC (CC کە) (SL (NP-EMP (EMP )) (VP (PP (IN لە) (NP-D (NN-DE-PX ڕوبارەکەدا))) (VBI-PRPB پەڕیتەوە)))) (SENT .)))"}
+{"id": 1294, "prediction": "(S (NP-SUB (PRPM ئەوە)) (VP (NN شاخی) (NN-VBE قەندیلە)) (SENT .))"}
+{"id": 1298, "prediction": "(S (NP-SUB (NN-DE-PL رۆژهەڵاتناسەکان)) (VP (PP (IN لە) (NP (NN-TA بارەی) (NP (NN-TA زمانی) (NNP کوردی)))) (VP (AVP (JJ زۆر)) (VP (NP (NN-PRPB شتیان)) (VBT نوسیووە)))) (SENT .))"}
+{"id": 1300, "prediction": "(S (NP-SUB (NNP قانیع)) (VP (NP (NN تێکەڵ)) (VP (PP (IN بە) (NP-C (NN ئێش) (CC و) (NP (NN-TA ئازاری) (NP-D (NN-DE-PRPB نەتەوەکەی))))) (VBE بووە))) (SENT .))"}
+{"id": 1301, "prediction": "(S (NP-SUB (NNP قانیع)) (VP (NP (NN بەناو) (NP (NP-D (NN-DE-PL دێهاتەکانی)) (NNP-PX مەریواندا))) (VP (PP (IN بۆ) (INF خوێندن)) (VBI گەڕاوە))) (SENT .))"}
+{"id": 1315, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (NP (NN-PRPB شیعری)) (VP (PP (IN بۆ) (PRPD کەس)) (VBT نەگوتووە)))) (SL-CC (CC و) (SL (NP-EMP (EMP )) (VP (NP (NN-TA ستایشی) (NP (PRPD-PRPB کەسی))) (VBT نەکردووە)))) (SENT .)))"}
+{"id": 1320, "prediction": "(S (Sc (SR (NP-SUB (NNP بێسارانی)) (VP (NN-TA ناوی) (VP (PUNC [) (VP (NP (NP (NNP مستەفا) (NP (NNP قوتبەدین) (NNP شەمسەدین))) (CLBR ])) (VP (NNP-VBE ە))))) (COMMA ،)) (SL (VP (NP-C (NP (PRPR-PRPB خۆی)) (CC و) (NP (NP (NP (NN باب)) (CC و)) (NP (NN-PRPB باپیرانی)))) (VP (NN-VBE مەلازادەن)))) (SENT .)))"}
+{"id": 1328, "prediction": "(S (NP-SUB (NP (NN مەلا) (NNP ئەحمەد)) (CC یان) (NP (NN شێخ) (NNP ئەحمەد))) (VP (PP (IN بە) (NP (NN-TA مەلای) (NNP جزیری))) (VBT ناسراوە)) (SENT .))"}
+{"id": 1329, "prediction": "(S (NP-SUB (NN میر)) (VP (NP (PRPR-PRPB خۆی)) (VP (NP-D (NN-DE-PLPB خەرجییەکانی)) (VP (PP (IN بۆ)) (VBT دابینکردوون)))) (SENT .))"}
+{"id": 1332, "prediction": "(S (NP-SUB (NN-TA ڕۆژانی) (NP (NN-TA دەسەڵاتی) (NP (NP-D (NN-DE-PL میرەکانی)) (NNP بۆتاندا)))) (VP (NP (NN-TA شوێنی) (NP-C (INF خوێندن) (CC و) (INF پێگەیشتن))) (VBE بوو)) (SENT .))"}
+{"id": 1335, "prediction": "(S (NP-SUB (NNP جزیری)) (VP (NP (NP-D (NN-INDE بەرهەمێکی)) (AVP (JJ ئەدەبی) (AVP (JJ-PRPB نوێی)))) (VBT هێناوەتەکایەوە)) (SENT .))"}
+{"id": 1336, "prediction": "(S (Sc (SR (NP-SUB (NNP جزیری)) (VP (PP (IN لە) (NN-PX ژیاندا)) (VBE بوو)) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NP (NN-TA ئاواتی) (NP (INF-TA گەورەبوونی) (NP (NN-TA میرنیشینی) (NP (NNP بۆتان))))) (VBE بوو))) (SENT .)))"}
+{"id": 1339, "prediction": "(S (NP-SUB (NNP جزیری)) (VP (NP (NN-TA وشەی) (NP-C (NP (NNP فارسی)) (CC و) (NP-C (NNP عەرەبی) (CC و) (NNP تورکی)))) (VP (NP (NN تێکەڵ)) (VP (PP (IN بە) (NP (NN-TA زمانی) (NNP کوردی))) (VBT کردووە)))) (SENT .))"}
+{"id": 1349, "prediction": "(S (NP-SUB (NNP خانی)) (VP (PP (IN وەک) (NP-D (NN-INDE مامۆستایەک))) (VP (NP (PRPR-PRPB خۆی)) (VP (VBT-PRPB دەنوێنێت)))) (SENT .))"}
+{"id": 1352, "prediction": "(S (NP-SUB (NNP خانی)) (VP (PP (IN لە) (NP-C (NNP مەم) (CC و) (NP (NNP-PX زیندا)))) (VP (AVP (JJ گەلێک)) (VP (NP (NN-TA بیری) (AVP (JJ-PRPB کۆمەڵایەتیشی))) (VBT دەربڕیوە)))) (SENT .))"}
+{"id": 1357, "prediction": "(S (Sc (SR (NP-SUB (NN داگیرکەری) (NNP عوسمانی)) (VP (VBI هات))) (SL-CC (CC و) (SL (NP-EMP (EMP )) (VP (NP (NN-PRPB وڵاتی)) (VP (VBT خاپورکرد))))) (SENT .)))"}
+{"id": 1359, "prediction": "(S (NP-SUB (NP-SUB (NNP-TA ئەحمەدی) (NNP خانی)) (COMMA ،)) (VP (NP (NP-D (NN-INDE گرنگییەکی)) (AVP (JJ-PRPB زۆری))) (VP (PP (IN بە) (NP (NN-TA زمانی) (NNP کوردیی))) (VBT داوە))) (SENT .))"}
+{"id": 1374, "prediction": "(S (NP-EMP (EMP )) (VP (NN-TA خاوەنی) (VP (NP (NP (NN تایبەتمەندی)) (CC و) (NP (NN-TA سیمای) (NP (PRPR-PRPB خۆی)))) (VBE بووە))) (SENT .))"}
+{"id": 1375, "prediction": "(S (NP-SUB (AVP (JJ زۆر)) (NP (NN-TA شاعیری) (AVP (JJ بەتوانا)))) (VP (PP (IN لە) (NP (NN-TA چوارچێوەی) (NP (AVP (JJD ئەم)) (NP-D (NN-DE-PX زارەدا))))) (VP (VBI-PRPB هەڵکەوتوون))) (SENT .))"}
+{"id": 1386, "prediction": "(S (NP-EMP (EMP )) (VP (NP (AVP (JJ هەموو)) (NP-D (NN-DE-PRPB شیعرەکەی))) (VP (ADVP (RB لەسەر)) (VP (NP (NN-TA کێشی) (NP (NUM ١٠٦٥٥) (NN بڕگە))) (VP (VBT نووسیوە))))) (SENT .))"}
+{"id": 1394, "prediction": "(S (NP-SUB (NN-TA شیعری) (NNP کوردی)) (VP (PP (IN لەنێوان) (NP (CNUM هەردوو) (NP (NN-TA جەنگی) (AVP (JJ-PX جیهانیدا))))) (COMMA ،) (VP (NP (NN-TA گۆڕانی) (AVP (JJ بنچینەیی))) (VP (PP (IN بە) (NP (PRPR-PRPB خۆیەوە))) (VBT بینیوە)))) (SENT .))"}
+{"id": 1401, "prediction": "(S (NP-SUB (PRPS ئەو)) (VP (PP (IN لە) (NP (NN-TA گوندی) (NP (NNP-TA حەساری) (NP (NN-TA دەڤەری) (NP (NNP مێردین)))))) (VBI لەدایکبووە)) (SENT .))"}
+{"id": 1403, "prediction": "(S (NP-EMP (EMP )) (VP (ADVP (RB درەنگ)) (VP (NP (NN-PRPB دەستی)) (VP (PP (IN بە) (INF خوێندن)) (VBT کردووە)))) (SENT .))"}
+{"id": 1415, "prediction": "(S (NP-SUB (PRPR-PRPB خۆت)) (VP (PP (IN لە) (NP (INF-TA خواردنی) (NP-C (NN نیشاستە) (CC و) (NN شەکر)))) (VP (VBT-PRPB بەدووربگرە))) (SENT .))"}
+{"id": 1425, "prediction": "(S (Sc (SR (NP-SUB (AVP (JJ هەموو)) (NP (PRPD کەس))) (VP (NP (NN خۆشی)) (VP (PP (IN لە) (NP (INF خوێندنەوەی))) (VBT-PRPB وەردەگرێت)))) (SL-CC (CC و) (SL (NP-EMP (EMP )) (VP (VBT-PRPB پێیەوەماندونابێت)))) (SENT .)))"}
+{"id": 1430, "prediction": "(S (NP-SUB (NN-DE باوکەکە)) (VP (PP (IN بە) (NP (NN-TA دەستی) (PRPR-PRPB خۆی))) (VP (NP (NP-D (NN-DE کچە)) (JJ-PRPB خۆشەویستەکەی)) (VP (PP (IN بەرەو) (NN مەرگ)) (VP (VBT-PRPB دەبات))))) (SENT .))"}
+{"id": 1432, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NN-TA باسی) (NP (NP-D (NN-DE-PL پرسەکانی)) (NP (JJD ئەم) (NP-D (NN-DE چەرخە))))) (VP (PP (IN لە) (NP (NN-TA بەرهەمی) (NP (JJ تازەی) (NNP-PX نووسەراندا)))) (VP (VBT-PRPB دەبینین)))) (SENT .))"}
+{"id": 1448, "prediction": "(S (Sc (NP-SUB (IN لە) (NP (NN-TA سالی) (NP (NUM ١٩٩٨) (AVP (JJ زاینی))))) (VP (VP (PP (IN بە) (NN بێدەنگی)) (VP (VBT-PRPB ماڵئاوایدەکات))) (SL-CC (CC و) (SL (NP-EMP (EMP )) (VP (NP-D (IN لە) (NP-D (NN-INDE گۆڕستانیک))) (VP (PP (IN لە) (NP (JJ نزیک) (NP (NN-TA شاری) (NNP یەریڤان)))) (VBT نێژراوە)))))) (SENT .)))"}
+{"id": 1451, "prediction": "(S (Sc (SR (NP-SUB (NN پەخشان)) (VP (NP (NN-TA زمانی)) (VP (JJ-VBE ژیرییە)))) (SL-CC (CC و) (SL (NP-EMP (EMP )) (VP (PP (IN لە) (NP (NN-PX مێشکەوە))) (VP (VBI-PRPB پێدەگات))))) (SENT .)))"}
+{"id": 1454, "prediction": "(S (NP-SUB (NN شیعر)) (VP (VP (AUXV دەکرێت)) (VP (PP (IN بە) (NP (NN-TA دەقی) (NP (PRPR-PRPB خۆی)))) (VP (NP (NN پارێزگاری)) (VP (VBT-PRPB بکرێت))))) (SENT .))"}
+{"id": 1455, "prediction": "(S (NP-SUB (NN پەخشان)) (VP (NP (AVP (NP (INF-TA لەبەرکردنی)) (AVP (JJR سەختتر))) (NP-C (CC و) (NP (INF-TA ڕاگرتنی) (NP-D (NN-DE-PRPB دەقەکەی))))) (VP (JJ-VBE زەحمەتترە))) (SENT .))"}
+{"id": 1459, "prediction": "(S (NP-SUB (NN-PL-TA مەلاکانی) (NNP کوردستان)) (VP (PP (IN لە) (NP-D (NN-DE-PL حوجرەکاندا))) (VP (NP (NN-TA وانەی) (NP-C (NN عیلم) (CC و) (NP (NN-PRPB شەرعیان)))) (VBT-PRPB پێدەگووتەوە))) (SENT .))"}
+{"id": 1461, "prediction": "(S (NP-SUB (NN-DE پەخشانەکە)) (VP (NP (NP (NN-TA باسی) (NP (CNUM پێنج) (NP (NN-TA ڕوکنی) (NN ئیسلام)))) (NP-C (CC و) (NP (CNUM شەش) (NP (NN-TA ئەسلی) (NN ئیمان))))) (VP (VBT-PRPB دەکات))) (SENT .))"}
+{"id": 1466, "prediction": "(S (NP-SUB (NN وتار)) (VP (NP-D (NN-INDE نووسینێکی)) (VP (NN-VBE سەربەخۆیە))) (SENT .))"}
+{"id": 1468, "prediction": "(S (NP-SUB (NN وتار)) (VP (NP (NN پێشەکی)) (CC و) (VP (NP (NP (AVP (JJ چەند)) (NP-D (NN-INDE پەرەگرافێک))) (CC و) (NN ئەنجام)) (VP (VBI-PRPB پێکدێت)))) (SENT .))"}
+{"id": 1493, "prediction": "(S (NP-SUB (NN حوجرە) (CC و) (NN مزگەوت)) (VP (NN-TA کانگای) (VP (NP (NN-TA بەهرەی) (NP (INF خوێندنی))) (VBE بووە))) (SENT .))"}
+{"id": 1494, "prediction": "(S (NP-SUB (NN شاعیر)) (VP (NP (NN-TA داوای) (NP-C (NP (NP (INF تێکۆشان)) (CC و) (NP (NN برایەتی))) (NP-C (CC و) (NP-C (NP (NN زانست)) (CC و) (NP (NN خوێندەواریی)))))) (VBT کردووە)) (SENT .))"}
+{"id": 1503, "prediction": "(S (NP-SUB (AVP (JJ زۆربەی)) (NP (NN-PL-TA نوێنەرانی) (NNP باشوور))) (VP (NP (NN-TA دژی) (NP (NP-D (NN-DE پلانەکەی)) (NP (NNP هامیلتۆن)))) (VP (VBI-PRPB وەستانەوە))) (SENT .))"}
+{"id": 1517, "prediction": "(S (NP-SUB (NP-D (NN-DE خانووەکەی)) (NNP ئازاد)) (VP (VBT فرۆشرا)) (SENT .))"}
+{"id": 1519, "prediction": "(S (NP-SUB (NN-DE دارگوێزەکەی) (PRPS ئێوە)) (VP (JJ-VBE بەناوبانگە)) (SENT .))"}
+{"id": 1524, "prediction": "(S (Sc (SR (NP-SUB (NUM 700) (NN پۆلیس)) (VP (PP (IN بۆ) (NNP کەرکووک)) (VP (VBT-PRPB دادەمەزرێندرێن)))) (SL-CC (CC و) (SL (NP-SUB (RB تەنیا) (PRPD-PRPB سییان)) (VP (NN-VBE کوردن)))) (SENT .)))"}
+{"id": 1526, "prediction": "(S (NP-SUB (NNP کاوە)) (VP (NP-D (NN-DE-PRPB کتێبەکەی)) (VP (ADVP (RB لەسەر) (NP-D (NN-DE مێزەکە))) (VBT دانا))) (SENT .))"}
+{"id": 1531, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB کتێبەکەم)) (VP (PP (IN بۆ) (NN کتێبخانە)) (VBT بردەوە))) (SENT .))"}
+{"id": 1534, "prediction": "(S (NP-SUB (NP-D (NN-INDE هەڵمەتێک)) (PP (IN بۆ) (NP (INF-TA هۆشیارکردنەوەی) (NN-PL دایکان)))) (VP (IN لە) (NP (INF-TA شیرپێدانی) (NN سرووشتی)) (VP (PP (IN لە) (NNP هەڵەبجە)) (VBT بەڕێوەچوو))) (SENT .))"}
+{"id": 1541, "prediction": "(S (NP-SUB (NP-D (PRPM ئەو) (CNUM دوو) (NP-D (NN-DE قوتابییە))) (AVP (JJ زیرەکە))) (VP (ADVP (RB زۆر) (RB باش)) (VP (VBT-PRPB دەخوێنن))) (SENT .))"}
+{"id": 1543, "prediction": "(S (NP-SUB (NP-D (NN-INDE کرێکارێکی)) (AVP (JJ لاوازی))) (VP (NP (JJ درێژ) (JJ جلشڕ)) (VP (VBT-PRPB هەڵیدانێ))) (SENT .))"}
+{"id": 1544, "prediction": "(S (NP-SUB (NN-TA لەشکری) (NP (AVP (JJ دڕندەی)) (NN دوژمن))) (VP (NP (NN-PRPB هێرشی)) (VP (VP (VBT هێنایە)) (NP (ADVP (RB سەر)) (NN وڵات)))) (SENT .))"}
+{"id": 1549, "prediction": "(S (NP-SUB (NN-DE مامۆستاکە)) (VP (NP (NP-D (NN-INDE کتێبێکی)) (AVP (AVP (JJ گەورەی)) (NP (NN-DE قەبارە) (AVP (JJ ئەستوری))))) (VP (ADVP (RB لەسەر) (NP-D (NN-DE مێزەکە))) (VBT دانا))) (SENT .))"}
+{"id": 1554, "prediction": "(S (NP-SUB (CNUM چوار) (CNUM هەزار) (NN نەخۆشی)) (VP (NP (NN-PRPB پەیوەندی)) (VP (IN بە) (NN-TA هەوای) (INF-VBE پیسەوەیە))) (SENT .))"}
+{"id": 1558, "prediction": "(S (NP-EMP (EMP )) (VP (ADVP (RB بەشەو)) (VP (VP (VBI-PRPB دەچینە)) (RB میوانی))) (SENT .))"}
+{"id": 1563, "prediction": "(S (NP-SUB (NP (NUM 12) (NP (NN جۆر))) (NN مادە)) (VP (PP (IN لە) (NP (NN-TA هەرێمی) (NNP کوردستان))) (VP (PP (IN بۆ) (NP (NN ئۆكتان) (INF بەرزكردنەوە))) (VP (VBT-PRPB بەکاردەهێندرێت)))) (SENT .))"}
+{"id": 1566, "prediction": "(S (NP-SUB (NN-INDE چلویەک)) (VP (PP (IN لە) (NP (CNUM سەدی) (NP (NN-TA کۆمەڵگەی) (NP-C (NP (NNP ئێران)) (CC و) (NP (NN-TA ڕۆژهەڵاتی) (NNP کوردستان)))))) (VP (NN-TA سەرقاڵی) (VP (NN-TA یاری) (NN-VBE ئەلیکترۆنین)))) (SENT .))"}
+{"id": 1567, "prediction": "(S (NP-SUB (ADVP (RB بەیانی)) (NP (NN پشووی) (NN هاوین))) (VP (VBI-PRPB تەواوئەبێت)) (SENT .))"}
+{"id": 1573, "prediction": "(S (NP-SUB (PRPM ئەوە)) (VP (PP (IN لە) (PRPS منەوە)) (VP (VBT-PRPB دەستپێدەکات))) (SENT .))"}
+{"id": 1574, "prediction": "(S (NP-SUB (AVP (JJ هەر)) (PRPD کەسێک)) (VP (NN-TA دوای) (INF گەڕانەوە) (PP (IN بۆ) (NNP عێراق)) (VP (VP (NN-VBE پێویستە)) (SP (NP (NN-TA پشکنینی) (NP (NN-TA ڤایرۆسی) (NNP HIV))) (VBT-PRPB بکات)))) (SENT .))"}
+{"id": 1575, "prediction": "(S (NP-EMP (EMP )) (VP (PP (IN لە) (NP-D (NN-PX دەرگاکەوە))) (VP (VBI-PRPB هاتەژوورێ))) (SENT .))"}
+{"id": 1577, "prediction": "(S (NP-EMP (EMP )) (VP (PP (IN لە) (PRPS من)) (VP (VBT-PRPB دەدات))) (SENT .))"}
+{"id": 1583, "prediction": "(S (NP-SUB (NP-D (NN-INDE زۆرانبازێكی)) (NN کورد)) (VP (NP (NN-TA شەڕی) (NP (INF-TA بەدەستهێنانی) (NP (NN-TA مێدالیای) (NN زێڕ)))) (VP (VBT-PRPB دەکات))) (SENT .))"}
+{"id": 1586, "prediction": "(S (NP-SUB (JJD ئەو) (NP-D (NN-DE سکاڵایە))) (VP (PP (IN لە) (NP (NN-TA سەرەتای) (NP (NN-TA ساڵی) (NUM 2022)))) (VBT تۆمارکراوە)) (SENT .))"}
+{"id": 1602, "prediction": "(S (NP-SUB (NN-DE-PRPB کورەکەی)) (VP (VP (VBE بوو)) (PP (IN بە) (NN مامۆستا))) (SENT .))"}
+{"id": 1604, "prediction": "(S (NP-SUB (NN-DE مارەکە)) (VP (PP (IN بە) (NP-D (NN-DE-PRPB پیاوەکەیوە))) (VBT دا)) (SENT .))"}
+{"id": 1610, "prediction": "(S (NP-SUB (NNP شنۆ)) (VP (NP-D (NN-DE-PLPB کەلوپەلەکانی)) (VP (ADVP (RB لەناو) (NP-D (NN-INDE تورەگەیەک))) (VBT هەڵگرتووە))) (SENT .))"}
+{"id": 1611, "prediction": "(S (NP-SUB (NN-DE دایکەکە)) (VP (PP (IN لە) (NP-D (NN-DE-PRPB منداڵەکەی))) (VBT دا)) (SENT .))"}
+{"id": 1612, "prediction": "(S (NP-SUB (NN-DE ژنەکە)) (VP (NP (NN-PRPB خوێی)) (VP (PP (IN لە) (NP-D (NN-DE چێشتەکە))) (VBT کرد))) (SENT .))"}
+{"id": 1614, "prediction": "(S (NP-SUB (NP-D (NN-INDE بەرپرسێکی)) (NNP ناسا)) (VP (VP-P (VP (VBT-PRPB دەڵێت)) (COMMA ،)) (SP (CC کە) (SL (NP-SUB (NNP ئەمریکا)) (VP (ADVP (RB ئەمڕۆ)) (VP (PP (IN بۆ) (NN یەکەمجار)) (VP (PP (IN لە) (NP (NN-TA ماوەی) (NP (AVP (RB زیاتر)) (PP (IN لە) (NP (NP (CNUM نیو) (NN-PX سەدەدا)) (PP (IN بۆ) (NP (CNUM سەر) (NN مانگ)))))))) (VBI-PRPB دەگەڕێتەوە))))))) (SENT .))"}
+{"id": 1619, "prediction": "(S (SR (NP-SUB (NN-TA ئامێری) (NNP MRI)) (VP (JJ زۆر) (AVP (JJ بەهێز)) (CC و) (VP (JJ-VBE نوێیە))) (COMMA ،)) (SL-CC (CC کە) (VP (NP (NN-TA وێنەی) (NP (NN-TA مێشکی) (NN مرۆڤ))) (VP (VBT-PRPB دەگرێت)))) (SENT .))"}
+{"id": 1624, "prediction": "(S (NP-EMP (EMP )) (VP (CC یان) (VP (VP-P (VP (VBI-PRPB دانیشە)) (COMMA ،)) (SP (CC یان) (SL (NP-EMP (EMP )) (VP (RB برۆ)))))) (SENT .))"}
+{"id": 1634, "prediction": "(S (NP-EMP (EMP )) (VP (SR (NP-EMP (EMP )) (VP (VBT بیسترا))) (SL-CC (CC کە) (VP (NP (RB-PRPB چۆنت)) (VBT هاوارکرد)))) (SENT .))"}
+{"id": 1635, "prediction": "(S (NP-EMP (EMP )) (VP (NP (VP (VBT-PRPB ناتوانم)) (NP (AVP (JJ ئەم)) (NP-D (NN-DE کارە)))) (VP (VBT بکەم))) (SENT .))"}
+{"id": 1638, "prediction": "(S (Sc (SR (NP-SUB (AVP (JJ ئەو)) (NP-D (NN-DE خێزانەی))) (VP (CC کە) (VP (ADVP (RB تاوێک) (ADVP (RB لەوەوپێش))) (VP (VBI-PRPB گەیشتن))))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NP-D (NN-INDE-PRPB منداڵێکیان)) (VBI پێبوو))) (SENT .))"}
+{"id": 1647, "prediction": "(S (Sc (SR (NP-SUB (NN-TA دەنگی) (NP-D (NN-DE-PRPB ئۆتۆمبێلەکەی))) (VP (CC کە) (VP (PP (IN لە) (NP (NN-PX نزیکتانەوە))) (VBI وەستابوو))) (COMMA ،)) (SL (NP (PRPD-PRPB هەمووتانی)) (VP (VBT-PRPB هینیایەسەرخۆ))) (SENT .)))"}
+{"id": 1654, "prediction": "(S (NP-EMP (EMP )) (VP (PP (IN بۆ) (NP (NN-TA مەبەستی) (PRPR-PRPB خۆیان))) (VP (NP (AVP (JJ هەموو)) (NP-D (NN-INDE شتێک))) (VP (VBT-PRPB دەکەن)))) (SENT .))"}
+{"id": 1655, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBI-PRPB یەکناگرین)) (COMMA ،)) (SL-CC (CC بۆیە) (SL (NP-EMP (EMP )) (VP (VBI-PRPB سەرناکەوین)))) (SENT .)))"}
+{"id": 1659, "prediction": "(S (NP-SUB (NN-DE کێشەکە)) (VP (CC وەک) (VP (PRPS من) (VP (VP (NP (IN-PRPB بۆی)) (VBI-PRPB دەچم)) (SL (NP-EMP (EMP )) (VP (AVP (JJ ئاسان)) (VBE نییە)))))) (SENT .))"}
+{"id": 1664, "prediction": "(S (NP-SUB (NN باوکی) (NNP لامین) (NNP یامال)) (VP (NP (NN هەڕەشە)) (VP (NP (IN لە) (NNP بارسێلۆنا)) (VP (VBT-PRPB دەکات)))) (SENT .))"}
+{"id": 1670, "prediction": "(S (NP-SUB (NNP لاپۆرتا)) (VP (NP (NP-D (NN-DE-PRPB هەواڵە)) (JJ خۆشەکەی)) (VBT ڕاگەیاند)) (SENT .))"}
+{"id": 1675, "prediction": "(S (NP-SUB (NNP ئانچلۆتی)) (VP (NP (NN باس)) (VP (PP (IN لە) (NP (NN-TA شوێنی) (NP (INF-TA یاریکردنی) (NP (NNP مباپێ))))) (VP (VBT-PRPB دەکات)))) (SENT .))"}
+{"id": 1676, "prediction": "(S (NP-SUB (NP-SUB (NNP کۆنیبۆڵ)) (PUNC :)) (VP (NP (NNP ڤار)) (VP (NP (RB بەرانبەر) (NP-C (NNP بەڕازیل) (CC و) (NNP ڤینیسیۆس))) (VP (VBT-PRPB هەڵەیکرد)))) (SENT .))"}
+{"id": 1677, "prediction": "(S (NP-SUB (SR (NP-EMP (EMP )) (NP-SUB (NN-TA دوای) (NNP ڕابیۆ)) (COMMA ،)) (NP-SUB (NP-D (NN-INDE یاریزانێکی)) (AVP (JJ دیکەش)))) (VP (NP (NN-TA پێشکەشی) (NNP بەرشەلۆنە)) (VBT کرا)) (SENT .))"}
+{"id": 1682, "prediction": "(S (NP-SUB (NN-TA تیروپشکی) (NP (NN-TA وەرزی) (AVP (AVP (JJ نوێی)) (NN لالیگا)))) (VP (VBT ڕاکێشرا)) (SENT .))"}
+{"id": 1684, "prediction": "(S (NP-SUB (NNP-TA هانسی) (NNP فلیک)) (VP (NP (NN-TA گڵۆپی) (AVP (JJ-PRPB سەوزی))) (VP (PP (IN بۆ) (NP (INF-TA مانەوەی) (NP-D (NN-INDE یاریزانێک)))) (VBT هەڵکرد))) (SENT .))"}
+{"id": 1696, "prediction": "(S (NP-SUB (NNP ئاراوخۆ)) (VP (PP (IN بە) (NP (NP-D (NN-DE-PL ئۆفەرەکانی)) (NNP بەرشەلۆنە))) (VP (AVP (JJ ڕازی)) (VBE نییە))) (SENT .))"}
+{"id": 1702, "prediction": "(S (NP-SUB (NNP سپالێتی)) (VP (PP (IN لە) (NP (NN-TA ئاستی) (NP-D (NN-DE-PL یاریزانەکانی)))) (VP (AVP (JJ ڕازی)) (VBE نییە))) (SENT .))"}
+{"id": 1704, "prediction": "(S (NP-SUB (ADVP (RB سبەی)) (NP (NN-TA تیروپشکی) (NP (NN-TA چارەکی) (NN کۆتایی) (NN چامپیۆنسلیگ)))) (VP (VBT-PRPB ئەنجامدەدرێت)) (SENT .))"}
+{"id": 1705, "prediction": "(S (NP-SUB (NP-SUB (NNP چاڤی)) (PUNC :)) (VP (NP (CNUM دوو) (NN یاریزان)) (VP (NP (NN-PRPB ئۆکسجینیان)) (VP (VBT-PRPB پێبەخشین)))) (SENT .))"}
+{"id": 1718, "prediction": "(S (NP-SUB (NP (NN-TA دوای) (NP (NP (NP (NUM 11) (NN ساڵ)) (NP-D (NN-INDE جارێکی))) (RB دیکە))) (NP-C (NNP ئیسپانیا) (CC و) (NNP بەڕازیل))) (VP (VBI-PRPB ڕووبەڕوودەبنەوە)) (SENT .))"}
+{"id": 1719, "prediction": "(S (NP-SUB (AVP (JJS باشترین)) (NP (NUM 10) (NP (NN-TA ڕاهێنەری) (NP (NN-TA ساڵی) (JJ 2023))))) (VP (NP (NN دەستنیشان)) (VP (VBT کرا))) (SENT .))"}
+{"id": 1720, "prediction": "(S (NP-SUB (NNP یۆڤانتۆس)) (VP (PP (IN بە) (NP (NN دەست) (NNP-PX کریستیانۆوە))) (VP (ADVP (RB چاک)) (VP (VBI گیریخواردووە)))) (SENT .))"}
+{"id": 1728, "prediction": "(S (NP-SUB (NNP ڕیاڵ) (NNP مەدرید)) (VP (NP (NN-TA ئارەزووی) (NP (INF-TA گواستنەوەی) (NP (NNP هالاند)))) (VP (VBT-PRPB دەکات))) (SENT .))"}
+{"id": 1732, "prediction": "(S (NP-SUB (PRPS ئەو)) (VP (PP (IN لەگەڵ) (NNP هالاند)) (VP (NP (NP-D (NN-INDE وەرزێکی)) (AVP (JJ-PRPB نایابیان))) (VBT بەسەربردووە))) (SENT .))"}
+{"id": 1733, "prediction": "(S (NP-SUB (SR (NP-EMP (EMP )) (VP (NN-TA شایەنی) (NN باسە))) (NP-SUB (PRPS ئەو))) (VP (NP (NN-TA پلەی) (NP (CNUM سێیەمی))) (VP (PP (IN لە) (NP (NN-TA ریزبەندی) (NNP باڵۆندۆر))) (VBT بەدەستهێنا))) (SENT .))"}
+{"id": 1737, "prediction": "(S (NP-SUB (NN-TA یانەی) (NNP ئاتلێتیکۆ) (NNP بیلباو)) (VP (VBT بڕیاریداوە)) (COMMA ،) (SP (NP (NN-TA چاوەڕێی) (NP (INF-TA گەڕانەوەی) (NP-D (NN-DE-PRPB گۆڵپارێزەکەی)))) (VP (VBT-PRPB بکات))) (SENT .))"}
+{"id": 1741, "prediction": "(S (NP-SUB (NNP کارلۆ)) (VP (PP (IN لە) (NP (NP-D (NN-INDE بەشێکی)) (NP (JJ دیکەی) (NP (NN-DE-PL-PRPB قسەکانیدا))))) (VP (NP-D (NN-DE-PLPB یاریزانەکانی)) (VBT ئاگادارکردووەتەوە))) (SENT .))"}
+{"id": 1749, "prediction": "(S (NP-SUB (NP-SUB (NNP چیك)) (AVP (JJ تاكە))) (VP (VP (NN-VBE هەڵبژاردەیە)) (SP (NP (AVP (JJS زۆرترین)) (NN پلە)) (VP (VP (PP (IN بۆ) (RB خوارەوە)) (VBI دابەزیوە)) (SL-CC (CC كە) (SL (VP (NUM 13) (VP (NN-VBE پلەیە)))))))) (SENT .))"}
+{"id": 1754, "prediction": "(S (NP-SUB (PRPS ئەو)) (VP (VP (ADVP (RB زۆر)) (VP (PP (IN بە) (NP (NN-PX دڵنیاییەوە))) (VP (VBT-PRPB رایگەیاند)))) (COMMA ،) (SP (PP (IN لە) (NP (NN-TA مۆندیالی) (AVP (JJ داهاتووش)))) (VP (UH هەر) (VP (NP (PRPR-PRPB خۆی)) (VP (NP (NN راهێنەر)) (VBE-PRPB دەبێت)))))) (SENT .))"}
+{"id": 1755, "prediction": "(S (SR (NP-SUB (NN-TA سەرۆکی) (NP (NN-TA یانەی) (NNP بارسێلۆنا))) (VP (VBT-PRPB پێیوایە)) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NP (NN-PRPB توانایان)) (VBT هەیە))) (SENT .))"}
+{"id": 1757, "prediction": "(S (NP-EMP (EMP )) (VP (PP (IN بە) (NP (JJD ئەم) (NN-DE زوانە))) (VP (NP (NN-TA هەواڵی) (AVP (JJ خۆش))) (VP (VBT-PRPB دەبیستن)))) (SENT .))"}
+{"id": 1760, "prediction": "(S (NP-SUB (NNP فەڕەنسا)) (VP (NP (AVP (JJ نزیکەی)) (NP (NUM 16) (NP (NN ساڵە)))) (VP (PP (IN لە) (NP (NNP-PRPB ئیسپانیای))) (VBT نەبردووەتەوە))) (SENT .))"}
+{"id": 1776, "prediction": "(S (NP-SUB (NN-TA ساڵی) (AVP (JJ رابردوو))) (VP (NP (NUM 500) (NP (NN هەزار)) (NN تۆن)) (VP (NP (NN-TA گەنمی) (NP (NN-TA هەرێمی) (NNP کوردستان))) (VBT وەرگیرا))) (SENT .))"}
+{"id": 1783, "prediction": "(S (NP-SUB (NNP عێراق)) (VP (NP (INF-TA هەناردەی) (NP (NN-PRPB نەوتی))) (VP (PP (IN بۆ) (NNP ئوردن)) (VBT راگرت))) (SENT .))"}
+{"id": 1784, "prediction": "(S (NP-SUB (NNP کارگرووپ)) (VP (NP (NN-TA مۆڵەتی) (INF-TA پەرەپێدانی)) (VP (AVP (IN لە) (NP (CNUM دوو) (NP (NN-TA کێڵگەی) (AVP (JJ نەوتیی) (AVP (JJ نوێ)))))) (VP (PP (IN لە) (NNP عێراق)) (VBT وەرگرت)))) (SENT .))"}
+{"id": 1787, "prediction": "(S (NP-SUB (NN-TA بەرهەمی) (NN چیمەنتۆ)) (VP (PP (IN لە) (NNP عێراق)) (VBI زیادبووە)) (SENT .))"}
+{"id": 1793, "prediction": "(S (NP-SUB (NN-TA پارێزگاری) (NNP دهۆک)) (VP (PP (IN لەگەڵ) (NP (NP-D (NN-DE-PL لایەنە)) (JJ پەیوەندیدارەکان))) (VP (NP (INF-TA جێبەجێکردنی) (NP (NN-TA پرۆژەی) (NNP هشکەڕۆ))) (VP (VBT-PRPB تاوتوێدەکات)))) (SENT .))"}
+{"id": 1794, "prediction": "(S (PP (IN لە) (NP (NNP-TA ورمێی) (NP (NN-TA ڕۆژهەڵاتی) (NNP کوردستان)))) (VP (NN-TA وەرزی) (VP (NP (NN-TA چنینەوەی)) (NN-VBE گوڵە))) (SENT .))"}
+{"id": 1795, "prediction": "(S (NP-SUB (NN-TA هەرێمی) (NNP کوردستان)) (VP (VP (VBT-PRPB هەوڵدەدات)) (SP (NP-SUB (NN بازاڕ)) (VP (PP (IN بۆ) (NP (INF-TA ساغکردنەوەی) (NP (NN-TA بەرهەمی) (NN پەلەوەر)))) (VBT-PRPB پەیدابکات)))) (SENT .))"}
+{"id": 1799, "prediction": "(S (NP-SUB (NP-SUB (NNP ئەپیکور)) (PUNC :)) (VP (NP (NN گۆرانکاری)) (VP (PP (IN لە) (NP-D (NN-DE-PL گرێبەستەکان))) (VP (PP (IN لە) (NP (NN-TA کاتی) (INF ڕێککەوتن))) (VP (VBT-PRPB لەبەرچاودەگرێت))))) (SENT .))"}
+{"id": 1801, "prediction": "(S (NP-SUB (NP-SUB (NN-TA بەڕێوەبەری) (NN-TA گشتی) (NN کشتوکاڵی) (NNP هەولێر)) (PUNC :)) (VP (ADVP (RB ئەمساڵ)) (VP (NP (INF-TA هەناردەکردنی) (NN پەتاتە)) (VP (VP (VBT-PRPB دەکەینە)) (NP (CNUM سێ) (NN هێندە))))) (SENT .))"}
+{"id": 1802, "prediction": "(S (NP-SUB (NN-TA ڕیسایکلینی) (NN قیر)) (VP (NP (NP (INF-TA تێچووی) (NP (CNUM سی))) (PP (IN لە) (NP (CNUM سەدی) (NP (NP-D (NN-DE-PL-TA پرۆژەکانی)) (NP (INF قیرتاوکردنی)))))) (VBT کەمکردووەتەوە)) (SENT .))"}
+{"id": 1807, "prediction": "(S (NP-SUB (NN حکوومەت)) (VP (NP (NN-TA بازاڕی) (AVP (JJR زیاتر))) (VP (PP (IN بۆ) (NP (INF-TA ساخکردنەوەی) (NP (NN-TA بەرهەمی) (NN هەنگوین)))) (VBT-PRPB دەڕەخسێنێت))) (SENT .))"}
+{"id": 1808, "prediction": "(S (NP-SUB (IN لە) (NNP کورستان)) (VP (NP (IN لە) (NP (NN-TA ماوەی) (NP (NN-TA کابینەی) (CNUM نۆیەم)))) (VP (AVP (JJR زیاتر)) (VP (PP (IN لە) (NP (CNUM (CNUM هەشت) (CNUM هەزار)) (NN کۆمپانیا))) (VP (VBT-PRPB تۆمارکراون))))) (SENT .))"}
+{"id": 1814, "prediction": "(S (PP (IN بە) (NP (INF-TA ئامادەبوونی) (NP (NN-TA سەرۆکی) (NN حکوومەت)))) (VP (NP (NN-TA پردی) (NP-C (NP-C (NNP ڕانیە)) (PUNC -) (NN بنگرد))) (VP (VBT-PRPB دەکرێتەوە))) (SENT .))"}
+{"id": 1823, "prediction": "(S (PP (IN لە) (NP (NN-TA ژووری) (NP-C (NN بازرگانی) (CC و) (NN پیشەسازی) (NNP هەولێر)))) (VP (NP (NP (NN گفتوگۆ)) (PP (IN لەسەر) (NP (NN-TA پڕۆژەی) (NP (NN-TA ئۆتۆمبێلی) (AVP (JJ کارەبایی)))))) (VBT کرا)) (SENT .))"}
+{"id": 1824, "prediction": "(S (Sc (SR (NP-SUB (NNP مەسرور) (NNP بارزانی)) (VP (NP (NN-TA بەردی) (NP (NN-TA بناغەی) (NP (AVP (JJ ژمارەیەک)) (NN-PRPB پرۆژەی)))) (VP (PP (IN لە) (NNP سۆران)) (VBT دانا)))) (SL-CC (CC و) (SL (VP (NP-D (NN-INDE-PRPB پرۆژەیەکیشی)) (VP (VBT کردەوە))))) (SENT .)))"}
+{"id": 1830, "prediction": "(S (NP-EMP (EMP )) (VP (ADVP (RB دوێنێ)) (VP (NP (NN-INDE-PRPB گۆڤارێکم)) (VBT کڕی))) (SENT .))"}
+{"id": 1831, "prediction": "(S (NP-EMP (EMP )) (VP (ADVP (RB دوێنی)) (VP (VP (VBI-PRPB چووم)) (PP (IN بۆ) (NP (NN ماڵی) (NP-D (NN-DE-PRPB هاوڕێکەم)))))) (SENT .))"}
+{"id": 1839, "prediction": "(S (NP-EMP (EMP )) (VP (AUXW ڕەنگە) (VP (PP (IN لە) (NP-D (NN-DE-PX ژوورەکەدا))) (VP (VBI-PRPB خەوتبێتن)))) (SENT .))"}
+{"id": 1840, "prediction": "(S (NP-EMP (EMP )) (VP (NP (CNUM دوو) (NN پارچە)) (VP (NP (NN قوماشی) (AVP (JJ-PRPB جوانی))) (VBT کڕی))) (SENT .))"}
+{"id": 1841, "prediction": "(S (NP-EMP (EMP )) (VP (NP (CNUM دوو) (NP (NN جووت) (NP (JJ-PRPB پێڵاوم)))) (VBT هەیە)) (SENT .))"}
+{"id": 1842, "prediction": "(S (NP-EMP (EMP )) (VP (NP (CNUM دوو) (NN دانە)) (VP (NP (NN-PRPB دەرگام)) (VBT بۆیەکرد))) (SENT .))"}
+{"id": 1845, "prediction": "(S (NP-EMP (EMP )) (VP (NP (CNUM دوو) (NP (NN-PRPB چیرۆکم))) (VBT خوێندەوە)) (SENT .))"}
+{"id": 1861, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB ڕۆژنامەکەم)) (VP (PP (IN بە) (INF پاڵکەوتنەوە)) (VBT خوێندووەتەوە))) (SENT .))"}
+{"id": 1867, "prediction": "(S (NP-EMP (EMP )) (VP (VP (VBT-PRPB دەمنێرێت)) (PP (IN بۆ) (NN بازاڕ))) (SENT .))"}
+{"id": 1869, "prediction": "(S (NP-SUB (ADVP (RB دوێنێ)) (NP-C (NN-DE-PL دیوارەکان) (CC و) (NP-D (NN-DE-PL سەربانەکان)))) (VP (VBT-PRPB سواخدران)) (SENT .))"}
+{"id": 1877, "prediction": "(S (NP-SUB (NN دڵسووتاو) (CC و) (NN-PL ماڵڕماوان)) (VP (VBT-PRPB یارمەتیدەدرێن)) (SENT .))"}
+{"id": 1879, "prediction": "(S (NP-SUB (NN دەستپاکی)) (VP (NP-D (NN-INDE ڕەوشتێکی)) (VP (JJ-VBE باشە))) (SENT .))"}
+{"id": 1888, "prediction": "(S (NP-SUB (NN زەوی)) (VP (NP (NN-TA ئارەزووی) (NP (NN-PRPB بارانی))) (VBT دەکرد)) (SENT .))"}
+{"id": 1889, "prediction": "(S (NP-SUB (NN زەوی)) (VP (PP (IN بە) (NP (NN دەوری) (NN-PX ڕۆژدا))) (VP (VBI-PRPB دەسوڕێتەوە))) (SENT .))"}
+{"id": 1895, "prediction": "(S (NP-SUB (NN-DE-PL دێھاتەکانی) (NNP کوردستان)) (VP (VBT-PRPB ئاوەدانکرانەوە)) (SENT .))"}
+{"id": 1899, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB دیارییەکەم)) (VP (PP (IN بۆ) (NP-D (NN-DE-PL خوێندکارەکان))) (VBT ئامادەکردووە))) (SENT .))"}
+{"id": 1907, "prediction": "(S (NP-SUB (NNP ڕزگار)) (VP (PP (IN بە) (NN ئۆتۆمبێل)) (VP (VBI ڕۆیشت))) (SENT .))"}
+{"id": 1909, "prediction": "(S (NP-SUB (NNP سارە)) (VP (NP (NN-PRPB پارەی)) (VP (PP (IN لە) (NN-PRPB باوکم)) (VP (PP (IN بۆ) (NNP سایە)) (VBT وەرگرت)))) (SENT .))"}
+{"id": 1915, "prediction": "(S (NP-SUB (NN درەختی) (JJ سەوز)) (VP (JJ-VBE جوانە)) (SENT .))"}
+{"id": 1917, "prediction": "(S (NP-SUB (NN-TA دەنگی) (NP (NN کەوی) (NN-PRPB کوێستان))) (VP (JJ-VBE خۆشە)) (SENT .))"}
+{"id": 1918, "prediction": "(S (NP-SUB (NN-PL-TA زانایانی) (NN کورد)) (VP (NP (NN-PRPB زانستیان)) (VBT پێشخست)) (SENT .))"}
+{"id": 1922, "prediction": "(S (NP-SUB (NP-SUB (NN درۆزن)) (COMMA ،)) (VP (NN دوژمنی) (VP (NN-VBE خوایە))) (SENT .))"}
+{"id": 1925, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB دەزانم)) (COMMA ،)) (SL-CC (CC کە) (SL (NP-SUB (PRPS ئێوە)) (VP (NP-D (NN-DE-PLPB نەمامەکانتان)) (VP (VBT ڕواندووە)))))) (SENT .))"}
+{"id": 1937, "prediction": "(S (NP-EMP (EMP )) (VP (ADVP (RB دوێنێ)) (VP (NP (NN-INDE-PRPB گۆڤارێکم)) (VBT کڕی))) (SENT .))"}
+{"id": 1938, "prediction": "(S (NP-EMP (EMP )) (VP (ADVP (RB دوێنی)) (VP (VP (VBI-PRPB چووم)) (PP (IN بۆ) (NP (NN ماڵی) (NP-D (NN-DE-PRPB هاوڕێکەم)))))) (SENT .))"}
+{"id": 1946, "prediction": "(S (NP-EMP (EMP )) (VP (AUXW ڕەنگە) (VP (PP (IN لە) (NP-D (NN-DE-PX ژوورەکەدا))) (VP (VBI-PRPB خەوتبێتن)))) (SENT .))"}
+{"id": 1947, "prediction": "(S (NP-EMP (EMP )) (VP (NP (CNUM دوو) (NN پارچە)) (VP (NP (NN قوماشی) (AVP (JJ-PRPB جوانی))) (VBT کڕی))) (SENT .))"}
+{"id": 1948, "prediction": "(S (NP-EMP (EMP )) (VP (NP (CNUM دوو) (NP (NN جووت) (NP (JJ-PRPB پێڵاوم)))) (VBT هەیە)) (SENT .))"}
+{"id": 1949, "prediction": "(S (NP-EMP (EMP )) (VP (NP (CNUM دوو) (NN دانە)) (VP (NP (NN-PRPB دەرگام)) (VBT بۆیەکرد))) (SENT .))"}
+{"id": 1952, "prediction": "(S (NP-EMP (EMP )) (VP (NP (CNUM دوو) (NP (NN-PRPB چیرۆکم))) (VBT خوێندەوە)) (SENT .))"}
+{"id": 1968, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB ڕۆژنامەکەم)) (VP (PP (IN بە) (INF پاڵکەوتنەوە)) (VBT خوێندووەتەوە))) (SENT .))"}
+{"id": 1974, "prediction": "(S (NP-EMP (EMP )) (VP (VP (VBT-PRPB دەمنێرێت)) (PP (IN بۆ) (NN بازاڕ))) (SENT .))"}
+{"id": 1976, "prediction": "(S (NP-SUB (ADVP (RB دوێنێ)) (NP-C (NN-DE-PL دیوارەکان) (CC و) (NP-D (NN-DE-PL سەربانەکان)))) (VP (VBT-PRPB سواخدران)) (SENT .))"}
+{"id": 1984, "prediction": "(S (NP-SUB (NN دڵسووتاو) (CC و) (NN-PL ماڵڕماوان)) (VP (VBT-PRPB یارمەتیدەدرێن)) (SENT .))"}
+{"id": 1986, "prediction": "(S (NP-SUB (NN دەستپاکی)) (VP (NP-D (NN-INDE ڕەوشتێکی)) (VP (JJ-VBE باشە))) (SENT .))"}
+{"id": 1995, "prediction": "(S (NP-SUB (NN زەوی)) (VP (NP (NN-TA ئارەزووی) (NP (NN-PRPB بارانی))) (VBT دەکرد)) (SENT .))"}
+{"id": 1996, "prediction": "(S (NP-SUB (NN زەوی)) (VP (PP (IN بە) (NP (NN دەوری) (NN-PX ڕۆژدا))) (VP (VBI-PRPB دەسوڕێتەوە))) (SENT .))"}
+{"id": 2002, "prediction": "(S (NP-SUB (NN-DE-PL دێھاتەکانی) (NNP کوردستان)) (VP (VBT-PRPB ئاوەدانکرانەوە)) (SENT .))"}
+{"id": 2006, "prediction": "(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB دیارییەکەم)) (VP (PP (IN بۆ) (NP-D (NN-DE-PL خوێندکارەکان))) (VBT ئامادەکردووە))) (SENT .))"}
+{"id": 2014, "prediction": "(S (NP-SUB (NNP ڕزگار)) (VP (PP (IN بە) (NN ئۆتۆمبێل)) (VP (VBI ڕۆیشت))) (SENT .))"}
+{"id": 2016, "prediction": "(S (NP-SUB (NNP سارە)) (VP (NP (NN-PRPB پارەی)) (VP (PP (IN لە) (NN-PRPB باوکم)) (VP (PP (IN بۆ) (NNP سایە)) (VBT وەرگرت)))) (SENT .))"}
+{"id": 2022, "prediction": "(S (NP-SUB (NN درەختی) (JJ سەوز)) (VP (JJ-VBE جوانە)) (SENT .))"}
+{"id": 2024, "prediction": "(S (NP-SUB (NN-TA دەنگی) (NP (NN کەوی) (NN-PRPB کوێستان))) (VP (JJ-VBE خۆشە)) (SENT .))"}
+{"id": 2025, "prediction": "(S (NP-SUB (NN-PL-TA زانایانی) (NN کورد)) (VP (NP (NN-PRPB زانستیان)) (VBT پێشخست)) (SENT .))"}
+{"id": 2029, "prediction": "(S (NP-SUB (NP-SUB (NN درۆزن)) (COMMA ،)) (VP (NN دوژمنی) (VP (NN-VBE خوایە))) (SENT .))"}
+{"id": 2032, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB دەزانم)) (COMMA ،)) (SL-CC (CC کە) (SL (NP-SUB (PRPS ئێوە)) (VP (NP-D (NN-DE-PLPB نەمامەکانتان)) (VP (VBT ڕواندووە)))))) (SENT .))"}
+{"id": 2054, "prediction": "(S (NP-SUB (NP-SUB (NN-PL-TA خوێندکارانی) (NP (AVP (JJD ئەم)) (NP-D (NN-DE پۆلە)))) (COMMA ،)) (VP (NP (PRPD-PRPB هەموویان)) (VP (AVP (JJ زیرەک)) (VP (CC و) (VP (JJ-VBE دڵسۆزن))))) (SENT .))"}
+{"id": 2062, "prediction": "(S (Sc (SR (NP-SUB (PRPS ئێمە)) (VP (NN-VBE یاریزانین)) (COMMA ،)) (SL-CC (CC بۆیە) (SL (NP-EMP (EMP )) (VP (PP (IN بۆ) (INF سەرکەوتن)) (VP (VBI-PRPB تێدەکۆشین))))) (SENT .)))"}
+{"id": 2064, "prediction": "(S (NP-SUB (NP-D (NN-DE خوێندکارە)) (AVP (JJ نوێیەکە))) (VP (PP (IN لە) (NP (NN-TA پۆلی) (CNUM چوارەمدا))) (VBT وەرگیرا)) (SENT .))"}
+{"id": 2066, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL کارمەندە)) (AVP (JJ چالاکەکان))) (VP (NP (NP-D (NN-INDE پاداشتێکی)) (AVP (JJ-PRPB داراییان))) (VP (PP (IN لە) (NN بەڕێوەبەر)) (VBT وەرگرت))) (SENT .))"}
+{"id": 2067, "prediction": "(S (NP-SUB (NN-TA گەلی) (AVP (JJ تێكۆشەر))) (VP (ADVP (RB هەرگیز)) (VP (NP (NN-PRPB ملی)) (VP (PP (IN بۆ) (NN-PL داگیرکەران)) (VP (NP (NN کەچ)) (VBT نەکردووە))))) (SENT .))"}
+{"id": 2073, "prediction": "(S (NP-SUB (NP-D (NN-DE خوشکە)) (AVP (JJ گەورەکەم))) (VP (NP-D (NN-INDE دیارییەکی)) (VP (PP (IN بۆ) (NP (NP-D (NN-DE منداڵە)) (JJ بچووکەکە))) (VBT کڕی))) (SENT .))"}
+{"id": 2074, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN بەیانی)) (VP (VBI هات)) (COMMA ،))) (SL (NP-SUB (PRPD-PRPB هەموومان)) (VP (VP (VBI-PRPB دەچین)) (PP (IN بۆ) (NN کار))))) (SENT .))"}
+{"id": 2082, "prediction": "(S (NP-SUB (NP-D (NN-INDE شاعێرێکی)) (AVP (JJ لاو))) (VP (NP (NP-D (NN-INDE شیعرێکی)) (AVP (JJ جوانی))) (VP (PP (IN بۆ) (NP (NN-PRPB دایکی))) (VBT نوسی))) (SENT .))"}
+{"id": 2099, "prediction": "(S (NP-SUB (NNP بەرشەلۆنە)) (VP (PP (IN بە) (NN فەرمی)) (VP (NP (NN گرێبەستی)) (VP (PP (IN لەگەڵ) (NP (NP-D (NN-INDE یاریزانێکی)) (NP (NN-TA لاوی) (NNP پورتوگالی)))) (VBT واژۆکرد)))) (SENT .))"}
+{"id": 2102, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB نازانرێت)) (COMMA ،)) (SL-CC (CC کە) (SL (NP-SUB (ADVP (RB ئایا)) (NP (RB سبەی) (NN-DE-PL شەمەندەفەرەکان))) (VP (VP (NP (NN دەست)) (VP (PP (IN بە) (NN کار)) (VP (VBT-PRPB دەکەنەوە)))) (NP-C (CC یان) (RB نا)))))) (SENT .))"}
+{"id": 2106, "prediction": "(S (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-TA هاوکاریی) (PRPR یەکتر)) (VP (VBT-PRPB نەکەین)))) (COMMA ،) (SL (NP-EMP (EMP )) (VP (ADVP (RB هەرگیز)) (VP (VP (VBT-PRPB ناتوانین)) (SP (NP (AVP (JJD ئەم)) (NP-D (NN-DE پرۆژەیە))) (VP (VBT تەواو بکەین)))))) (SENT .))"}
+{"id": 2107, "prediction": "(S (NP-SUB (NN-PL-TA شارەزایانی) (NN تەکنەلۆژیا)) (VP (NP (NN هۆشداریی)) (VP (PP (IN لە) (NP (INF-TA بەکارهێنانی) (NP (NN-TA زیرەکیی) (AVP (JJ دەستکرد))))) (VBT-PRPB دەدەن))) (SENT .))"}
+{"id": 2109, "prediction": "(S (NP-SUB (NN-DE-PL پزیشکان)) (VP (NP (VP (NP (NN-TA ئامۆژگاریی) (NN-PL دایکان)) (VP (VBT-PRPB دەکەن))) (CC کە) (NP (NN-TA شیری) (AVP (JJ سرووشتی)))) (VP (VP (VBT-PRPB بدەن)) (PP (IN بە) (NP-D (NN-DE-PLPB منداڵەکانیان))))) (SENT .))"}
+{"id": 2111, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL ڕاپۆرتە)) (AVP (JJ جیهانییەکان))) (VP (NP (NN باس)) (VP (PP (IN لە) (NP (INF-TA بەرزبوونەوەی) (NP (NN-TA پلەی) (NP (NN-TA گەرمای) (NN زەوی))))) (VBT-PRPB دەکەن))) (SENT .))"}
+{"id": 2116, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (CC یان) (VP (AUXV دەبێت) (VP (ADVP (RB لێرە)) (VBI-PRPB بمێنیتەوە)))))) (COMMA ،) (SL-CC (CC یان) (SL (NP-EMP (EMP )) (VP (AUXV دەبێت) (VP (VP (VBI-PRPB بگەڕێیتەوە)) (PP (IN بۆ) (NP-D (NN-DE گوندەکە))))))) (SENT .))"}
+{"id": 2117, "prediction": "(S (NP-SUB (NN-TA کۆمپانیای) (NNP سامسۆنگ)) (VP (NP (NP-D (NN-INDE جۆرێکی)) (AVP-C (JJ نوێی) (NP (NN-TA مۆبایلی) (AVP (JJ پێشکەوتووی))))) (VP (VBT خستە) (NP (NN-PX بازاڕەوە)))) (SENT .))"}
+{"id": 2127, "prediction": "(S (NP-SUB (NN-TA زانکۆی) (NNP کوردستان)) (VP (NP (NP (CNUM دە) (NN-TA کورسیی)) (NP (INF-TA خوێندنی) (AVP (JJ-PRPB باڵای)))) (VP (PP (IN بۆ) (NN-DE-PL یەکەمەکان)) (VBT تەرخانکردووە))) (SENT .))"}
+{"id": 2135, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL گەشتیارە)) (AVP (JJ بیانییەکان))) (VP (PP (IN لە) (NN-PX هاویندا)) (VP (NP (NN ڕوو)) (VP (PP (IN لە) (NP (NP-D (NN-DE-PL هاوینەهەوارەکانی)) (NNP کوردستان))) (VBT-PRPB دەکەن)))) (SENT .))"}
+{"id": 2148, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN خۆر)) (VP (VBI هەڵهات)) (COMMA ،))) (SL (NP-SUB (AVP (JJ هەموو)) (NP-D (NN-DE-PL باڵندەکان))) (VP (NP (NN-PRPB دەستیان)) (VP (PP (IN بە) (INF خوێندن)) (VBT کرد))))) (SENT .))"}
+{"id": 2150, "prediction": "(S (Sc (SR-CC (CC هەرچەندە) (SR (NP-SUB (NN-DE-PRPB ئۆتۆمبێلەکەی)) (VP (AVP (JJ کۆن)) (VBE بوو)))) (COMMA ،)) (SL-CC (CC بەڵام) (SL (ADVP (RB بە) (NN خێرایی)) (VBI-PRPB دەڕۆیشت))) (SENT .))"}
+{"id": 2152, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-EMP (EMP )) (VP (VBI-PRPB یەکبگرین)))) (COMMA ،)) (SL (NP-SUB (NN دوژمن)) (VP (VP (VBT-PRPB ناتوانێت)) (SP (NP-D (NN-DE-PRPB وڵاتەکەمان)) (VP (VBT داگیر بکات))))) (SENT .))"}
+{"id": 2154, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-EMP (EMP )) (VP (VBT-PRPB بانگدرا)) (COMMA ،))) (SL (NP-SUB (PRPD-PRPB هەمووان)) (VP (VP (VBI-PRPB چوون)) (PP (IN بۆ) (NP-D (NN-DE مزگەوتەکە)))))) (SENT .))"}
+{"id": 2156, "prediction": "(S (Sc (Sc (SR (NP-EMP (EMP )) (VP (CC یان) (VP (AUXV دەبێت) (VP (NP-D (NN-DE نانەکە)) (VBT-PRPB بخۆیت)))))) (COMMA ،)) (SL-CC (CC یان) (SL (NP-EMP (EMP )) (VP (AUXV دەبێت) (VP (VBT-PRPB بیبەیت) (PP (IN بۆ) (NP-D (NN-DE منداڵەکە))))))) (SENT .))"}
+{"id": 2161, "prediction": "(S (NP-SUB (NP-D (NN-DE ئەندازیارە)) (AVP (JJ شارەزاکە))) (VP (NP (NN-TA نەخشەی) (NP-D (NN-DE-PRPB خانووەکەی))) (VP (ADVP (RB بە) (RB وردی)) (VBT کێشا))) (SENT .))"}
+{"id": 2164, "prediction": "(S (Sc (SR (NP-SUB (AVP (JJ ئەو)) (NP-D (NN-DE کچەی))) (VP (CC کە) (VP (ADVP (RB-PRPB باشی)) (VBT دەخوێند))) (COMMA ،)) (SL (VP (ADVP (RB بەیەکەم)) (VP (VBI دەرچوو)))) (SENT .)))"}
+{"id": 2165, "prediction": "(S (NP-SUB (NN-DE-PL جوتیارەکان)) (VP (NP (NN-DE-PB نەمامەکانیان)) (VP (PP (IN لە) (NP (NP-D (NN-DE باخچە)) (JJ نوێیەکەدا))) (VBT چاند))) (SENT .))"}
+{"id": 2166, "prediction": "(S (Sc (SR-CC (CC چونکە) (SR (NP-SUB (NN-DE-PRPB مۆبایلەکەی)) (VP (VBT شکابوو)) (COMMA ،))) (SL (NP-EMP (EMP )) (VP (VP (VBT-PRPB نەیتوانی)) (SP (NP (NN تەلەفۆن)) (VP (VBT بکات)))))) (SENT .))"}
+{"id": 2169, "prediction": "(S (NP-SUB (NN-DE-PL پێشمەرگەکان)) (VP (PP (IN بە) (NN ئازایەتی)) (VP (NP (NN بەرگرییان)) (VP (PP (IN لە) (NN خاک)) (VBT کرد)))) (SENT .))"}
+{"id": 2175, "prediction": "(S (NP-SUB (NN-DE-PL کارمەندەکان)) (VP (NP (AVP (JJ هەموو)) (NP-D (NN-INDE بەیانییەک))) (VP (ADVP (RB زوو)) (VP (VP (VBI-PRPB دێن)) (PP (IN بۆ) (NP (NN سەر) (NN کار)))))) (SENT .))"}
+{"id": 2181, "prediction": "(S (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (NN-DE-PRPB هەواڵەکەم)) (VP (VBT بیست)) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NP-SUB (NN-PRPB دڵم)) (VP (AVP (JJ زۆر)) (VP (AVP (JJ خۆش)) (VBE بوو))))) (SENT .))"}
+{"id": 2185, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN شەو)) (VP (VBI داهات)) (COMMA ،))) (SL (NP-SUB (AVP (JJ هەموو)) (NP-D (NN-DE گوندەکە))) (VP (AVP (JJ بێدەنگ)) (VBE بوو)))) (SENT .))"}
+{"id": 2187, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-EMP (EMP )) (VP (VBI-PRPB هەوڵنەدەین)) (COMMA ،))) (SL (NP-EMP (EMP )) (VP (VP (VBT-PRPB ناتوانین)) (SP (PP (RB بەسەر) (NP-D (NN-DE-PX کێشەکاندا))) (VP (VBI سەربکەوین)))))) (SENT .))"}
+{"id": 2194, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-EMP (EMP )) (VP (NP (NN-TA بانگی) (ADVP (RB ئێوارە))) (VBT درا)))) (COMMA ،)) (SL (NP-SUB (AVP (JJ هەموو)) (NN گەڕەک)) (VP (AVP (JJ بێدەنگ)) (VBE بوو))) (SENT .))"}
+{"id": 2202, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN خۆر)) (VP (VBI هەڵهات)) (COMMA ،))) (SL (NP-SUB (NN شەونم)) (VP (ADVP (RB لەسەر) (NP (NP-D (NN-DE-PL گەڵاکان)))) (VBI-PRPB وشکبووەوە)))) (SENT .))"}
+{"id": 2211, "prediction": "(S (NP-SUB (NN-TA وەزارەتی) (NN تەندروستی)) (VP (NP (NP (NN ڕێنمایی)) (AVP (JJ-PRPB نوێی))) (VP (PP (IN بۆ) (NP (INF-TA خۆپاراستن) (PP (IN لە) (NNP ئەنفلۆنزا)))) (VBT بڵاوکردەوە))) (SENT .))"}
+{"id": 2213, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL هێزەکانی)) (NP (NN ته‌ناهی))) (VP (PP (IN له‌) (NP (NN-TA پارێزگای) (NNP نه‌ینه‌وا))) (VP (NP (NN-INDE-PRPB كه‌سێكیان)) (VBT ده‌ستگیركرد))) (SENT .))"}
+{"id": 2227, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL کرێکارە)) (AVP (JJ ماندووەکان))) (VP (PP (IN لە) (NP (NN ژێر) (NP (NN-TA تیشکی) (NN-PX خۆردا)))) (VP (NP (NN-PRPB کاریان)) (VBT دەکرد))) (SENT .))"}
+{"id": 2230, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (CC یان) (VP (AUXV دەبێت) (VP (ADVP (RB لێرە)) (VBI-PRPB بمێنیتەوە)))))) (COMMA ،) (SL-CC (CC یان) (SL (NP-EMP (EMP )) (VP (AUXV دەبێت) (VP (PP (IN لەگەڵ) (PRPS من)) (VP (VBI-PRPB بێیت) (PP (IN بۆ) (NN بازاڕ))))))) (SENT .))"}
+{"id": 2232, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-EMP (EMP )) (VP (NP (NN-TA سەیری) (NP-D (NN-DE-PLPB وێنەکانم))) (VBT دەکرد)))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NP (NN-PRPB بیرم)) (VP (PP (IN لە) (NN ڕابردوو)) (VBT دەکردەوە)))) (SENT .))"}
+{"id": 2233, "prediction": "(S (NP-SUB (NP (NN پێشمەرگە)) (AVP (JJ قارەمانەکان))) (VP (PP (IN بە) (NP (CNUM یەک) (NN دەنگ))) (VP (NP (NN-TA سروودی) (NP (NNP-PRPB نیشتمانییان))) (VBT دەگوت))) (SENT .))"}
+{"id": 2237, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN کارەبا)) (VP (VBE-PRPB نەبێت)))) (COMMA ،)) (SL (NP-SUB (AVP (JJ زۆربەی)) (NP (NP-D (NN-DE-PL کارگە)) (AVP (JJ گەورەکان)))) (VP (PP (IN لە) (NN کار)) (VBI-PRPB دەکەون))) (SENT .))"}
+{"id": 2242, "prediction": "(S (NP-SUB (NN-TA باڵوێزی) (NNP ئەمریکا)) (VP (PP (IN لەگەڵ) (NP (NN-TA سەرۆکی) (NNP هەرێم))) (VP (NP (NP-D (NN-INDE کۆبوونەوەیەکی)) (AVP (JJ گرنگی))) (VBT ئەنجامدا))) (SENT .))"}
+{"id": 2250, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN باران)) (VP (VBI ببارێت)) (COMMA ،))) (SL (NP-SUB (NN-DE-PL گەنمەکان)) (VP (ADVP (RB بە) (RB باشی)) (VBI-PRPB شیندەبن)))) (SENT .))"}
+{"id": 2258, "prediction": "(S (Sc (SR-CC (CC چونکە) (SR (NP-SUB (NN-DE-PRPB مۆبایلەکەی)) (VP (NP (NN شەحن)) (VBE نەبوو)))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (VP (VBT-PRPB نەیتوانی)) (SP (NP (NN تەلەفۆن)) (VP (PP (IN بۆ) (NN-PRPB دایکی)) (VBT بکات))))) (SENT .))"}
+{"id": 2261, "prediction": "(S (NP-SUB (NP-D (NN-INDE هونەرمەندێکی)) (AVP (JJ شێوەکار))) (VP (NP (NP-D (NN-INDE تابلۆیەکی)) (AVP (JJ نایابی))) (VP (PP (IN لەسەر) (NP (NN-TA جینۆسایدی) (NN کورد))) (VBT کێشا))) (SENT .))"}
+{"id": 2262, "prediction": "(S (SR (NP-EMP (EMP )) (VP (ADVP (RB ئایا)) (VP (VBT-PRPB دەزانیت)))) (SL-CC (CC کە) (SL (NP-SUB (CNUM یەکەم) (NN زانکۆ)) (VP (PP (IN لە) (NNP کوردستان)) (VP (ADVP (RB کەی)) (VBT دامەزرا))))) (SENT ؟))"}
+{"id": 2264, "prediction": "(S (Sc (SR-CC (CC هەرچەندە) (SR (NP-SUB (NN بارانیش)) (VP (VBI ببارێت)) (COMMA ،))) (SL (NP-SUB (PRPS ئێمە)) (VP (VP (VBI-PRPB دەچین)) (PP (IN بۆ) (NP-D (NN-DE گەشتەکە)))))) (SENT .))"}
+{"id": 2266, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB نازانیت))) (SL-CC (CC کە) (SL (ADVP (ADVP (RB ئایا)) (NP (NP (PRPS ئەو)) (ADVP (RB سبەی)))) (VP (VP (VP (VBI-PRPB دێتەوە)) (PP (IN بۆ) (NN کار))) (NP-C (CC یان) (RB نا)))))) (SENT .))"}
+{"id": 2269, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL باڵندە)) (AVP (JJ کۆچەرییەکان))) (VP (PP (IN لە) (NP (NN-TA وەرزی) (NN-PX بەهاردا))) (VP (VP (VBI-PRPB دەگەڕێنەوە)) (PP (IN بۆ) (NNP کوردستان)))) (SENT .))"}
+{"id": 2274, "prediction": "(S (Sc (SR-CC (CC چونکە) (SR (NP-SUB (NN-DE-PL تاقیکردنەوەکان)) (VP (VBI-PRPB نزیکبوونەتەوە))))) (COMMA ،) (SL (NP-SUB (NN-DE-PL کتێبخانەکان)) (VP (VP (JJ-VBE-PB پڕن)) (PP (IN لە) (NN قوتابی)))) (SENT .))"}
+{"id": 2275, "prediction": "(S (NP-SUB (NN-TA وەزارەتی) (NN شارەوانی)) (VP (NP (NN-TA بڕیاری) (NP (INF-TA پاراستنی) (NP (NP-D (NN-DE-PL شوێنەوارە)) (AVP (JJ-PRPB مێژووییەکانی))))) (VBT دەرکرد)) (SENT .))"}
+{"id": 2294, "prediction": "(S (NP-SUB (NP (NN پێشمەرگە)) (AVP (JJ قارەمانەکان))) (VP (PP (IN بە) (NP (NN-TA گیانی) (PRPR-PRPB خۆیان))) (VP (NP (NN-TA خاکی) (NP (NN-PRPB نیشتمانیان))) (VBT پاراستووە))) (SENT .))"}
+{"id": 2296, "prediction": "(S (NP-SUB (NN-TA شارەوانیی) (NP-D (NN-DE شارەکە))) (VP (NP (NN-TA پڕۆژەی) (NP (INF-TA ڕووناککردنەوەی) (NP (NP-D (NN-DE-PL-PRPB شەقامەکانی))))) (VBT دەستپێکرد)) (SENT .))"}
+{"id": 2301, "prediction": "(S (Sc (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (NN باران)) (VP (VBI باری))) (COMMA ،)) (SL (NP-SUB (NP (NN تۆز) (CC و) (NP (NN خۆڵی))) (NP (RB سەر) (NP-D (NN-DE-PL جادەکان)))) (VP (VBI-PRPB نەما))) (SENT .))"}
+{"id": 2309, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN-DE منداڵەکە)) (VP (VBI خەوت)) (COMMA ،))) (SL (NP-SUB (NN-PRPB دایکی)) (VP (NP (NN دەستی)) (VP (PP (IN بە) (NP (INF-TA خوێندنەوەی) (NN کتێب))) (VBT کرد))))) (SENT .))"}
+{"id": 2310, "prediction": "(S (NP-SUB (NN-PL-TA زانایانی) (NN فەلەکناسی)) (VP (NP (NN-TA دیمەنی) (NP (NP-D (NN-INDE گەلەئەستێرەیەکی)) (AVP (JJ-PRPB دوریان)))) (VBT تۆمارکرد)) (SENT .))"}
+{"id": 2315, "prediction": "(S (NP-SUB (NP-D (NN-DE ئەندازیارە)) (AVP (JJ لێهاتووەکە))) (VP (NP (NN-TA نەخشەی) (NP (NP-D (NN-DE پردە)) (JJ-PRPB نوێیەکەی))) (VP (ADVP (RB بە) (RB وردی)) (VBT کێشا))) (SENT .))"}
+{"id": 2323, "prediction": "(S (Sc (SR-CC (CC هەرچەندە) (SR (NP-SUB (NN-DE ئۆتۆمبێلەکە)) (VP (AVP (JJ کۆن)) (VBE بوو)))) (COMMA ،)) (SL-CC (CC بەڵام) (SL (ADVP (RB بە) (RB باشی)) (VP (NP (NN کار)) (VBT دەکرد)))) (SENT .))"}
+{"id": 2331, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB نازانیت))) (SL-CC (CC کە) (SL (NP-SUB (ADVP (ADVP (RB ئایا)) (ADVP (RB ئەمڕۆ))) (NN بازاڕ)) (VP (VP (JJ-VBE کراوەیە)) (SP (PP (IN بۆ) (NP (INF-TA کڕینی) (NP (NN-DE-PL کاڵاکان)))) (NP-C (CC یان) (RB نا))))))) (SENT .))"}
+{"id": 2344, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT زانراوە))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA زمانی) (NN دایک)) (VP (NN-TA ناسنامەی) (VP (NP (AVP (JJ هەر)) (NP-D (NN-INDE میللەتێکی))) (VP (NN-VBE تێکۆشەرە))))))) (SENT .))"}
+{"id": 2352, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL کرێکارە)) (AVP (JJ ماندووەکان))) (VP (PP (IN لە) (NP (NN ژێر) (NP (NN-TA تیشکی) (NP (NN-TA گەرمی) (NN-PX خۆردا))))) (VP (NP (NN-PRPB کاریان)) (VBT دەکرد))) (SENT .))"}
+{"id": 2354, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-TA پلەی) (NP (NN-TA گەرمای) (NN زەوی))) (VP (ADVP (RB بەردەوام)) (VBI-PRPB بەرزبێتەوە)) (COMMA ،))) (SL (NP-SUB (AVP (JJ زۆر)) (NP-D (NN ناوچە))) (VP (AVP (RB ژێرئاو)) (VP (VBI-PRPB دەکەون))))) (SENT .))"}
+{"id": 2364, "prediction": "(S (NP-SUB (NN-PL-TA زانایانی) (NN تەندروستی)) (VP (NP (NN هۆشداریی)) (VP (PP (IN لە) (NP (INF-TA بەکارهێنانی) (NP (AVP (JJ زۆری)) (NN مۆبایل)))) (VBT-PRPB دەدەن))) (SENT .))"}
+{"id": 2365, "prediction": "(S (Sc (SR-CC (CC هەرچەندە) (SR (NP-SUB (NN-DE-PL گرفتەکان)) (VP (AVP (JJ زۆر)) (VBE بوون)))) (COMMA ،)) (SL-CC (CC بەڵام) (SL (NP-SUB (NN-TA گەلی) (NN کورد)) (VP (NP (NN-PRPB کۆڵی)) (VBT نەدا)))) (SENT .))"}
+{"id": 2367, "prediction": "(S (Sc (Sc (CC کە) (SR (SR (NP-SUB (NN-TA کاتی) (NN زەردەپەڕ)) (VP (VBI هات))) (COMMA ،))) (SL (NP-SUB (NN-TA تیشکی) (NN خۆر)) (VP (ADVP (RB لەسەر) (NP-D (NN-DE-PL چیاکان))) (VBI کزبوو)))) (SENT .))"}
+{"id": 2368, "prediction": "(S (NP-SUB (NN-TA کۆمپانیای) (NNP ئەپڵ)) (VP (NP (NP-D (NN-INDE جۆرێکی)) (AVP-C (JJ نوێی) (NP (PP (IN لە)) (NP (NN-TA پاتریی) (NN مۆبایل))))) (VBT دروستکردووە)) (SENT .))"}
+{"id": 2370, "prediction": "(S (NP-SUB (NP-D (NN-INDE نووسەرێکی)) (AVP (JJ لاو))) (VP (NP (NP-D (NN-INDE وتارێکی)) (AVP (JJ نایابی))) (VP (PP (IN لەسەر) (NP (NN-TA مێژووی) (NN کورد))) (VBT بڵاوکردەوە))) (SENT .))"}
+{"id": 2376, "prediction": "(S (NP-SUB (NN-TA زانکۆی) (NNP کوردستان)) (VP (NP (NN-TA تاقیکردنەوەی) (NP (NN-TA خولی) (AVP (JJ-PRPB هاوینەی)))) (VP (PP (IN بە) (NN سەرفرازی)) (VBT ئەنجامدا))) (SENT .))"}
+{"id": 2377, "prediction": "(S (Sc (SR (NP-SUB (AVP (JJ ئەو)) (NP-D (NN-DE کچەی))) (VP (CC کە) (VP (ADVP (RB بە) (JJ جوانی)) (VBT-PRPB دەخوێنێت)))) (COMMA ،)) (SL (ADVP (RB هەمیشە)) (VP (NP (NN خەڵات)) (VBT دەکرێت))) (SENT .))"}
+{"id": 2379, "prediction": "(S (Sc (SR-CC (CC چونکە) (SR (NP-SUB (NN-DE-PRPB ئۆتۆمبێلەکەی)) (VP (VBT چاکنەبووەوە)) (COMMA ،))) (SL (NP-EMP (EMP )) (VP (VP (VBT-PRPB نەیتوانی)) (SP (NP-D (NN-DE گەشتەکە)) (VP (VBT ئەنجامبدات)))))) (SENT .))"}
+{"id": 2385, "prediction": "(S (Sc (SR (NP-SUB (NN باران)) (VP (ADVP (RB بە) (NN خوڕ)) (VP (VBI باری))) (COMMA ،)) (SL-CC (CC بۆیە) (SL (NP-EMP (EMP )) (VP (NP (NN-DE-PRPB گەشتەکەمان)) (VBT دواخست))))) (SENT .))"}
+{"id": 2387, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT زانراوە))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA زمانی) (NNP کوردی)) (COMMA ،) (VP (NN-TA ناسنامەی) (VP (NN-TA گەلی) (PRPS-VBE ئێمەیە)))))) (SENT .))"}
+{"id": 2388, "prediction": "(S (Sc (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (NN-DE-PRPB هەواڵەکەمان)) (VP (VBT بیست)) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (ADVP (RB یەکسەر)) (VP (NP (NN-PRPB تەلەفۆنمان)) (VP (PP (IN بۆ) (NN-PRPB باوکمان)) (VBT کرد)))))) (SENT .))"}
+{"id": 2395, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT زانراوە))) (SL-CC (CC کە) (SL (NP-SUB (NNP کوردستان)) (VP (NN-TA خاوەنی) (VP (CNUM سەدان) (NP (NN-TA ناوچەی) (AVP (JJ-VBE گەشتیارییە)))))))) (SENT .))"}
+{"id": 2403, "prediction": "(S (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (NP (NN بارانی)) (AVP (JJ بەخوڕ))) (VP (VBI باری))) (COMMA ،) (SL (NP-SUB (NN-TA ئاستی) (NP (NN-TA ئاوی) (NP (NN-TA دەریاچەی) (NNP دوکان)))) (VP (PP (IN بە) (NP (NP-D (NN-INDE شێوەیەکی)) (NN بەرچاو))) (VBI-PRPB بەرزبووەوە))) (SENT .))"}
+{"id": 2404, "prediction": "(S (NP-SUB (NN-PL-TA زانایانی) (NP (NN-TA بواری) (NN گەردوونناسی))) (VP (NP (NP-D (NN-INDE-PRPB هەسارەیەکی)) (AVP (JJ نوێیان))) (VP (PP (IN لە) (NP (NN-TA دەرەوەی) (NP (NN-TA کۆمەڵەی) (NN خۆر)))) (VBT دۆزییەوە))) (SENT .))"}
+{"id": 2405, "prediction": "(S (SR-CC (CC هەرچەندە) (SR (NP-SUB (NN-TA بارودۆخی) (NN ئابووری)) (VP (AVP (JJ سەخت)) (VBE بوو)))) (COMMA ،) (SL-CC (CC بەڵام) (SL (NP-SUB (NN-PL هاووڵاتییان)) (VP (NP (NN-PRPB کۆڵیان)) (VP (PP (IN لە) (NN تێکۆشان)) (VBT نەدا))))) (SENT .))"}
+{"id": 2418, "prediction": "(S (NP-SUB (NN-TA وڵاتی) (PRPS ئێمە)) (VP (PP (IN بە) (NP (NP (NP-D (NN-DE-PL شاخە)) (AVP (JJ بەرزەکانی))) (NP-C (CC و) (NP (NP-D (NN-DE سروشتە)) (JJ-PRPB جوانەکەی))))) (VBT ناسراوە)) (SENT .))"}
+{"id": 2428, "prediction": "(S (Sc (Sc (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (NN-DE-PRPB هەواڵەکەم)) (VP (VBT بیست)))) (COMMA ،) (SL (NP-SUB (NN-PRPB دڵم)) (VP (ADVP (RB یەکسەر)) (VP (AVP (JJ زۆر)) (VP (AVP (JJ خۆش)) (VBE بوو)))))) (SENT .))"}
+{"id": 2434, "prediction": "(S (NP-SUB (NN-DE-PL پزیشکەکان)) (VP (NP (NP (NP (NN ڕێنمایی)) (AVP (JJ-PRPB نوێیان))) (PP (IN بۆ) (NP (INF-TA پاراستنی) (NP (NN-TA تەندروستیی) (NP (NN-TA کۆئەندامی) (NN هەناسە)))))) (VBT بڵاوکردەوە)) (SENT .))"}
+{"id": 2435, "prediction": "(S (NP-SUB (NN شاعیر)) (VP (PP (PP (IN لە) (NP (NN ناو) (NP-D (NN-DE-PX قەسیدەکەیدا)))) (COMMA ،)) (VP (NP (NN-TA باسی) (NP (NN-DE-PL-TA ئازارەکانی) (NP-D (NN-DE-PRPB نەتەوەکەی)))) (VBT-PRPB دەکات))) (SENT .))"}
+{"id": 2442, "prediction": "(S (NP-SUB (NP-D (NN-INDE مامۆستایەکی)) (AVP (JJ لێهاتووی) (NN زانکۆ))) (VP (NP (NP (NP-D (NN-INDE توێژینەوەیەکی)) (AVP (JJ زانستی))) (PP (IN لەسەر) (NNP شێرپەنجە))) (VBT بڵاوکردەوە)) (SENT .))"}
+{"id": 2443, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-TA هاوکاریی) (AVP (JJ نێودەوڵەتی))) (VP (VBE-PRPB نەبێت)))) (COMMA ،)) (SL (NP (NN-TA قەیرانی) (NP (NN-TA ئابووری) (NP (NN جیهان)))) (VBT-PRPB دادەپۆشێت)) (SENT .))"}
+{"id": 2444, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL هێزەکانی)) (NP (INF-TA پاراستنی) (NN ژینگە))) (VP (NP (NN-PRPB ڕێگرییان)) (VP (PP (IN لە) (NP (INF-TA بڕینەوەی) (NP (NN-DE-PL دارستانەکان)))) (VBT کرد))) (SENT .))"}
+{"id": 2447, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (CC یان) (VP (AUXV دەبێت) (VP (NP (NP-D (NN-DE-PL لایەنە)) (AVP (JJ سیاسییەکان))) (VBT-PRPB یەکبگرن)))))) (COMMA ،) (SL-CC (CC یان) (SL (NP-SUB (NN وڵات)) (VP (PP (IN بەرەو) (NN ئاشوب)) (VBI-PRPB دەچێت)))) (SENT .))"}
+{"id": 2448, "prediction": "(S (NP-SUB (NP-DT (NN-TA بەرپرسی) (AVP (JJ باڵای))) (NNP یوئێن)) (VP (NP (NN-TA سەردانی) (NP (NN-TA کەمپی) (NP-D (NN-DE-PLPB ئاوارەکانی)))) (VP (PP (IN لە) (NNP دهۆک)) (VBT کرد))) (SENT .))"}
+{"id": 2450, "prediction": "(S (NP-SUB (NN-TA پەرلەمانی) (NNP ئەوروپا)) (VP (NP (NN-TA بڕیاری) (AVP (JJ نوێی))) (VP (PP (IN لە) (NP (NN-TA بارەی) (NP (NN-TA گۆڕانی) (NN کەشوهەوا)))) (VBT دەرکرد))) (SENT .))"}
+{"id": 2452, "prediction": "(S (NP-SUB (NN-PL-TA کارمەندانی) (NN تەندروستی)) (VP (PP (IN بە) (NN دڵسۆزی)) (VP (NP (NN-TA خزمەتی) (NP (NN-PL-TA نەخۆشانی) (NN-PL کیمیاباران))) (VBT-PRPB دەکەن))) (SENT .))"}
+{"id": 2465, "prediction": "(S (SR (NP-SUB (CC تا) (NN-DE-PL تاقیکردنەوە) (AVP (JJ نیشتمانییەکان))) (VP (AVP (JJ تەواو)) (VBE-PRPB نەبن)) (COMMA ،)) (SL (NP-SUB (NN-PL خوێندکاران)) (VP (VBI-PRPB ناچنە) (NN سەیران))) (SENT .))"}
+{"id": 2471, "prediction": "(S (NP-SUB (NP-D (NN-DE باخەوانە)) (AVP (JJ شارەزاکە))) (VP (NP (AVP (JJ هەموو)) (NP (NP-D (NN-DE-PL درەختە)) (JJ-PRPB بەردارەکانی))) (VP (PP (IN بە) (NP (NP-D (NN-INDE شێوەیەکی)) (JJ زانستی))) (VBT هەڵپاچی))) (SENT .))"}
+{"id": 2473, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB پارەکەت)) (VP (IN بۆ) (VBT بهێنم))))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NP (NP-D (NN-DE خانووە)) (JJ-PRPB نوێیەکەت)) (VP (PP (IN لە) (NP (NN-TA شاری) (NNP سلێمانی))) (VBT-PRPB پێدەفرۆشمەوە)))) (SENT ؟))"}
+{"id": 2479, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN شەو)) (VP (VBI داهات)) (COMMA ،))) (SL (NP-SUB (NN-DE-PL باڵندەکان)) (VP (PP (IN لە) (NP (NN ناو) (NP-D (NN-DE-PL-PX هێلانەکانیاندا)))) (VP (PP (IN بە) (NN بێدەنگی)) (VP (AVP (JJ بێدەنگ)) (VBE بوون)))))) (SENT .))"}
+{"id": 2483, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL وەرزشوانە)) (AVP (JJ زیرەکەکان))) (VP (NP (NP-D (NN-INDE پاداشتێکی)) (AVP (JJ-PRPB گەورەیان))) (VP (PP (IN لە) (NP (NN-TA وەزارەتی) (NP (NN-TA وەرزشی) (NN حکوومەت)))) (VBT وەرگرت))) (SENT .))"}
+{"id": 2485, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NP (NN-INDE-PRPB وێنەیەکی)) (AVP (JJ زۆر) (AVP (JJ کۆنی) (NP-D (NN-DE-PRPB شارەکەم))))) (VP (PP (IN لە) (NP (NN ناو) (NP-DT (NN-TA جانتاکەی) (NP (NN-TA باوەپیرەمدا))))) (VP (ADVP (RB بە) (NN ڕێکەوت)) (VBT دۆزییەوە)))) (SENT .))"}
+{"id": 2488, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN-DE-PL میوانەکان)) (VP (VBI هاتن))))) (COMMA ،) (SL (NP-SUB (NN-PRPB دایکم)) (VP (NP (NP-D (NN-INDE چێشتێکی)) (AVP (JJ زۆر) (JJ-PRPB خۆشی) (AVP (JJ کوردەواری)))) (VP (PP (IN بۆ) (NP (PRPD-PRPB هەموویان))) (VBT ئامادەکرد)))) (SENT .))"}
+{"id": 2489, "prediction": "(S (NP-SUB (NN-TA حکوومەتی) (NNP هەرێم)) (VP (NP (NN-TA هەوڵی) (AVP (JJ زۆر) (AVP (JJ جدی)))) (VP (PP (IN بۆ) (NP (INF-TA چارەسەرکردنی) (NP (NN-TA بنەڕەتیی) (NP (NN-TA کێشەی) (NN بێکاری))))) (VBT-PRPB دەدات))) (SENT .))"}
+{"id": 2492, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-EMP (EMP )) (VP (NP (NN-TA سەیری) (NP (NP-D (NN-DE-PL-PRPB وێنە)) (AVP (JJ زۆر) (JJ کۆنەکانم)))) (VBT دەکرد)))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NP (NN-TA بیری) (NP (NP (NN-TA قوڵی) (NP (NN-DE-PRPB ڕابردووی))) (AVP (JJ-PRPB دوورم)))) (VBT دەکردمەوە))) (SENT .))"}
+{"id": 2495, "prediction": "(S (NP-SUB (NN-TA کۆمپانیای) (NNP ئەپڵ)) (VP (NP (NP-D (NN-INDE نەوەیەکی)) (AVP (JJ زۆر) (AVP-C (JJ نوێی) (NP (PP (IN لە)) (NP (NN-TA ئایپادی) (AVP (JJ پێشکەوتوو))))))) (VP (VBT خستە) (NP (NN ناو) (NP (NN-PX بازاڕەوە))))) (SENT .))"}
+{"id": 2496, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT زانراوە))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA زمانی) (NN دایک)) (VP (NN-TA ناسنامەی) (VP (NP (AVP (JJ هەر)) (NP (NP-D (NN-INDE میللەتێکی)) (NP (JJ تێکۆشەری)))) (NN-VBE ڕاستەقینەیە)))))) (SENT .))"}
+{"id": 2507, "prediction": "(S (NP-EMP (EMP )) (VP (NP (NP (NN-INDE-PRPB وێنەیەکی)) (AVP (JJ کۆنی) (NP-D (NN-DE-PRPB شارەکەم)))) (VP (PP (IN لە) (NP (NN ناو) (NP-D (NN-DE-PX جانتاکەدا)))) (VP (PP (IN بە) (NP (NP-D (NN-INDE ڕێکەوتێکی)) (AVP (JJ سەیر)))) (VBT دۆزییەوە)))) (SENT .))"}
+{"id": 2509, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL کرێکارە)) (AVP (JJ ماندووەکان))) (VP (PP (IN لە) (NP (NN ژێر) (NP (NN-TA تیشکی) (NP (NN-TA گەرمی) (NP (NN-TA خۆری) (ADVP (RB ئێوارەدا))))))) (VP (NP (NN-PRPB کاریان)) (VBT دەکرد))) (SENT .))"}
+{"id": 2513, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (INF-TA پاراستنی) (NN ژینگە)) (VP (VBT-PRPB نەکەینە) (NN ئەرک)) (COMMA ،))) (SL (NP-SUB (NN-PL-TA نەوەکانی) (AVP (JJ داهاتوو))) (VP (AVP (JJ زەرەرمەند)) (VBE-PRPB دەبن)))) (SENT .))"}
+{"id": 2514, "prediction": "(S (NP-SUB (NN-DE پزیشکەکە)) (VP (PP (IN بە) (NP (NP-D (NN-INDE چاوانێکی)) (AVP (JJ پڕ) (PP (IN لە) (NN-PX ئومێدەوە))))) (VP (NP (NN-TA سەیری) (NP-D (NN-DE-PRPB نەخۆشەکەی))) (VBT کرد))) (SENT .))"}
+{"id": 2516, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN زستان)) (VP (VBI دێت)))) (COMMA ،)) (SL (NP-SUB (NN بەفر)) (VP (NP (AVP (JJ سەرتاپا)) (NP (NP-D (NN-DE-PL چیا)) (AVP (AVP (JJ-PRPB بەرزەکانی)) (NNP کوردستان)))) (VBT-PRPB دادەپۆشێت))) (SENT .))"}
+{"id": 2521, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-EMP (EMP )) (VP (VBT-PRPB بانگدرا)) (COMMA ،))) (SL (NP-SUB (AVP (JJ هەموو)) (NP-D (NN-DE خەڵکەکە))) (VP (PP (IN لە) (NN-PX بازاڕەوە)) (VP (PP (IN بەرەو) (NP-D (NN-DE-PL مزگەوتەکان))) (VBI-PRPB ڕۆیشتن))))) (SENT .))"}
+{"id": 2535, "prediction": "(S (NP-SUB (NN-TA ئیمپراتۆریەتی) (NNP ماد)) (VP (PP (IN لە) (NP (NN-TA سەدەی) (CNUM حەوتەمی) (NP (RB پێش) (JJ زاینی)))) (VBI دامەزرا)) (SENT .))"}
+{"id": 2537, "prediction": "(S (NP-SUB (NN-TA شارستانییەتی) (NP-D (NN-DE-PL سۆمەرییەکان))) (VP (NP (CNUM یەکەمین) (NP (NN-TA پیتی) (NP (INF-PRPB نووسینیان)))) (VP (PP (IN لە) (NN-PX مێژوودا)) (VBT داهێنا))) (SENT .))"}
+{"id": 2538, "prediction": "(S (NP-SUB (NN-TA شەڕی) (NNP گۆگامێلا)) (VP (PP (IN لە) (NP (JJ نزیک) (NNP هەولێر))) (VP (ADVP (RB لەنێوان) (NP (NNP-TA ئەسکەندەری) (AVP-C (AVP (JJ مەزن)) (CC و) (NNP دارا)))) (VBT ئەنجامدرا))) (SENT .))"}
+{"id": 2539, "prediction": "(S (NP-SUB (NNP مستەفا) (NNP بارزانی)) (VP (NP (NN-TA ڕابەرایەتی) (NP (NN-TA بزووتنەوەی) (NP (NN-TA ڕزگاریخوازی) (NP (NN-TA نەتەوەیی) (NN کورد))))) (VBT کردووە)) (SENT .))"}
+{"id": 2541, "prediction": "(S (NP-SUB (NP-SUB (NN-PL-TA زانایانی) (NN شوێنەوارناسی)) (NN تاقە)) (VP (NP (NP-D (NN-INDE بەردێکی)) (AVP (JJ-PRPB نەخشێنراویان))) (VP (PP (IN لە) (NP (NN-TA ئەشکەوتی) (NNP شانەدەر))) (VBT دۆزییەوە))) (SENT .))"}
+{"id": 2543, "prediction": "(S (NP-SUB (NN-TA شۆڕشی) (NP-TA (NNP-TA ئەیلوولی) (AVP (JJ مەزن)))) (VP (NP (AVP (JJS گەورەترین)) (NP (NN-TA شۆڕشی) (NP (JJ چەکداریی) (NP (NN-TA گەلی) (NN کورد))))) (VBE بوو)) (SENT .))"}
+{"id": 2554, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-TA شۆڕشی) (NNP ئەیلوول)) (VP (VBE-PRPB نەبوایە)))) (COMMA ،)) (SL (NP-SUB (NP-D (NN-DE-PL مافە)) (NP (AVP (JJ دەستوورییەکانی)) (NN کورد))) (VP (VBI-PRPB نەدەچەسپا))) (SENT .))"}
+{"id": 2559, "prediction": "(S (NP-SUB (NN-TA میرنشینی) (NNP سۆران)) (VP (PP (IN لە) (NP (NN-TA سەردەمی) (NP (NN-TA پاشای) (NNP کۆرەدا)))) (VP (VP (VBI گەیشتە)) (NP (NN-TA لووتکەی) (NN دەسەڵات)))) (SENT .))"}
+{"id": 2561, "prediction": "(S (NP-SUB (NP-D (NN-DE-PRPB ڕاپەڕینەکەی)) (NP (NN-TA ساڵی) (NUM ١٩٩١))) (VP (NP (NN-TA بەرهەمی) (NP (NP-D (NN-INDE ساڵانێکی)) (JJ زۆر))) (VP (PP (IN لە) (NP-C (NN خەبات) (CC و) (NN تێکۆشان))) (VBE بوو))) (SENT .))"}
+{"id": 2567, "prediction": "(S (NP-SUB (NNP-TA مەولەوی) (NN شاعیر)) (VP (PP (IN بە) (NP (NP-D (NN-DE-PL شیعرە)) (NP-C (JJ ئاینی) (CC و) (AVP (JJ-PRPB عیرفانییەکانی))))) (VP (PP (IN لە) (NP-D (NN-DE-PX جیهاندا))) (VBT ناسراوە))) (SENT .))"}
+{"id": 2569, "prediction": "(S (NP-SUB (NN-DE-PL-TA فەرمانڕەواکانی) (NNP ئەییووبی)) (VP (NP (NP-D (NN-INDE قەڵایەکی)) (AVP (JJ زۆر) (JJ-PRPB پتەویان))) (VP (PP (IN لە) (NNP قاهیرە)) (VBT دروستکردووە))) (SENT .))"}
+{"id": 2584, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN-DE ئاگرەکە)) (VP (PP (IN لە) (NP (NP-D (NN-DE-PL کێوەکانی)) (NN-PX مێژووەوە))) (VBI هەڵگیرسا)))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NP (AVP (JJ هەموو)) (NP (NN-PRPB گەلی))) (VBT وشیارکردەوە))) (SENT .))"}
+{"id": 2590, "prediction": "(S (NP-SUB (NNP-TA ئەحمەدی) (NNP خانی)) (VP (PP (PP (IN لە) (NP (NP-D (NN-DE داستانە)) (JJ مەزنەکەیدا))) (COMMA ،)) (VP (NP (NN-TA عیشقی) (NP-C (NP (NNP مەم)) (CC و) (NP (NP (NNP-PRPB زینی)) (AVP (NN نەممر))))) (VBT کردووە))) (SENT .))"}
+{"id": 2592, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (INF-TA پاراستنی) (NP-D (NN-DE-PL شوێنەوارەکان))) (VP (VBT-PRPB فەرامۆش بکرێت)))) (COMMA ،)) (SL (NP-SUB (NN-TA ناسنامەی) (NN نیشتمانی)) (VP (AVP (JJ ون)) (VBE-PRPB دەبێت))) (SENT .))"}
+{"id": 2593, "prediction": "(S (NP-SUB (NN-PL-TA فەرمانڕەوایانی) (NN-TA میرنشینی) (NNP بابان)) (VP (NP (NN-TA شاری) (NNP-PRPB سلێمانییان)) (VP (VBT کردە) (NP (NN-TA مەنزڵگەی) (NN-PL شاعیران)))) (SENT .))"}
+{"id": 2594, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN بەفر)) (VP (PP (IN لە) (NP (NP-D (NN-DE-PL چیاکانی)) (NNP کوردستان))) (VBT دەباری)))) (COMMA ،)) (SL (NP-SUB (NN-PL گەنجان)) (VP (PP (IN بە) (NN غار)) (VP (PP (IN بۆ) (NN ڕاو)) (VBI-PRPB دەچوون)))) (SENT .))"}
+{"id": 2596, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA قەڵای) (NNP دمدم)) (VP (PP (IN لە) (NP (NN لایەن) (NP (NNP ئەمیر) (NP (NN-TA خانی) (NNP-PX لەپزێڕینەوە))))) (VBT دروستکراوە)))) (SENT .))"}
+{"id": 2601, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL مێژوونووسە)) (AVP (JJ ئەڵمانییەکان))) (VP (NP (NN-TA مێژووی) (NP-D (NN-DE-PLPB مادەکانیان))) (VP (ADVP (RB بە) (RB وردی)) (VBT تۆمارکردووە))) (SENT .))"}
+{"id": 2604, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA زمانی) (NP-D (NN-DE-PL سۆمەرییەکان))) (VP (NN-TA بنچینەی) (VP (AVP (JJ زۆربەی)) (NP (NP-D (NN-DE-PL زمانە)) (AVP (JJ کۆنەکانە))))))) (SENT .))"}
+{"id": 2622, "prediction": "(S (NP-SUB (NN-TA وەزارەتی) (NP (INF-TA خوێندنی) (AVP (JJ باڵا)))) (VP (NP (NP (NN ستراتیژیی)) (AVP (JJ-PRPB نوێی))) (VP (PP (IN بۆ) (NP (INF-TA پەرەپێدانی) (NP (NN-TA توێژینەوەی) (AVP (JJ زانستی))))) (VBT ڕاگەیاند))) (SENT .))"}
+{"id": 2623, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA گۆڕانی) (NN کەشوهەوا)) (COMMA ،) (VP (NP-D (NN-INDE هەڕەشەیەکی)) (VP (VP (JJ-VBE جدییە)) (PP (IN بۆ) (NP (ADVP (RB سەر)) (NP (NN-TA ئاسایشی) (NN خۆراک)))))))) (SENT .))"}
+{"id": 2644, "prediction": "(S (NP-SUB (NN-TA زانکۆی) (NP-TA (NNP-TA پۆلیتەکنیکی) (NNP دهۆک))) (VP (NP (NP (NN-TA خولی) (NP (INF-TA فێربوونی) (NP (NN پڕۆگرامسازی)))) (PP (IN بۆ) (NN-PL گەنجان))) (VBT کردەوە)) (SENT .))"}
+{"id": 2645, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN-TA ڕاپۆرتی) (AVP (JJ پزیشکیی))) (VP (VBI گەیشت)))) (COMMA ،)) (SL (NP-SUB (NN پۆلیس)) (VP (NP-D (NN-DE-PRPB تۆمەتبارەکەی)) (VBT ئازاد کرد))) (SENT .))"}
+{"id": 2646, "prediction": "(S (NP-SUB (NN-TA کۆمەڵەی) (NP (NN-PL-TA دۆستانی) (NN ژینگە))) (VP (NP (NP-D (NN-INDE هەڵمەتێکی)) (AVP (JJ-PRPB نیشتمانییان))) (VP (PP (IN بۆ) (NP (INF-TA ڕواندنی) (NN نەمام))) (VBT دەستپێکرد))) (SENT .))"}
+{"id": 2660, "prediction": "(S (NP-SUB (NN-PL-TA پەرلەمانتارانی) (NN کورد)) (VP (PP (IN لە) (NNP بەغدا)) (VP (NP (NN بەرگری)) (VP (PP (IN لە) (NP (NP-D (NN-DE-PL مافە)) (NP (JJ یاساییەکانی) (NN هەرێم)))) (VBT-PRPB دەکەن)))) (SENT .))"}
+{"id": 2672, "prediction": "(S (NP-SUB (NNS ئەنجوومەنی) (NN-PL وەزیران)) (VP (NP (NN-TA بودجەی) (AVP (JJ-PRPB پێویستی))) (VP (PP (IN بۆ) (NP (NP-D (NN-DE-PL پڕۆژە)) (AVP (JJ خزمەتگوزارییەکان)))) (VBT تەرخانکرد))) (SENT .))"}
+{"id": 2675, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (CC یان) (VP (AUXV دەبێت) (VP (NP (NP-D (NN-DE-PL مەرجە)) (AVP (JJ-PRPB یاساییەکان))) (VBT-PRPB جێبەجێبکەیت)))))) (COMMA ،) (SL-CC (CC یان) (SL (NP-D (NN-DE-PRPB مۆڵەتەکەت)) (VP (VBI-PRPB هەڵدەوەشێتەوە)))) (SENT .))"}
+{"id": 2682, "prediction": "(S (NP-SUB (NN-TA پزیشکی) (NN دادوەری)) (VP (NP (NP (NN-TA ڕاپۆرتی) (NN کۆتایی)) (PP (IN لەسەر) (NP (NN-TA هۆکاری) (NP (NN-TA مەرگی) (NP (NN-DE گەنجەکە)))))) (VBT بڵاوکردەوە)) (SENT .))"}
+{"id": 2697, "prediction": "(S (SR-CC (CC هەرچەندە) (SR (NP-SUB (NN-TA بارستەی) (NP-D (NN-DE ئەستێرەکە))) (VP (AVP (JJ گەورە)) (VBE بوو)))) (COMMA ،) (SL-CC (CC بەڵام) (SL (PP (IN لە) (NP (NP-D (NN-INDE کاتێکی)) (AVP (JJ کورتدا)))) (VBI-PRPB تەقییەوە))) (SENT .))"}
+{"id": 2710, "prediction": "(S (NP-SUB (NN-TA وەزارەتی) (NN دارایی)) (VP (NP (NN-TA بڕیاری) (NP (INF-TA هاوتاکردنی) (NP (NN-PL-TA مووچەی) (NP (NN-PL-TA خانەنشینانی) (NP (NN-TA هەرێمی) (NNP کوردستانی)))))) (VBT دا)) (SENT .))"}
+{"id": 2715, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (CC یان) (VP (AUXV دەبێت) (VP (NP-D (NN-DE-PRPB توێژینەوەکەت)) (VP (PP (IN بە) (NP (NP-D (NN-INDE شێوەیەکی)) (JJ زانستی))) (VBT-PRPB ئەنجامبدەیت))))))) (COMMA ،) (SL-CC (CC یان) (SL (NP-EMP (EMP )) (VP (VBT-PRPB ڕەت دەکرێتەوە)))) (SENT .))"}
+{"id": 2719, "prediction": "(S (NP-SUB (NN-TA جەنگی) (NP (NN-TA نێوان) (NP-C (NNP ئێران) (CC و) (NNP ئیسرائیل)))) (VP (NP (NN-TA کاریگەریی) (AVP (JJ گەورەی))) (VP (PP (RB لەسەر) (NP (NN-TA ئاسایشی) (NP-D (NN-DE ناوچەکە)))) (VBT-PRPB دەبێت))) (SENT .))"}
+{"id": 2720, "prediction": "(S (NP-SUB (INF-TA بەرزبوونەوەی) (NP (NN-TA پلەی) (NP (NN-TA گەرمای) (NN جیهان)))) (VP (VBE دەبێتە) (NP (NN-TA هۆی) (NP (INF-TA توانەوەی) (NP (AVP (JJ خێرای)) (NP-D (NN-DE-PL بەستەڵەکەکان)))))) (SENT .))"}
+{"id": 2725, "prediction": "(S (Sc (SR (NP-SUB (NN-PL زانایان)) (VP (NP (NN هۆشداریی)) (VBT-PRPB دەدەن)))) (SL-CC (CC کە) (SL (NP-SUB (INF-TA کەمبوونەوەی) (NN باران)) (VP (VBE دەبێتە) (NP (NN-TA هۆی) (NP (INF-TA کەمبوونی) (NN گەنم)))))) (SENT .))"}
+{"id": 2726, "prediction": "(S (NP-SUB (NN-TA هێرشی) (NP-C (NN درۆن) (CC و) (NN مووشەک))) (COMMA ،) (VP (NP (NN-TA شێوازی) (NN جەنگی)) (VP (PP (IN لە) (NP-D (NN-DE-PX ناوچەکەدا))) (VBT گۆڕیوە))) (SENT .))"}
+{"id": 2738, "prediction": "(S (NP-SUB (NN-TA تەکنەلۆژیای) (NP (NN-TA زیرەکیی) (AVP (JJ دەستکرد)))) (VP (VP (JJ-VBE یارمەتیدەرە)) (PP (IN لە) (NP (INF-TA دۆزینەوەی) (NP (NN-TA چارەسەری) (AVP (NP (JJ پزیشکیی)) (AVP (JJ نوێ))))))) (SENT .))"}
+{"id": 2741, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA مێشکی) (NN مرۆڤ)) (COMMA ،) (VP (AVP (JJS ئاڵۆزترین)) (VP (NN-TA سیستەمی) (VP (AVP (JJ-VBE سروشتییە)) (PP (IN لە) (NN-PX گەردووندا))))))) (SENT .))"}
+{"id": 2747, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB نازانیت))) (SL-CC (CC کە) (SL (NP-SUB (ADVP (RB ئایا)) (NNP ئیسرائیل)) (VP (NP (NN-TA هێرشی) (AVP (JJ زەمینی))) (VP (VP (PP (IN بۆ) (NP (ADVP (RB سەر)) (NNP لوبنان))) (VP (VBT-PRPB دەستپێدەکات))) (NP-C (CC یان) (RB نا))))))) (SENT .))"}
+{"id": 2755, "prediction": "(S (NP-SUB (NN-TA ڕێکخراوی) (NP (NN-TA تەندروستیی) (AVP (JJ جیهانی)))) (VP (NP (NP (NN ڕێنمایی)) (AVP (JJ-PRPB نوێی))) (VP (PP (IN لەبارەی) (NP-D (NN-DE-PL ڤایرۆسەکان))) (VBT بڵاوکردەوە))) (SENT .))"}
+{"id": 2757, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-DE-PL بەرژەوەندییەکان)) (VP (VBT-PRPB یەکبگرن)))) (COMMA ،)) (SL (NP-SUB (NN ئاشتی)) (VP (PP (IN لە) (NP (NN-DE-PX ناوچەکەدا))) (VP (AVP (JJ جێگیر)) (VBE-PRPB دەبێت)))) (SENT .))"}
+{"id": 2759, "prediction": "(S (Sc (CC ئەگەر) (SR (NP-SUB (INF-TA پاراستنی) (NN ژینگە)) (VP (VBT-PRPB فەرامۆش بکەین)) (COMMA ،))) (SL (NP-SUB (NN سروشت)) (VP (NP (NN-PRPB تۆڵەمان)) (VP (VBT-PRPB لێدەکاتەوە)))) (SENT .))"}
+{"id": 2760, "prediction": "(S (Sc (SR (NP-SUB (AVP (JJ ئەو)) (NP-D (NN-DE کەسەی))) (VP (CC کە) (VP (PP (IN لە) (NP (NN-TA بواری) (NP (NN-TA زیرەکیی) (AVP (JJ دەستکرددا))))) (VBT-PRPB کاردەکات)))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NP (NP-D (NN-INDE داهاتوویەکی)) (AVP (JJ-PRPB ڕوونی))) (VBT هەیە))) (SENT .))"}
+{"id": 2766, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT زانراوە))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA زمانی) (NNP کوردی)) (COMMA ،) (VP (NN-TA خاوەنی) (VP (VP (AVP (JJ چەندین)) (NP-DT (NN-INDE دیالێکتی))) (AVP-C (AVP (JJ دەوڵەمەند)) (CC و) (VP (JJ-VBE دێرینە)))))))) (SENT .))"}
+{"id": 2767, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN خۆر)) (VP (VBI ئاوادەبێت)) (COMMA ،))) (SL (NP-SUB (NN-TA تیشکی) (AVP (JJ زێڕینی))) (VP (ADVP (RB بەسەر) (NP (NN-TA دەشتی) (NNP-PX شارەزووردا))) (VP (VBI-PRPB پەخش دەبێت))))) (SENT .))"}
+{"id": 2770, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NP-D (NN-DE-PL گرژییەکانی)) (NP (NN-TA نێوان) (NP-C (NNP ئێران) (CC و) (NNP ئیسرائیل)))) (VP (AVP (JJ زیاتر)) (VBE-PRPB بن)))) (COMMA ،)) (SL (NP-SUB (NN جیهان)) (VP (NP (NN-TA دووچاری) (NN قەیران)) (VBI-PRPB دەبێت))) (SENT .))"}
+{"id": 2772, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN-TA پلەی) (NP (NN-TA گەرمای) (NN جیهان))) (VP (VBI-PRPB بەرزدەبێتەوە)))) (COMMA ،)) (SL (NP-SUB (NN-TA ئەگەری) (NP (INF-TA ڕوودانی) (NN لافاو))) (VP (VBT زیاد دەکات))) (SENT .))"}
+{"id": 2775, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN جەنگ)) (VP (PP (IN لە) (NP-D (NN-DE-PX ناوچەکەدا))) (VP (NP (NN کۆتایی)) (VBI نەیەت))))) (COMMA ،)) (SL (NP-SUB (NN-PL-TA نەوەی) (AVP (JJ داهاتوو))) (VP (AVP (JJ زەرەرمەند)) (VBE-PRPB دەبن))) (SENT .))"}
+{"id": 2776, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN ئۆکسجین)) (COMMA ،) (VP (PP (IN بۆ) (NP (NN-TA ژیانی) (NP (AVP (JJ هەموو)) (NP (NN-PL زیندەوەران))))) (VP (JJ-VBE پێویستە))))) (SENT .))"}
+{"id": 2779, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA دووریی) (NP (NN-TA نێوان) (NP-C (NN زەوی) (CC و) (NN خۆر)))) (COMMA ،) (VP (VP (JJ-VBE گونجاوە)) (PP (IN بۆ) (NN ژیان))))) (SENT .))"}
+{"id": 2784, "prediction": "(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN زستان)) (VP (VBI دێت)))) (COMMA ،)) (SL (NP-SUB (NN بەفر)) (VP (NP (AVP (JJ سەرتاپا)) (NP (NN-DE-PL-TA چیاکانی) (NNP کوردستان))) (VP (AVP (JJ سپی)) (VBT-PRPB دەکات)))) (SENT .))"}
+{"id": 2792, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە))) (SL-CC (CC کە) (SL (NP-SUB (NN نەوت)) (COMMA ،) (VP (NN-TA سەرچاوەی) (VP (NP (AVP (NN-TA سەرەکیی)) (NP (NN-TA داهاتی) (AVP (JJ زۆر)))) (NN-VBE وڵاتە)))))) (SENT .))"}
+{"id": 2801, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN جیهان)) (COMMA ،) (VP (PP (IN بەرەو) (NP (INF-TA پەرەپێدانی) (NP (NN-TA وزەی) (AVP (JJ کارەبایی))))) (VBI-PRPB دەچێت)))) (SENT .))"}
+{"id": 2803, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP (NN-TA هاوکاریی) (PRPR یەکتر)) (VBT بکەین) (COMMA ،))) (SL (NP-SUB (AVP (JJ هەموو)) (NP-D (NN-DE-PL ئاستەنگەکان))) (VP (VBT-PRPB دەبڕین)))) (SENT .))"}
+{"id": 2807, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-DE-PL ڤیتامینەکان)) (COMMA ،) (VP (PP (IN بۆ) (NP (NN-TA گەشەی) (NP (NN-TA لەشی) (NN مرۆڤ)))) (VP (JJ-VBE پێویستن))))) (SENT .))"}
+{"id": 2811, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-TA بڕیاری) (AVP (JJ سیاسی))) (VP (VBT هەبێت)))) (COMMA ،)) (SL (NP-SUB (NN-TA کێشەی) (NN بودجە)) (VP (NP (VBT-PRPB چارەسەر)) (VBT-PRPB دەبێت))) (SENT .))"}
+{"id": 2833, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL هێزە)) (AVP (JJ ئاسمانییەکانی) (NNP ئیسرائیل))) (VP (NP (AVP (JJ چەندین)) (NP (NN-TA بنکەی) (AVP (JJ-PRPB سەربازییان)))) (VP (PP (IN لە) (NP (NN ناو) (NP (NN-TA خاکی) (NNP-PX سووریادا)))) (VP (VBT کردە) (NN ئامانج)))) (SENT .))"}
+{"id": 2839, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL گرژییەکانی)) (NP-C (NNP تاران) (CC و) (NNP تەلئەبیب))) (COMMA ،) (VP (NP (NN-TA نرخی) (NP-C (NN زێڕ) (CC و) (NP (NNP-PRPB نەوتیان)))) (VP (PP (IN لە) (NP-D (NN-DE-PL بازاڕەکاندا))) (VBT بەرزکردووەتەوە))) (SENT .))"}
+{"id": 2844, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (INF-TA پەرەپێدانی) (NP (NN-DE-PL-TA جۆرە) (AVP (NN-DE-PL گەنمەکان)))) (COMMA ،) (VP (NN-TA کلیلی) (NP (AVP (JJ سەرەکیی)) (NP (INF-TA دابینکردنی) (NP (NN-TA ئاسایشی) (NN خۆراکە))))))) (SENT .))"}
+{"id": 2847, "prediction": "(S (NP-SUB (INF-TA تێپەڕبوونی) (NP (NP (NP-D (NN-DE-PL کەشتییە)) (NP (NN-DE-PL نەوتهەڵگرەکان))) (PP (IN بە) (NP (NN-TA گەرووی) (NN-PX هورمزدا))))) (COMMA ،) (VP (NP (NP-D (NN-INDE گرنگییەکی)) (AVP (JJ-PRPB ستراتیژیی))) (VBT هەیە)) (SENT .))"}
+{"id": 2850, "prediction": "(S (NP-SUB (INF-TA پەرەپێدانی) (NP (NP (NP-D (NN-DE-PL بوارە)) (AVP (JJ زانستییەکان))) (PP (IN لە) (NNP کوردستان)))) (COMMA ،) (VP (NN-TA کلیلی) (NP (AVP (JJ سەرەکیی)) (NP (INF-TA پێشکەوتنی) (NN-VBE نەتەوەیە)))) (SENT .))"}
+{"id": 2857, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA ڤاکسینی) (AVP (JJ گشتگیر))) (COMMA ،) (VP (AVP (CNUM تاکە)) (VP (VP (NN-VBE ڕێگەیە)) (PP (IN بۆ) (NP (INF-TA کۆنتڕۆڵکردنی) (NP (NN-TA پەتای) (AVP (JJ جیهانی))))))))) (SENT .))"}
+{"id": 2861, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NP-SUB (NN-TA سیستەمی) (AVP (JJ بانکی))) (PP (IN لە) (NNP هەرێم))) (VP (VBT-PRPB گەشەنەکات)))) (COMMA ،)) (SL (NP-SUB (INF-TA وەبەرهێنانی) (AVP (JJ بیانی))) (VP (VBI-PRPB کەم دەبێتەوە))) (SENT .))"}
+{"id": 2864, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN ئۆکسجین)) (COMMA ،) (VP (NP (NN ژیان)) (VP (PP (IN بە) (NP (AVP (JJ هەموو)) (NP (NN-DE-PL-TA خانەکانی) (NP (NN-TA لەشی) (NN مرۆڤ))))) (VBT-PRPB دەبەخشێت))))) (SENT .))"}
+{"id": 2867, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (INF-TA تێکچوونی) (NP (NN-TA هاوسەنگیی) (AVP (JJ ژینگەیی)))) (COMMA ،) (VP (VBE دەبێتە) (NP (NN-TA هۆی) (NP (NN-TA گۆڕانی) (NP (NN-DE-PL جەمسەرەکان))))))) (SENT .))"}
+{"id": 2869, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA زیرەکیی) (AVP (JJ دەستکرد))) (COMMA ،) (VP (NP (NN-TA توانای) (NP (INF-TA شیکردنەوەی) (NP (AVP (JJ خێرای)) (NP (NN-DE-PL-TA جۆرەکانی) (NN گەردیلەی))))) (VBT هەیە)))) (SENT .))"}
+{"id": 2871, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NP-D (NN-DE-PL گرژییەکانی)) (NP (NN-TA نێوان) (NP-C (NNP تاران) (CC و) (NNP واشنتۆن)))) (VP (VBT-PRPB زیاد بکەن)))) (COMMA ،)) (SL (NP-SUB (NN-TA بازاڕی) (NN نەوت)) (VP (VBI-PRPB تێکدەچێت))) (SENT .))"}
+{"id": 2874, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA ئاسایشی) (AVP (JJ ئەلیکترۆنی))) (COMMA ،) (VP (VP (NN-INDE-VBE یەکێکە)) (PP (IN لە) (NP (NP (AVP (JJS گرنگترین)) (NN-DE-PL کۆڵەکەکان)) (PP (IN بۆ) (NP (INF-TA پاراستنی) (NN وڵات)))))))) (SENT .))"}
+{"id": 2875, "prediction": "(S (NP-SUB (NP-D (NN-DE-PL هێزە)) (AVP (JJ ئاسمانییەکانی) (NN-PL هاوپەیمانان))) (VP (NP (NN-TA چاودێریی) (NP (NN-TA جموجۆڵی) (AVP (JJ-PRPB توندڕەوان)))) (VP (PP (IN لە) (NP-D (NN-DE-PL سنوورەکان))) (VBT-PRPB دەکەن))) (SENT .))"}
+{"id": 2876, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA گۆڕانی) (AVP (JJ ژینگەیی))) (COMMA ،) (VP (NP (NP (NN-TA کاریگەریی)) (PP (IN لەسەر) (NP (NN-DE-PL-TA جۆرەکانی) (NP (NP-D (NN-DE-PL باڵندە)) (AVP (JJ کۆچەرییەکان)))))) (VBT هەیە)))) (SENT .))"}
+{"id": 2877, "prediction": "(S (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-TA هاوکاریی) (NP (NN-TA نێوان) (NN-PL وڵاتان))) (VP (VBE-PRPB نەبێت)) (COMMA ،))) (SL (NP (NN-TA قەیرانی) (NP (NN-TA ئابووری) (NP (NN جیهان)))) (VBT-PRPB دادەپۆشێت)) (SENT .))"}
+{"id": 2880, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB نازانرێت))) (SL-CC (CC کە) (SL (NP-SUB (ADVP (RB کەی)) (NP (NN-TA پرۆسەی) (NP (INF-TA دابەشکردنی) (NP (NN-TA بودجەی) (NN وەبەرهێنان))))) (VP (VBT-PRPB دەستپێدەکات))))) (SENT .))"}
+{"id": 2881, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN مێشک)) (COMMA ،) (VP (NP (AVP (JJ هەموو)) (NP (NP-D (NN-DE-PL کردارە)) (AVP (AVP (JJ ئیرادی)) (CC و) (JJ نائیرادییەکانی) (NN لەش)))) (VBT-PRPB ڕێکدەخات)))) (SENT .))"}
+{"id": 2896, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB نازانرێت)))) (SL-CC (CC کە) (SL (NP-SUB (ADVP (RB کەی)) (NP (NN-TA پرۆسەی) (NP (INF-TA دابینکردنی) (NP (NN-TA خۆراکی) (AVP (JJ جیهانی)))))) (VP (VP (VBI-PRPB دەگاتە)) (NP (NN-TA ئاستی) (JJ تەواو))))) (SENT .))"}
+{"id": 2902, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT زانراوە))) (SL-CC (CC کە) (SL (NP-SUB (INF-TA پەرەپێدانی) (NN زانست)) (COMMA ،) (VP (AVP (CNUM تاکە)) (VP (VP (NN-VBE ڕێگەیە)) (PP (IN بۆ) (NP (INF-TA پێشکەوتنی) (NP (AVP (JJ هەموو)) (NP-D (NN-DE نەتەوەیەک)))))))))) (SENT .))"}
+{"id": 2907, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA ئاسایشی) (NN نیشتمانی)) (COMMA ،) (VP (VP (VBI-PRPB بەندە)) (PP (IN بە) (NP (NN-TA سەقامگیریی) (NP (NN-TA ئابووریی) (NN-PX وڵاتەوە))))))) (SENT .))"}
+{"id": 2923, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB نازانیت)))) (SL (NP-SUB (ADVP (RB کەی)) (NP (NN-TA کێشەی) (NP (NN-TA ترافیکی) (NP (AVP (JJ ئەم)) (NP-D (NN-DE شارە)))))) (VP (PP (IN بە) (NN تەواوی)) (VP (VBI-PRPB چارەسەر دەبێت)))) (SENT .))"}
+{"id": 2925, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (CC یان) (VP (AUXV دەبێت) (VP (NP-D (NN-DE-PRPB ئۆتۆمبێلەکەت)) (VBT-PRPB چاکبکەیتەوە)))))) (COMMA ،) (SL-CC (CC یان) (SL (NP-EMP (EMP )) (VP (VP (VBT-PRPB ناتوانیت)) (SP (NP (NN-PRPB سەفەری)) (VP (PP (IN پێ)) (VP (VBT بکەیت))))))) (SENT .))"}
+{"id": 2927, "prediction": "(S (Sc (CC چونکە) (SR (SR (NP-SUB (NN-DE ئاگرەکە)) (VP (PP (IN لە) (NP-D (NN-DE-PX چێشتخانەکەدا))) (VBE بوو))) (COMMA ،))) (SL (NP-SUB (AVP (JJ هەموو)) (NP-D (NN-DE-PL کەلوپەلەکان))) (VP (VBI-PRPB سووتان))) (SENT .))"}
+{"id": 2929, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (INF-TA بەکارهێنانی) (NN مۆبایل)) (VP (PP (IN لە) (NP (NN-TA کاتی) (INF لێخوڕیندا))) (COMMA ،) (VP (NN-TA هۆکاری) (NP (JJ سەرەکیی) (NN ڕووداوە)))))) (SENT .))"}
+{"id": 2933, "prediction": "(S (Sc (SR (NP-SUB (AVP (JJ ئەو)) (NP-D (NN-DE پیاوەی))) (VP (CC کە) (VP (NP (NN-PRPB یارمەتیت)) (VBT دا)))) (COMMA ،)) (SL (NP-SUB (ADVP (RB دوێنێ)) (EMP )) (VP (PP (IN لە) (NP (NN-TA ڕووداوی) (NN-PX هاتوچۆدا))) (VP (AVP (JJ بریندار)) (VBE بوو)))) (SENT .))"}
+{"id": 2934, "prediction": "(S (Sc (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (NN-DE گازەکە)) (VP (VBI تێکرا)))) (COMMA ،) (SL (NP-SUB (ADVP (RB یەکسەر)) (NP (NP-D (NN-INDE بۆنێکی)) (AVP (JJ ناخۆش)))) (VP (PP (IN لە) (NP-D (NN-DE-PX ژوورەکەدا))) (VBI-PRPB بڵاوبووەوە))) (SENT .))"}
+{"id": 2936, "prediction": "(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB نازانرێت)))) (SL (NP-SUB (PRPT کێ)) (VP (NP (NN دەرگای) (NP-D (NN-DE-PRPB پارکینگەکەی))) (VP (PP (IN بە) (NN کراوەیی)) (VBT جێهێشتووە)))) (SENT .))"}
+{"id": 2939, "prediction": "(S (Sc (SR-CC (CC چونکە) (SR (NP-SUB (NN-DE-PRPB مۆبایلەکەی)) (VP (PP (IN لە) (NN ئاو)) (VBI کەوت)))) (COMMA ،)) (SL (ADVP (RB چیتر)) (VP (NP (NN کار)) (VP (VBT-PRPB ناکات)))) (SENT .))"}
+{"id": 2944, "prediction": "(S (SR-CC (CC هەرچەندە) (SR (NP-SUB (NN-PRPB هەوڵمان)) (VBT دا) (COMMA ،))) (SL-CC (CC بەڵام) (SL (NP-EMP (EMP )) (VP (VP (VBT-PRPB نەمانتوانی)) (SP (NP (NN دەرگای) (NP-D (NN-DE خانووەکە))) (VP (VBT بکەینەوە)))))) (SENT .))"}
+{"id": 2950, "prediction": "(S (Sc (Sc (SR-CC (CC چونکە) (SR (NP-SUB (NN-DE جادەکە)) (VP (AVP (JJ سەخت)) (VBE بوو)))) (COMMA ،)) (SL (NP-SUB (NN-DE-PRPB ئۆتۆمبێلەکەمان)) (VP (PP (IN لە) (NN-PX ڕێگادا)) (VBI تێکچوو)))) (SENT .))"}
+{"id": 2960, "prediction": "(S (Sc (SR-CC (CC چونکە) (SR (NP-SUB (NN-DE-PRPB پەستانەکەی)) (VP (AVP (JJ بەرز)) (VBI بووەوە)))) (COMMA ،)) (SL (ADVP (RB یەکسەر)) (VP (NP (PRPS-PRPB بردیان)) (VP (PP (IN بۆ) (NN نەخۆشخانە))))) (SENT .))"}
+{"id": 2961, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-TA کلیلی) (NP-D (NN-DE-PRPB سەیارەکەتم))) (VP (ADVP (RB پێ)) (VBT-PRPB بدەیت)))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (VP (VBI-PRPB دەچم)) (PP (IN بۆ) (NP (INF-TA کڕینی) (NP-D (NN-DE-PL پێداویستییەکان)))))) (SENT .))"}
+{"id": 2988, "prediction": "(S (Sc (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (NN پۆلیس)) (VP (VBI گەیشتە) (NP (NN شوێنی) (NP-D (NN-DE ڕووداوەکە))))) (COMMA ،)) (SL (NP-SUB (NN-DE دزەکە)) (VP (NP (NN-PRPB ڕای)) (VBT کردبوو))) (SENT .))"}
+{"id": 2992, "prediction": "(S (Sc (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (NN باران)) (VP (VBI وەستا)) (COMMA ،)) (SL (NP-SUB (NN-DE-PL منداڵەکان)) (VP (VP (VBI-PRPB چوون)) (PP (IN بۆ) (NP (NN ناو) (NP-D (NN-DE حەوشەکە))))))) (SENT .))"}
+{"id": 2994, "prediction": "(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN پارەی) (AVP (JJ-PRPB زۆرت))) (VP (VBT هەبێت)))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NP (NP-D (NN-INDE خانوویەکی)) (AVP (JJ نوێ))) (VBT-PRPB دەکڕیت))) (SENT .))"}
+{"id": 2997, "prediction": "(S (Sc (SR (NP-SUB (AVP (JJ ئەو)) (NP-D (NN-DE کچەی))) (VP (CC کە) (VP (NP (NN-TA جلی) (AVP (JJ-PRPB سووری))) (VP (IN لە) (VBE-PRPB بەردایە))))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NN-TA هاوڕێی) (VP (PRPS-VBE منە)))) (SENT .))"}

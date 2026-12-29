@@ -1,0 +1,262 @@
+dataset_id,split,change,before,after
+39,train,tag suffix typed after the word moved to the tag,(JJ ماڵیە -VBE),(JJ-VBE ماڵیە)
+147,train,typing error in a tag,(NN-VBEP هەولێرە),(NNP-VBE هەولێرە)
+155,train,typing error in a tag,(NN-VBEP هەولێرە),(NNP-VBE هەولێرە)
+261,test,missing space between tag and word restored,(PRPRخۆیان ),(PRPR خۆیان)
+261,test,tag of a reflexive pronoun,(PRPR خۆیان),(PRPR-PRPB خۆیان)
+269,train,tag suffix typed after the word moved to the tag,(VBI دەچینەوە -PRPB),(VBI-PRPB دەچینەوە)
+334,train,typing error in a tag,(VBTM-PRPB دەیەوێت),(VBT-PRPB دەیەوێت)
+344,train,invisible directional mark removed from a word,1 word(s),
+400,train,invisible directional mark removed from a word,1 word(s),
+419,train,invisible directional mark removed from a word,1 word(s),
+433,train,invisible directional mark removed from a word,1 word(s),
+456,validation,invisible directional mark removed from a word,1 word(s),
+588,train,invisible directional mark removed from a word,1 word(s),
+616,test,invisible directional mark removed from a word,1 word(s),
+642,train,invisible directional mark removed from a word,1 word(s),
+652,train,invisible directional mark removed from a word,1 word(s),
+672,train,missing final full stop supplied,(SENT ),(SENT .)
+736,train,invisible directional mark removed from a word,1 word(s),
+755,train,invisible directional mark removed from a word,1 word(s),
+767,train,invisible directional mark removed from a word,1 word(s),
+776,train,invisible directional mark removed from a word,1 word(s),
+779,train,invisible directional mark removed from a word,1 word(s),
+781,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB ),(NP-EMP (EMP ))
+838,train,invisible directional mark removed from a word,1 word(s),
+845,test,final punctuation mark moved from the last word to SENT,(VBT زەرەرمەندکردبوو.) (SENT ),(VBT زەرەرمەندکردبوو) (SENT .)
+855,train,invisible directional mark removed from a word,1 word(s),
+862,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB ),(NP-EMP (EMP ))
+867,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB ),(NP-EMP (EMP ))
+868,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB ),(NP-EMP (EMP ))
+872,train,invisible directional mark removed from a word,1 word(s),
+872,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB ),(NP-EMP (EMP ))
+873,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB ),(NP-EMP (EMP ))
+874,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB ),(NP-EMP (EMP ))
+875,test,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB ),(NP-EMP (EMP ))
+876,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB ),(NP-EMP (EMP ))
+876,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB ),(NP-EMP (EMP ))
+879,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB ),(NP-EMP (EMP ))
+880,train,invisible directional mark removed from a word,1 word(s),
+900,test,invisible directional mark removed from a word,1 word(s),
+958,train,missing final full stop supplied,(SENT ),(SENT .)
+959,train,missing final full stop supplied,(SENT ),(SENT .)
+1018,validation,digit zero typed as a full stop replaced,(SENT ٠),(SENT .)
+1071,train,invisible directional mark removed from a word,1 word(s),
+1124,test,typing error in a tag,(NN-RPPB سەرمان),(NN-PRPB سەرمان)
+1131,train,invisible directional mark removed from a word,1 word(s),
+1142,train,invisible directional mark removed from a word,1 word(s),
+1196,test,invisible directional mark removed from a word,1 word(s),
+1210,train,invisible directional mark removed from a word,1 word(s),
+1213,train,final punctuation mark moved from the last word to SENT,(VBI وەستا.) (SENT ),(VBI وەستا) (SENT .)
+1214,train,final punctuation mark moved from the last word to SENT,(VBI كۆتاییهات.) (SENT ),(VBI كۆتاییهات) (SENT .)
+1232,validation,invisible directional mark removed from a word,1 word(s),
+1245,validation,invisible directional mark removed from a word,1 word(s),
+1285,train,invisible directional mark removed from a word,1 word(s),
+1337,validation,final punctuation mark moved from the last word to SENT,(VBI-PRPB چوونەتەدەرەوە.) (SENT ),(VBI-PRPB چوونەتەدەرەوە) (SENT .)
+1369,test,manual bracket correction,(NUM (١٧٨٤)ز),(NUM ١٧٨٤ز)
+1386,test,brackets around a number removed,(NUM (١٠٦٥٥ )),(NUM ١٠٦٥٥)
+1573,train,final punctuation mark moved from the last word to SENT,(VBT-PRPB دەستپێدەکات.) (SENT ),(VBT-PRPB دەستپێدەکات) (SENT .)
+1796,train,missing final full stop supplied,(SENT ),(SENT .)
+1877,validation,invisible directional mark removed from a word,1 word(s),
+1931,train,invisible directional mark removed from a word,1 word(s),
+1984,train,invisible directional mark removed from a word,1 word(s),
+2038,train,invisible directional mark removed from a word,1 word(s),
+2087,validation,a VBE node without a word (the copula is written on the preceding word),(VP (AVP (JJ زۆرە)) (VBE )),(VP (JJ-VBE زۆرە))
+2126,validation,automatic bracket repair: one extra closing bracket removed,-PL-PRPB خەمەکانم))) (VP (VBI-PRPB لەبیرچووەوە)))) (SENT .)),ەمەکانم ) ) ) ( VP ( VBI-PRPB لەبیرچووەوە ) ) ) ( SENT . ) )
+2140,train,automatic bracket repair: one extra closing bracket removed,PP (IN لە) (NP-D (NN-DE مامۆستاکە))) (VBT بکە))))) (SENT .)), NP-D ( NN-DE مامۆستاکە ) ) ) ( VBT بکە ) ) ) ) ( SENT . ) )
+2156,train,automatic bracket repair: one extra closing bracket removed, بیبەیت) (PP (IN بۆ) (NP-D (NN-DE منداڵەکە)))))))) (SENT .)),( IN بۆ ) ( NP-D ( NN-DE منداڵەکە ) ) ) ) ) ) ) ( SENT . ) )
+2157,train,the tree is incomplete,(VP (NP (INF-TA کەمکردنەوەی) (NN شەکر)) (VBT-PRPB دەکەن)),(VP (NP (NN-TA داوای) (NP (INF-TA کەمکردنەوەی) (NN شەکر))) (VBT-PRPB دەکەن))
+2188,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2192,train,automatic bracket repair: one extra closing bracket removed, سەرچاوەیەک))) (VP (VBT-PRPB پشتڕاستینەکردەوە))))) (SENT .)), ) ) ) ( VP ( VBT-PRPB پشتڕاستینەکردەوە ) ) ) ) ( SENT . ) )
+2196,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2200,validation,automatic bracket repair: one extra closing bracket removed,تا)) (VP (ADVP (RB چالاکانە)) (VBI کاریدەکرد)))))) (SENT .)),DVP ( RB چالاکانە ) ) ( VBI کاریدەکرد ) ) ) ) ) ( SENT . ) )
+2206,train,a VBE node without a word (the copula is written on the preceding word),(VP (PP (IN بە) (NN دڵە)) (VBE )),(VP (PP (IN بە) (NN-VBE دڵە)))
+2208,train,automatic bracket repair: one extra closing bracket removed,P-D (NN-DE-PL شەقامەکان)))) (VP (VBI-PRPB نەما)))) (SENT .)),PL شەقامەکان ) ) ) ) ( VP ( VBI-PRPB نەما ) ) ) ( SENT . ) )
+2210,train,automatic bracket repair: one extra closing bracket removed, کارێکی)) (AVP (JJ تر))) (VBT-PRPB بدۆزیتەوە)))))) (SENT .)),VP ( JJ تر ) ) ) ( VBT-PRPB بدۆزیتەوە ) ) ) ) ) ( SENT . ) )
+2212,train,typing error in a tag,(NP-PRPB وەڵامم),(NN-PRPB وەڵامم)
+2218,train,automatic bracket repair: one extra closing bracket removed, هاتنەوەی) (NP (NN-PRPB باوکمم)))) (VBT دەکرد))))) (SENT .)),NP ( NN-PRPB باوکمم ) ) ) ) ( VBT دەکرد ) ) ) ) ( SENT . ) )
+2218,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2228,train,automatic bracket repair: one extra closing bracket removed,خۆشی))) (VP (PP (IN بۆ)) (VBT-PRPB ئامادەکردن))))) (SENT .)), ( PP ( IN بۆ ) ) ( VBT-PRPB ئامادەکردن ) ) ) ) ( SENT . ) )
+2230,train,automatic bracket repair: one extra closing bracket removed, (VP (VBI-PRPB بێیت) (PP (IN بۆ) (NN بازاڕ)))))))) (SENT .)), بێیت ) ( PP ( IN بۆ ) ( NN بازاڕ ) ) ) ) ) ) ) ( SENT . ) )
+2236,train,a VBE node without a word (the copula is written on the preceding word),(VP (NP (NN-TA ناسنامەی) (NP (AVP (JJ هەر)) (NP-D (NN-INDE میللەتێکە)))) (VBE )),(VP (NP (NN-TA ناسنامەی) (NP (AVP (JJ هەر)) (NP-D (NN-INDE-VBE میللەتێکە)))))
+2238,train,typing error in a tag,(PRPB داوە),(VBT داوە)
+2276,train,automatic bracket repair: one extra closing bracket removed,(VP (VBI-PRPB بێیت) (PP (IN بۆ) (NN سەیران)))))))) (SENT .)),بێیت ) ( PP ( IN بۆ ) ( NN سەیران ) ) ) ) ) ) ) ( SENT . ) )
+2277,train,the tree is incomplete,(NP-D (NN-DE-PX باخەکەدا)),(PP (IN لە) (NP-D (NN-DE-PX باخەکەدا)))
+2283,train,a VBE node without a word (the copula is written on the preceding word),(VP (NP (NN-TA ناسنامەی) (NP (AVP (JJ هەر)) (NP-D (NN-INDE نەتەوەیەکەیە)))) (VBE )),(VP (NP (NN-TA ناسنامەی) (NP (AVP (JJ هەر)) (NP-D (NN-INDE-VBE نەتەوەیەکەیە)))))
+2302,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),dەرکرد,دەرکرد
+2311,train,automatic bracket repair: closing bracket(s) added,B (EMP )) (VP (NN-TA مامی) (VP (NNP-VBE ئازادە)))) (SENT .)), ( NN-TA مامی ) ( VP ( NNP-VBE ئازادە ) ) ) ) ( SENT . ) ) )
+2311,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2318,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),fەرمانگەکە,فەرمانگەکە
+2322,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2335,train,the tree is incomplete,(VP (VP (VBT-PRPB ناتوانم)) (SP (NP (AVP (JJD ئەم)) (NP (NN-TA بارە) (AVP (JJ قورسە)))) (VP (VBT هەڵبگرم)))),(VP (ADVP (RB هەرگیز)) (VP (VP (VBT-PRPB ناتوانم)) (SP (NP (AVP (JJD ئەم)) (NP (NN-TA بارە) (AVP (JJ قورسە)))) (VP (VBT هەڵبگرم)))))
+2337,train,automatic bracket repair: one extra closing bracket removed,اری)))) (VP (PP (IN بۆ)) (VBT-PRPB ئامادەکردن))))) (SENT .)), ( PP ( IN بۆ ) ) ( VBT-PRPB ئامادەکردن ) ) ) ) ( SENT . ) )
+2344,train,a VBE node without a word (the copula is written on the preceding word),(VP (NP (NN-TA ناسنامەی) (NP (AVP (JJ هەر)) (NP (NP-D (NN-INDE میللەتێکی)) (AVP (JJ تێکۆشەرە))))) (VBE )),(VP (NP (NN-TA ناسنامەی) (NP (AVP (JJ هەر)) (NP (NP-D (NN-INDE میللەتێکی)) (AVP (JJ-VBE تێکۆشەرە))))))
+2348,train,automatic bracket repair: one extra closing bracket removed, (NP-D (NN-DE-PX ژوورەکەدا))) (VBI-PRPB ترساین)))) (SENT .)),N-DE-PX ژوورەکەدا ) ) ) ( VBI-PRPB ترساین ) ) ) ( SENT . ) )
+2349,train,automatic bracket repair: one extra closing bracket removed,گی) (NP (NN-TA وانەی) (CNUM یەکەم))) (VBT لێدرا))) (SENT .)),N-TA وانەی ) ( CNUM یەکەم ) ) ) ( VBT لێدرا ) ) ( SENT . ) )
+2353,validation,automatic bracket repair: one extra closing bracket removed,بۆ) (NP (PRPD-PRPB هەموویان))) (VBT ئامادەکرد))))) (SENT .)),RPD-PRPB هەموویان ) ) ) ( VBT ئامادەکرد ) ) ) ) ( SENT . ) )
+2361,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2373,validation,automatic bracket repair: one extra closing bracket removed,ێت) (VP (ADVP (RB لێرە)) (VBI-PRPB بمێنیتەوە)))))) (SENT .)),VP ( RB لێرە ) ) ( VBI-PRPB بمێنیتەوە ) ) ) ) ) ( SENT . ) )
+2376,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),zانکۆی,زانکۆی
+2377,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2384,train,automatic bracket repair: closing bracket(s) added,B (EMP )) (VP (NN-TA مامی) (VP (NNP-VBE ئازادە)))) (SENT .)), ( NN-TA مامی ) ( VP ( NNP-VBE ئازادە ) ) ) ) ( SENT . ) ) )
+2384,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2393,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2396,train,automatic bracket repair: one extra closing bracket removed, (VP (VBI-PRPB بێیت) (PP (IN بۆ) (NN بازاڕ)))))))) (SENT .)), بێیت ) ( PP ( IN بۆ ) ( NN بازاڕ ) ) ) ) ) ) ) ( SENT . ) )
+2414,train,automatic bracket repair: one extra closing bracket removed,D (NN-DE-PLPB خەونەکانت))) (VBT-PRPB بهێنیت))))))) (SENT .)),B خەونەکانت ) ) ) ( VBT-PRPB بهێنیت ) ) ) ) ) ) ( SENT . ) )
+2429,train,automatic bracket repair: one extra closing bracket removed,PRPB دێن)) (PP (IN بۆ) (NP (NN سەر) (NN کار))))))) (SENT .)), ( IN بۆ ) ( NP ( NN سەر ) ( NN کار ) ) ) ) ) ) ( SENT . ) )
+2429,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),fەرمانگەکە,فەرمانگەکە
+2430,train,automatic bracket repair: closing bracket(s) added,SUB (NN-DE-PRPB ئۆتۆمبێلەکەی)) (VP (VBT شکابوو)) (COMMA ،))),B ئۆتۆمبێلەکەی ) ) ( VP ( VBT شکابوو ) ) ( COMMA ، ) ) ) ) )
+2430,train,the tree is incomplete,(S (Sc (SR-CC (CC چونکە) (SR (NP-SUB (NN-DE-PRPB ئۆتۆمبێلەکەی)) (VP (VBT شکابوو)) (COMMA ،))))),(S (Sc (SR-CC (CC چونکە) (SR (NP-SUB (NN-DE-PRPB ئۆتۆمبێلەکەی)) (VP (VBT شکابوو)) (COMMA ،)))) (SL (NP-EMP (EMP )) (VP (VP (VBT-PRPB نەیتوانی)) (SP (VP (VP (VBI-PRPB بێت)) (PP (IN بۆ) (NP (NN-TA ئاهەنگی) (NP-D (NN-DE-PRPB هاوڕێکەی)))))))) (SENT .))
+2443,validation,automatic bracket repair: one extra closing bracket removed,ووری)) (VP (NP (NN جیهان)) (VBT-PRPB دادەپۆشێت)))) (SENT .)), ( NP ( NN جیهان ) ) ( VBT-PRPB دادەپۆشێت ) ) ) ( SENT . ) )
+2463,train,automatic bracket repair: one extra closing bracket removed, دۆکیۆمێنتارییەکە)) (PP (IN لە) (NN سینەما)))))))) (SENT .)),کە ) ) ( PP ( IN لە ) ( NN سینەما ) ) ) ) ) ) ) ( SENT . ) )
+2476,train,automatic bracket repair: one extra closing bracket removed,INF-TA ڕاپەڕاندنی) (NP-D (NN-DE-PL کارەکان)))))))) (SENT .)),اندنی ) ( NP-D ( NN-DE-PL کارەکان ) ) ) ) ) ) ) ( SENT . ) )
+2483,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),wەرگرت,وەرگرت
+2486,train,automatic bracket repair: one extra closing bracket removed, (VP (ADVP (RB بە) (NN تەنیا)) (VBT هەڵبگرم))))))) (SENT .)),B بە ) ( NN تەنیا ) ) ( VBT هەڵبگرم ) ) ) ) ) ) ( SENT . ) )
+2495,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),nەوەیەکی,نەوەیەکی
+2496,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),zانراوە,زانراوە
+2496,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),dایک,دایک
+2496,train,a VBE node without a word (the copula is written on the preceding word),(VP (NP (NN-TA ناسنامەی) (NP (AVP (JJ هەر)) (NP (NP-D (NN-INDE میللەتێکی)) (AVP (JJ تێکۆشەری) (AVP (JJ ڕاستەقینەیە)))))) (VBE )),(VP (NP (NN-TA ناسنامەی) (NP (AVP (JJ هەر)) (NP (NP-D (NN-INDE میللەتێکی)) (AVP (JJ تێکۆشەری) (AVP (JJ-VBE ڕاستەقینەیە)))))))
+2497,train,automatic bracket repair: closing bracket(s) added, (NP-D (NN-DE-PL قوتابییەکان))) (VBT باس دەکرد)))) (SENT .)),-PL قوتابییەکان ) ) ) ( VBT باس دەکرد ) ) ) ) ( SENT . ) ) )
+2498,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),nاتوانێت,ناتوانێت
+2500,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2503,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),fێربوونی,فێربوونی
+2508,train,automatic bracket repair: one extra closing bracket removed,) (VP (ADVP (RB بە) (NN تەنها)) (VBT هەڵبگرم)))))) (SENT .)), RB بە ) ( NN تەنها ) ) ( VBT هەڵبگرم ) ) ) ) ) ( SENT . ) )
+2517,train,automatic bracket repair: closing bracket(s) added, )) (VP (AVP (JJ زۆر) (JJ سەرنجڕاکێش)) (VBE بوو))) (SENT .)), JJ زۆر ) ( JJ سەرنجڕاکێش ) ) ( VBE بوو ) ) ) ( SENT . ) ) )
+2519,validation,automatic bracket repair: closing bracket(s) added, (VP (VBI گەڕایەوە)) (PP (IN بۆ) (NN-PX ماڵەوە)))) (SENT .)),ەوە ) ) ( PP ( IN بۆ ) ( NN-PX ماڵەوە ) ) ) ) ( SENT . ) ) )
+2556,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2576,train,automatic bracket repair: one extra closing bracket removed,E-PRPB نەتەوەکەمان)) (VP (VBI-PRPB لەناودەچێت))))) (SENT .)),ەوەکەمان ) ) ( VP ( VBI-PRPB لەناودەچێت ) ) ) ) ( SENT . ) )
+2608,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2621,train,automatic bracket repair: one extra closing bracket removed,اران)) (VP (AVP (JJ پارێزراو)) (VBE-PRPB دەبێت)))) (SENT .)), ( AVP ( JJ پارێزراو ) ) ( VBE-PRPB دەبێت ) ) ) ( SENT . ) )
+2636,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),zانایانی,زانایانی
+2650,train,manual bracket correction,(NN زەوی (PP (IN بۆ) (NN-PL فەرمانبەران)))),(NN زەوی) (PP (IN بۆ) (NN-PL فەرمانبەران)))
+2676,validation,Latin letter typed for a Kurdish one replaced (as in the stored sentence),zانایانی,زانایانی
+2688,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),zانایانی,زانایانی
+2696,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),zانایانی,زانایانی
+2706,train,automatic bracket repair: closing bracket(s) added,L بەشە)) (AVP (JJ پزیشکییەکان)))) (VBT ڕاگەیاند))) (SENT .)),( JJ پزیشکییەکان ) ) ) ) ( VBT ڕاگەیاند ) ) ) ( SENT . ) ) )
+2708,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),zانایانی,زانایانی
+2709,validation,Latin letter typed for a Kurdish one replaced (as in the stored sentence),fەرامۆش,فەرامۆش
+2716,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),zانایانی,زانایانی
+2722,train,automatic bracket repair: one extra closing bracket removed, (NP (NNP-PRPB نەوتیان))) (VBT بەرزکردووەتەوە))))) (SENT .)),PRPB نەوتیان ) ) ) ( VBT بەرزکردووەتەوە ) ) ) ) ( SENT . ) )
+2724,train,automatic bracket repair: one extra closing bracket removed,AVP (JJ دەریاییەکان))) (VP (VBI-PRPB لەناودەچن)))) (SENT .)),ریاییەکان ) ) ) ( VP ( VBI-PRPB لەناودەچن ) ) ) ( SENT . ) )
+2740,train,automatic bracket repair: one extra closing bracket removed,P (NN-TA دووچاری) (NN قەیران)) (VBI-PRPB دەبێت)))) (SENT .)),ووچاری ) ( NN قەیران ) ) ( VBI-PRPB دەبێت ) ) ) ( SENT . ) )
+2741,train,automatic bracket repair: one extra closing bracket removed,یە) (PP (IN لە) (NP-D (NN-DE-PX گەردووندا))))))))) (SENT .)),ە ) ( NP-D ( NN-DE-PX گەردووندا ) ) ) ) ) ) ) ) ( SENT . ) )
+2743,validation,a VBE node without a word (the copula is written on the preceding word),(VP (AVP (JJ دانەبڕاوە)) (VBE )),(VP (JJ-VBE دانەبڕاوە))
+2744,train,automatic bracket repair: one extra closing bracket removed,-D (NN-DE-PX جیهاندا))) (VBI-PRPB بەرزدەبێتەوە)))) (SENT .)),-PX جیهاندا ) ) ) ( VBI-PRPB بەرزدەبێتەوە ) ) ) ( SENT . ) )
+2748,validation,a VBE node without a word (the copula is written on the preceding word),(VP (NP (NN-TA کلیلی) (NP (AVP (JJ سەرەکیی)) (NP (NN-TA چارەسەری) (NN برسیەتییە)))) (VBE )),(VP (NP (NN-TA کلیلی) (NP (AVP (JJ سەرەکیی)) (NP (NN-TA چارەسەری) (NN-VBE برسیەتییە)))))
+2750,validation,automatic bracket repair: one extra closing bracket removed, هەژاری)) (VP (AVP (JJ زیاتر)) (VBE-PRPB دەبێت)))) (SENT .)), VP ( AVP ( JJ زیاتر ) ) ( VBE-PRPB دەبێت ) ) ) ( SENT . ) )
+2751,train,automatic bracket repair: one extra closing bracket removed,NDE شێوازێکی)) (JJ جیاواز))) (VBT-PRPB دەبینێت)))) (SENT .)), ) ) ( JJ جیاواز ) ) ) ( VBT-PRPB دەبینێت ) ) ) ( SENT . ) )
+2754,validation,automatic bracket repair: one extra closing bracket removed,ەکەی) (VP (INF-TA پێکهێنەری) (NN-VBE مادەیە))))))) (SENT .)), INF-TA پێکهێنەری ) ( NN-VBE مادەیە ) ) ) ) ) ) ( SENT . ) )
+2756,train,automatic bracket repair: one extra closing bracket removed,D (NN-INDE شێوەیەکی)) (JJ کتوپڕ))) (VBI دابەزی)))) (SENT .)),ێوەیەکی ) ) ( JJ کتوپڕ ) ) ) ( VBI دابەزی ) ) ) ( SENT . ) )
+2757,train,automatic bracket repair: one extra closing bracket removed,ەکەدا))) (VP (AVP (JJ جێگیر)) (VBE-PRPB دەبێت))))) (SENT .)),P ( AVP ( JJ جێگیر ) ) ( VBE-PRPB دەبێت ) ) ) ) ( SENT . ) )
+2758,train,automatic bracket repair: one extra closing bracket removed,P (JJ سروشتییەکانەوە))))) (VBI-PRPB بەرهەمدێت))))) (SENT .)),یەکانەوە ) ) ) ) ) ( VBI-PRPB بەرهەمدێت ) ) ) ) ( SENT . ) )
+2760,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2762,train,automatic bracket repair: one extra closing bracket removed,ڕشتن)) (VP (AVP (JJ بەردەوام)) (VBE-PRPB دەبێت)))) (SENT .)), ( AVP ( JJ بەردەوام ) ) ( VBE-PRPB دەبێت ) ) ) ( SENT . ) )
+2765,train,automatic bracket repair: one extra closing bracket removed, هاوسەنگیی) (NN ژینگە)) (VP (VBI-PRPB تێکدەچێت)))) (SENT .)),) ( NN ژینگە ) ) ( VP ( VBI-PRPB تێکدەچێت ) ) ) ( SENT . ) )
+2766,train,automatic bracket repair: one extra closing bracket removed,ەوڵەمەند)) (VP (CC و) (VP (JJ-VBE دێرینە)))))))))) (SENT .)),( CC و ) ( VP ( JJ-VBE دێرینە ) ) ) ) ) ) ) ) ) ( SENT . ) )
+2767,train,automatic bracket repair: one extra closing bracket removed,تی) (NNP-PX شارەزووردا))) (VBI-PRPB پەخش دەبێت)))) (SENT .)),PX شارەزووردا ) ) ) ( VBI-PRPB پەخش دەبێت ) ) ) ( SENT . ) )
+2768,train,automatic bracket repair: one extra closing bracket removed,شی) (AVP (JJ گشتیی))) (VP (VBT-PRPB دەپارێزرێت)))) (SENT .)),JJ گشتیی ) ) ) ( VP ( VBT-PRPB دەپارێزرێت ) ) ) ( SENT . ) )
+2770,validation,automatic bracket repair: one extra closing bracket removed,P (NN-TA دووچاری) (NN قەیران)) (VBI-PRPB دەبێت)))) (SENT .)),ووچاری ) ( NN قەیران ) ) ( VBI-PRPB دەبێت ) ) ) ( SENT . ) )
+2773,train,automatic bracket repair: one extra closing bracket removed,(NN-TA دووچاری) (NN نائارامی)) (VBI-PRPB دەبێت)))) (SENT .)),چاری ) ( NN نائارامی ) ) ( VBI-PRPB دەبێت ) ) ) ( SENT . ) )
+2774,train,automatic bracket repair: one extra closing bracket removed,(VP (NN-VBE وزەیە) (PP (IN لەسەر) (NN زەوی)))))))) (SENT .)),ەیە ) ( PP ( IN لەسەر ) ( NN زەوی ) ) ) ) ) ) ) ( SENT . ) )
+2776,train,automatic bracket repair: one extra closing bracket removed,)) (NN-PL زیندەوەران)))) (VP (NN-VBE پێویستە)))))) (SENT .)),دەوەران ) ) ) ) ( VP ( NN-VBE پێویستە ) ) ) ) ) ( SENT . ) )
+2778,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2779,validation,a VBE node without a word (the copula is written on the preceding word),(VP (AVP (JJ گونجاوە)) (VP (PP (IN بۆ) (NN ژیان)) (VBE ))),(VP (AVP (JJ-VBE گونجاوە)) (PP (IN بۆ) (NN ژیان)))
+2781,train,automatic bracket repair: one extra closing bracket removed,ەو) (NP-D (NN-DE مزگەوتەکە))) (VBI-PRPB ڕۆیشتن)))) (SENT .)),( NN-DE مزگەوتەکە ) ) ) ( VBI-PRPB ڕۆیشتن ) ) ) ( SENT . ) )
+2782,train,automatic bracket repair: one extra closing bracket removed, (NN-TA شێوەی) (PRPR-PRPB خۆیان)))) (VBT هەیە))))) (SENT .)), ) ( PRPR-PRPB خۆیان ) ) ) ) ( VBT هەیە ) ) ) ) ( SENT . ) )
+2783,train,automatic bracket repair: one extra closing bracket removed,N-TA ئاسایشی) (NN وزە)) (VP (VBI-PRPB تێکدەچێت)))) (SENT .)),ی ) ( NN وزە ) ) ( VP ( VBI-PRPB تێکدەچێت ) ) ) ( SENT . ) )
+2791,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2792,train,automatic bracket repair: one extra closing bracket removed,A داهاتی) (VP (AVP (JJ زۆر)) (NN-VBE وڵاتە)))))))) (SENT .)),( AVP ( JJ زۆر ) ) ( NN-VBE وڵاتە ) ) ) ) ) ) ) ( SENT . ) )
+2794,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),nێودەوڵەتی,نێودەوڵەتی
+2795,train,automatic bracket repair: one extra closing bracket removed,P (JJD ئەم) (NP (NN-TA گۆی) (NN-DE زەوییە))))))))) (SENT .)),NP ( NN-TA گۆی ) ( NN-DE زەوییە ) ) ) ) ) ) ) ) ( SENT . ) )
+2798,train,a VBE node without a word (the copula is written on the preceding word),(VP (AVP (JJ-PRPB زۆرە)) (VBE )),(VP (JJ-VBE زۆرە))
+2801,train,automatic bracket repair: one extra closing bracket removed, وزەی) (AVP (JJ کارەبایی))))) (VBI-PRPB دەچێت))))) (SENT .)), JJ کارەبایی ) ) ) ) ) ( VBI-PRPB دەچێت ) ) ) ) ( SENT . ) )
+2806,train,automatic bracket repair: one extra closing bracket removed, nەوەیەکی)) (AVP (JJ وشیار))) (VBI-PRPB پێدەگات))) (SENT .)),) ( AVP ( JJ وشیار ) ) ) ( VBI-PRPB پێدەگات ) ) ( SENT . ) )
+2806,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),nەوەیەکی,نەوەیەکی
+2807,train,automatic bracket repair: one extra closing bracket removed,TA لەشی) (NN مرۆڤ)))) (VP (JJ-VBE-PB پێویستن)))))) (SENT .)),مرۆڤ ) ) ) ) ( VP ( JJ-VBE-PB پێویستن ) ) ) ) ) ( SENT . ) )
+2812,train,automatic bracket repair: one extra closing bracket removed,PB ئاوی))) (VP (IN-PRPB لێ) (VBT دۆزراوەتەوە)))))) (SENT .)),( VP ( IN-PRPB لێ ) ( VBT دۆزراوەتەوە ) ) ) ) ) ( SENT . ) )
+2815,train,automatic bracket repair: one extra closing bracket removed, (NP (AVP (JJS کۆنترین)) (NN-DE-PL زمانەکان))))))) (SENT .)),JJS کۆنترین ) ) ( NN-DE-PL زمانەکان ) ) ) ) ) ) ( SENT . ) )
+2817,validation,automatic bracket repair: one extra closing bracket removed,ەروەریی)) (VP (AVP (JJ جێگیر)) (VBE-PRPB دەبێت)))) (SENT .)), VP ( AVP ( JJ جێگیر ) ) ( VBE-PRPB دەبێت ) ) ) ( SENT . ) )
+2825,train,automatic bracket repair: one extra closing bracket removed,P-D (NN-DE-PX جیهاندا))) (VBI-PRPB کەمدەبێتەوە)))) (SENT .)),E-PX جیهاندا ) ) ) ( VBI-PRPB کەمدەبێتەوە ) ) ) ( SENT . ) )
+2826,validation,automatic bracket repair: one extra closing bracket removed,کاڵی) (NP (NN-TA ڕۆژهەڵاتی) (NN ناوەڕاست)))))))))) (SENT .)),-TA ڕۆژهەڵاتی ) ( NN ناوەڕاست ) ) ) ) ) ) ) ) ) ( SENT . ) )
+2828,train,automatic bracket repair: one extra closing bracket removed,ەی) (AVP (JJ جیهانی)))) (VP (VBI-PRPB تێکدەچێت)))) (SENT .)),J جیهانی ) ) ) ) ( VP ( VBI-PRPB تێکدەچێت ) ) ) ( SENT . ) )
+2829,validation,a VBE node without a word (the copula is written on the preceding word),(VP (AVP (JJ سەرەکییە)) (VBE )),(VP (JJ-VBE سەرەکییە))
+2832,train,automatic bracket repair: one extra closing bracket removed,A پاراستنی) (NN ژینگە))) (VP (JJ-VBE پێویستە)))))) (SENT .)), NN ژینگە ) ) ) ( VP ( JJ-VBE پێویستە ) ) ) ) ) ( SENT . ) )
+2837,train,automatic bracket repair: one extra closing bracket removed,ڕانکارییە)) (JJ کەشوهەواییەکانی)))) (VBT هەیە))))) (SENT .)),( JJ کەشوهەواییەکانی ) ) ) ) ( VBT هەیە ) ) ) ) ( SENT . ) )
+2840,train,a VBE node without a word (the copula is written on the preceding word),(VP (AVP (JJ جیهانییە)) (VBE )),(VP (JJ-VBE جیهانییە))
+2841,validation,automatic bracket repair: one extra closing bracket removed,IN بۆ) (NP (INF-TA پەرەپێدانی) (NN کشتوکاڵ)))))))) (SENT .)), INF-TA پەرەپێدانی ) ( NN کشتوکاڵ ) ) ) ) ) ) ) ( SENT . ) )
+2842,validation,automatic bracket repair: one extra closing bracket removed,یەکان))) (VP (NP (NN وڵات)) (VBT-PRPB پەکدەخەن)))) (SENT .)),VP ( NP ( NN وڵات ) ) ( VBT-PRPB پەکدەخەن ) ) ) ( SENT . ) )
+2844,train,automatic bracket repair: one extra closing bracket removed,کردنی) (NP (NN-TA ئاسایشی) (NN-VBE خۆراکە))))))))) (SENT .)),NN-TA ئاسایشی ) ( NN-VBE خۆراکە ) ) ) ) ) ) ) ) ( SENT . ) )
+2845,train,automatic bracket repair: one extra closing bracket removed,P-SUB (NN مرۆڤایەتی)) (VP (VBI-PRPB لەناودەچێت)))) (SENT .)), مرۆڤایەتی ) ) ( VP ( VBI-PRPB لەناودەچێت ) ) ) ( SENT . ) )
+2848,train,automatic bracket repair: one extra closing bracket removed,A کەمبوونەوەی) (NP (NN-TA سامانی) (NN ماسی)))))))) (SENT .)),) ( NP ( NN-TA سامانی ) ( NN ماسی ) ) ) ) ) ) ) ( SENT . ) )
+2849,train,automatic bracket repair: one extra closing bracket removed,B (NN-TA داهاتووی) (NN زەوی)) (VP (JJ-VBE ڕەشە)))) (SENT .)),هاتووی ) ( NN زەوی ) ) ( VP ( JJ-VBE ڕەشە ) ) ) ( SENT . ) )
+2850,train,automatic bracket repair: one extra closing bracket removed,ی)) (NP (INF-TA پێشکەوتنی) (NN-VBE نەتەوەیە))))))) (SENT .)),NF-TA پێشکەوتنی ) ( NN-VBE نەتەوەیە ) ) ) ) ) ) ( SENT . ) )
+2851,train,automatic bracket repair: one extra closing bracket removed, (AVP (JJ پیشەسازیی)))) (VBT-PRPB کەمدەکاتەوە))))) (SENT .)),یشەسازیی ) ) ) ) ( VBT-PRPB کەمدەکاتەوە ) ) ) ) ( SENT . ) )
+2852,train,automatic bracket repair: one extra closing bracket removed,ی) (AVP (JJ ئابووریی))) (VP (VBI-PRPB نایەتەدی)))) (SENT .)),J ئابووریی ) ) ) ( VP ( VBI-PRPB نایەتەدی ) ) ) ( SENT . ) )
+2854,train,automatic bracket repair: one extra closing bracket removed,NP-D (NN-DE-PL گوندەکان))))) (VBT-PRPB دەکات)))))) (SENT .)),L گوندەکان ) ) ) ) ) ( VBT-PRPB دەکات ) ) ) ) ) ( SENT . ) )
+2855,train,automatic bracket repair: one extra closing bracket removed, سیستەمی) (NN کەشوهەوا)) (VP (VBI-PRPB دەگۆڕێت)))) (SENT .)),( NN کەشوهەوا ) ) ( VP ( VBI-PRPB دەگۆڕێت ) ) ) ( SENT . ) )
+2857,validation,automatic bracket repair: one extra closing bracket removed,ڵکردنی) (NP (NN-TA پەتای) (AVP (JJ جیهانی))))))))) (SENT .)),NN-TA پەتای ) ( AVP ( JJ جیهانی ) ) ) ) ) ) ) ) ( SENT . ) )
+2858,train,automatic bracket repair: one extra closing bracket removed, نائارامیی) (AVP (JJ زیاتر)))) (VBI-PRPB دەچێت)))) (SENT .)),( AVP ( JJ زیاتر ) ) ) ) ( VBI-PRPB دەچێت ) ) ) ( SENT . ) )
+2860,train,automatic bracket repair: one extra closing bracket removed,شکیی)))) (VP (AVP (JJ خێرا)) (VBT-PRPB دەکات)))))) (SENT .)), ( AVP ( JJ خێرا ) ) ( VBT-PRPB دەکات ) ) ) ) ) ( SENT . ) )
+2861,train,automatic bracket repair: one extra closing bracket removed,) (AVP (JJ بیانی))) (VP (VBI-PRPB کەم دەبێتەوە)))) (SENT .)), بیانی ) ) ) ( VP ( VBI-PRPB کەم دەبێتەوە ) ) ) ( SENT . ) )
+2862,train,automatic bracket repair: one extra closing bracket removed,VBE کوردستانە) (PP (IN لە) (NN-PX مێژوودا))))))))) (SENT .)), ( PP ( IN لە ) ( NN-PX مێژوودا ) ) ) ) ) ) ) ) ( SENT . ) )
+2862,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),dایک,دایک
+2864,train,automatic bracket repair: one extra closing bracket removed,NN-TA لەشی) (NN مرۆڤ))))) (VBT-PRPB دەبەخشێت)))))) (SENT .)),NN مرۆڤ ) ) ) ) ) ( VBT-PRPB دەبەخشێت ) ) ) ) ) ( SENT . ) )
+2865,train,automatic bracket repair: one extra closing bracket removed,-SUB (NN ژەهراویبوون)) (VP (VBT-PRPB زیاددەکات)))) (SENT .)),ژەهراویبوون ) ) ( VP ( VBT-PRPB زیاددەکات ) ) ) ( SENT . ) )
+2867,train,automatic bracket repair: one extra closing bracket removed,P (INF-TA گۆڕانی) (NP (NN-DE-PL جەمسەرەکان)))))))) (SENT .)),ڕانی ) ( NP ( NN-DE-PL جەمسەرەکان ) ) ) ) ) ) ) ( SENT . ) )
+2868,train,automatic bracket repair: one extra closing bracket removed,ەرتی) (NN پیشەسازی)) (VP (VBI-PRPB پەکیدەکەوێت)))) (SENT .)), پیشەسازی ) ) ( VP ( VBI-PRPB پەکیدەکەوێت ) ) ) ( SENT . ) )
+2869,train,automatic bracket repair: one extra closing bracket removed,E-PL-TA جۆرەکانی) (NN گەردیلەی))))) (VBT هەیە))))) (SENT .)),نی ) ( NN گەردیلەی ) ) ) ) ) ( VBT هەیە ) ) ) ) ( SENT . ) )
+2871,train,automatic bracket repair: one extra closing bracket removed,N-TA بازاڕی) (NN نەوت)) (VP (VBI-PRPB تێکدەچێت)))) (SENT .)), ) ( NN نەوت ) ) ( VP ( VBI-PRPB تێکدەچێت ) ) ) ( SENT . ) )
+2872,train,automatic bracket repair: one extra closing bracket removed,چی) (NP (NN-TA بەکۆمەڵی) (NN-PL هاووڵاتیان)))))))) (SENT .)),-TA بەکۆمەڵی ) ( NN-PL هاووڵاتیان ) ) ) ) ) ) ) ( SENT . ) )
+2873,train,automatic bracket repair: one extra closing bracket removed,PL ناوچەکان))) (VP (VBE-PRPB دەبنە) (NN بیابان)))) (SENT .)),) ) ) ( VP ( VBE-PRPB دەبنە ) ( NN بیابان ) ) ) ( SENT . ) )
+2874,validation,automatic bracket repair: one extra closing bracket removed,P (IN بۆ) (NP (INF-TA پاراستنی) (NN وڵات)))))))))) (SENT .)),( INF-TA پاراستنی ) ( NN وڵات ) ) ) ) ) ) ) ) ) ( SENT . ) )
+2876,train,automatic bracket repair: one extra closing bracket removed, باڵندە) (AVP (JJ کۆچەرییەکان)))))) (VBT هەیە))))) (SENT .)),( JJ کۆچەرییەکان ) ) ) ) ) ) ( VBT هەیە ) ) ) ) ( SENT . ) )
+2877,train,automatic bracket repair: one extra closing bracket removed,ووری)) (VP (NP (NN جیهان)) (VBT-PRPB دادەپۆشێت)))) (SENT .)), ( NP ( NN جیهان ) ) ( VBT-PRPB دادەپۆشێت ) ) ) ( SENT . ) )
+2878,validation,automatic bracket repair: one extra closing bracket removed,ر) (JJ-PX سەختدا)))) (VP (VBI-PRPB بمێننەوە))))))) (SENT .)),دا ) ) ) ) ( VP ( VBI-PRPB بمێننەوە ) ) ) ) ) ) ( SENT . ) )
+2880,train,automatic bracket repair: one extra closing bracket removed,(NN وەبەرهێنان))))) (VP (VBT-PRPB دەستپێدەکات))))) (SENT .)),ن ) ) ) ) ) ( VP ( VBT-PRPB دەستپێدەکات ) ) ) ) ( SENT . ) )
+2881,train,automatic bracket repair: one extra closing bracket removed,ەکانی)))) (VP (NN-TA لەش) (VBT-PRPB ڕێکدەخات)))))) (SENT .)), VP ( NN-TA لەش ) ( VBT-PRPB ڕێکدەخات ) ) ) ) ) ( SENT . ) )
+2882,train,automatic bracket repair: one extra closing bracket removed,(VP (PP (IN بەرەو) (RB باشتر)) (VBI-PRPB دەچێت)))) (SENT .)),N بەرەو ) ( RB باشتر ) ) ( VBI-PRPB دەچێت ) ) ) ( SENT . ) )
+2884,train,automatic bracket repair: one extra closing bracket removed,انی) (NP (NN-TA کارەبای) (AVP (JJ جیهانی)))))))))) (SENT .)),A کارەبای ) ( AVP ( JJ جیهانی ) ) ) ) ) ) ) ) ) ( SENT . ) )
+2885,train,automatic bracket repair: one extra closing bracket removed,JJ داهاتوو))) (VP (VBE-PRPB دەبنە) (NN قوربانی)))) (SENT .)), ) ) ( VP ( VBE-PRPB دەبنە ) ( NN قوربانی ) ) ) ( SENT . ) )
+2887,train,automatic bracket repair: one extra closing bracket removed,) (PP (IN بەرامبەر) (NN وشکەساڵی))) (VBT هەیە))))) (SENT .)),رامبەر ) ( NN وشکەساڵی ) ) ) ( VBT هەیە ) ) ) ) ( SENT . ) )
+2888,train,automatic bracket repair: one extra closing bracket removed,ە) (NNP ئەفریقا))) (VP (VBT-PRPB چارەسەر نابێت)))) (SENT .)),فریقا ) ) ) ( VP ( VBT-PRPB چارەسەر نابێت ) ) ) ( SENT . ) )
+2888,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),nێودەوڵەتی,نێودەوڵەتی
+2890,train,automatic bracket repair: one extra closing bracket removed,NN-TA بەرگریی) (NP (NN-TA لەشی) (NN مرۆڤ)))))))))) (SENT .)),( NP ( NN-TA لەشی ) ( NN مرۆڤ ) ) ) ) ) ) ) ) ) ( SENT . ) )
+2891,train,automatic bracket repair: one extra closing bracket removed,تێچووی) (NN کارەبا)) (VP (VBI-PRPB کەمدەبێتەوە)))) (SENT .)),NN کارەبا ) ) ( VP ( VBI-PRPB کەمدەبێتەوە ) ) ) ( SENT . ) )
+2892,train,automatic bracket repair: one extra closing bracket removed,-TA گۆڕانکارییەکانی) (NN بازاڕی)))) (VBT هەیە))))) (SENT .)),یەکانی ) ( NN بازاڕی ) ) ) ) ( VBT هەیە ) ) ) ) ( SENT . ) )
+2894,train,automatic bracket repair: one extra closing bracket removed,(AVP (JJ هەموو)) (NN مرۆڤایەتی))))) (VBT هەیە))))) (SENT .)),) ) ( NN مرۆڤایەتی ) ) ) ) ) ( VBT هەیە ) ) ) ) ( SENT . ) )
+2895,train,automatic bracket repair: one extra closing bracket removed,(NN-PX جیهاندا)))) (VP (VBT-PRPB چارەسەر نابێت)))) (SENT .)),ندا ) ) ) ) ( VP ( VBT-PRPB چارەسەر نابێت ) ) ) ( SENT . ) )
+2895,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),nێودەوڵەتی,نێودەوڵەتی
+2896,validation,automatic bracket repair: one extra closing bracket removed,PB دەگاتە) (NP (NN-TA ئاستی) (AVP (JJ تەواو))))))) (SENT .)),NP ( NN-TA ئاستی ) ( AVP ( JJ تەواو ) ) ) ) ) ) ( SENT . ) )
+2897,train,automatic bracket repair: one extra closing bracket removed, (AVP (JJ کەناراوییەکان))))) (VBT-PRPB دەکات)))))) (SENT .)),اراوییەکان ) ) ) ) ) ( VBT-PRPB دەکات ) ) ) ) ) ( SENT . ) )
+2898,train,automatic bracket repair: one extra closing bracket removed,ەکەدا))) (VP (AVP (JJ جێگیر)) (VBE-PRPB دەبێت))))) (SENT .)),P ( AVP ( JJ جێگیر ) ) ( VBE-PRPB دەبێت ) ) ) ) ( SENT . ) )
+2899,train,automatic bracket repair: one extra closing bracket removed,NN-TA شێوازی) (NP (NN-TA ژیانی) (NN مرۆڤ)))))))))) (SENT .)), NP ( NN-TA ژیانی ) ( NN مرۆڤ ) ) ) ) ) ) ) ) ) ( SENT . ) )
+2900,train,automatic bracket repair: one extra closing bracket removed,وێرانکاریی) (AVP (JJ گەورە)))) (VBI-PRPB دەچێت)))) (SENT .)),( AVP ( JJ گەورە ) ) ) ) ( VBI-PRPB دەچێت ) ) ) ( SENT . ) )
+2902,validation,automatic bracket repair: one extra closing bracket removed,ی) (NP (AVP (JJ هەموو)) (NN-INDE nەتەوەیەک)))))))) (SENT .)), JJ هەموو ) ) ( NN-INDE nەتەوەیەک ) ) ) ) ) ) ) ( SENT . ) )
+2902,validation,Latin letter typed for a Kurdish one replaced (as in the stored sentence),nەتەوەیەک,نەتەوەیەک
+2903,train,automatic bracket repair: one extra closing bracket removed,N-TA ئاسایشی) (NN وزە)) (VP (VBI-PRPB تێکدەچێت)))) (SENT .)),ی ) ( NN وزە ) ) ( VP ( VBI-PRPB تێکدەچێت ) ) ) ( SENT . ) )
+2904,train,a VBE node without a word (the copula is written on the preceding word),(VP (AVP (JJ-PRPB زۆرە)) (VBE )),(VP (JJ-VBE زۆرە))
+2905,train,automatic bracket repair: one extra closing bracket removed,) (AVP (JJ جیهانی)))) (VP (VBT-PRPB دەپارێزرێت)))) (SENT .)),جیهانی ) ) ) ) ( VP ( VBT-PRPB دەپارێزرێت ) ) ) ( SENT . ) )
+2906,train,automatic bracket repair: one extra closing bracket removed,NN-TA ڕێژەی) (NP (NN-TA بەرهەمی) (NN گەنم))))))))) (SENT .)), NP ( NN-TA بەرهەمی ) ( NN گەنم ) ) ) ) ) ) ) ) ( SENT . ) )
+2907,train,automatic bracket repair: brackets rebalanced (29->27),ریی) (NP (NN-TA ئابووریی) (NN-PX وڵاتەوە)))))))))) (SENT .)),N-TA ئابووریی ) ( NN-PX وڵاتەوە ) ) ) ) ) ) ) ) ( SENT . ) )
+2908,train,automatic bracket repair: one extra closing bracket removed, ئاو)) (VP (NP (NN جیهان)) (VBT-PRPB دادەپۆشێت)))) (SENT .)), ( NP ( NN جیهان ) ) ( VBT-PRPB دادەپۆشێت ) ) ) ( SENT . ) )
+2908,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),nێودەوڵەتی,نێودەوڵەتی
+2909,train,automatic bracket repair: one extra closing bracket removed,)) (NN-PL گیانلەبەران))) (VBT-PRPB دەگەیەنێت)))))) (SENT .)),یانلەبەران ) ) ) ( VBT-PRPB دەگەیەنێت ) ) ) ) ) ( SENT . ) )
+2910,train,automatic bracket repair: one extra closing bracket removed,و) (NNP بەغدا))))) (VP (VBT-PRPB چارەسەر دەبێت)))) (SENT .)),ا ) ) ) ) ) ( VP ( VBT-PRPB چارەسەر دەبێت ) ) ) ( SENT . ) )
+2911,train,automatic bracket repair: one extra closing bracket removed,NN سوودی)) (VP (AVP (JJ-PRPB زۆرە)) (VBE ))))))))) (SENT .)), ( AVP ( JJ-PRPB زۆرە ) ) ( VBE ) ) ) ) ) ) ) ) ( SENT . ) )
+2911,train,a VBE node without a word (the copula is written on the preceding word),(VP (AVP (JJ-PRPB زۆرە)) (VBE )),(VP (JJ-VBE زۆرە))
+2912,train,automatic bracket repair: one extra closing bracket removed,) (AVP (JJ مەترسیدار))) (VP (VBI-PRPB ڕوودەدات)))) (SENT .)), مەترسیدار ) ) ) ( VP ( VBI-PRPB ڕوودەدات ) ) ) ( SENT . ) )
+2913,train,automatic bracket repair: one extra closing bracket removed,(NP (NN-TA کەشوهەوای) (NN زەوی))))) (VBT هەیە))))) (SENT .)),وهەوای ) ( NN زەوی ) ) ) ) ) ( VBT هەیە ) ) ) ) ( SENT . ) )
+2914,train,automatic bracket repair: one extra closing bracket removed,(PP (IN لەگەڵ) (NN سەردەم)) (VBI-PRPB ناگونجێن)))) (SENT .)),گەڵ ) ( NN سەردەم ) ) ( VBI-PRPB ناگونجێن ) ) ) ( SENT . ) )
+2914,train,Latin letter typed for a Kurdish one replaced (as in the stored sentence),nەوەی,نەوەی
+2915,train,automatic bracket repair: one extra closing bracket removed,(JJ پاک))))) (VP (NN هەنگاو) (VBT-PRPB دەنێت)))))) (SENT .)),) ( VP ( NN هەنگاو ) ( VBT-PRPB دەنێت ) ) ) ) ) ( SENT . ) )
+2916,train,automatic bracket repair: one extra closing bracket removed,ی) (NP (NN-TA مەترسیی) (PP (IN بۆ) (NN ژیان))))))) (SENT .)), مەترسیی ) ( PP ( IN بۆ ) ( NN ژیان ) ) ) ) ) ) ( SENT . ) )
+2920,train,automatic bracket repair: closing bracket(s) added,دا))) (VP (NP-SUB (NN-PRPB دەستی)) (VBI شکابوو)))) (SENT .)),-SUB ( NN-PRPB دەستی ) ) ( VBI شکابوو ) ) ) ) ( SENT . ) ) )
+2951,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2969,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2974,train,automatic bracket repair: one extra closing bracket removed,B بەیانی)) (VP (AVP (JJ برسی)) (VBE-PRPB دەبیت)))) (SENT .)),VP ( AVP ( JJ برسی ) ) ( VBE-PRPB دەبیت ) ) ) ) ( SENT . ) )
+2975,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2976,train,automatic bracket repair: one extra closing bracket removed,CC وەک) (VP (NN گەنج) (VP (VBI-PRPB کاردەکات)))))) (SENT .)), NN گەنج ) ( VP ( VBI-PRPB کاردەکات ) ) ) ) ) ) ( SENT . ) )
+2980,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2986,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2991,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))
+2997,train,dropped subject written as an empty NP-SUB given the label NP-EMP of the guidelines,(NP-SUB (EMP )),(NP-EMP (EMP ))

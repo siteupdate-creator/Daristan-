@@ -1,0 +1,101 @@
+tag_string,tokens,class
+SENT,3000,listed
+NN,2078,listed
+NN-TA,2032,listed
+IN,1692,listed
+JJ,1297,listed
+VBT,1188,listed
+NNP,1087,listed
+CC,1032,listed
+VBT-PRPB,1016,listed
+COMMA,719,listed
+RB,713,listed
+NN-DE,652,listed
+VBI-PRPB,573,listed
+NN-DE-PL,457,listed
+NN-PRPB,425,listed
+NN-INDE,414,listed
+VBI,384,listed
+PRPS,312,listed
+INF-TA,298,listed
+NN-DE-PRPB,281,listed
+CNUM,236,listed
+VBE,193,listed
+JJ-PRPB,187,listed
+NN-PX,181,listed
+JJ-VBE,175,listed
+NN-VBE,142,listed
+NN-PL,119,listed
+NN-PL-TA,109,listed
+VBE-PRPB,95,listed
+INF,94,listed
+PRPR-PRPB,84,listed
+NN-DE-PX,75,listed
+NN-INDE-PRPB,72,listed
+JJD,71,listed
+NN-DE-PLPB,70,listed
+NN-DE-PB,69,bound pronoun written -PB instead of -PRPB
+AUXV,64,listed
+NNP-TA,57,listed
+NUM,56,listed
+NN-DE-PL-TA,45,combination of a listed base tag with listed features
+PRPD,40,listed
+JJS,38,listed
+NNP-PRPB,38,listed
+NNP-PX,38,combination of a listed base tag with listed features
+PRPM,38,listed
+JJR,31,listed
+PRPD-PRPB,26,listed
+RBF,26,tag outside the list
+NNP-VBE,23,listed
+PRPS-PRPB,22,listed
+NN-DE-PL-PRPB,21,combination of a listed base tag with listed features
+PUNC,21,listed
+JJ-VBE-PB,19,bound pronoun written -PB instead of -PRPB
+PRPB-VBE,19,listed
+AUXW,18,tag outside the list
+NN-DE-PL-PX,18,combination of a listed base tag with listed features
+PRPR,18,listed
+UH,18,listed
+INF-PRPB,17,listed
+NN-INDE-VBE,17,listed
+RB-PRPB,17,listed
+IN-PRPB,15,combination of a listed base tag with listed features
+NN-INDE-TA,15,combination of a listed base tag with listed features
+JJ-PX,14,combination of a listed base tag with listed features
+INF-VBE,11,combination of a listed base tag with listed features
+NN-DE-VBE,11,listed
+JJR-VBE,10,combination of a listed base tag with listed features
+PRPT,10,listed
+PRPS-VBE,9,listed
+CNUM-PRPB,5,combination of a listed base tag with listed features
+CNUM-TA,5,combination of a listed base tag with listed features
+JJ-TA,5,combination of a listed base tag with listed features
+NN-DE-TA,5,listed
+PRPM-PRPB,5,listed
+PRPP,5,listed
+PRPR-PX,5,listed
+ABR,4,listed
+CLBR,4,tag outside the list
+NNS,4,listed
+OPBR,4,tag outside the list
+RB-VBE,4,combination of a listed base tag with listed features
+FW,3,listed
+NN-DE-PRPB-PX,3,combination of a listed base tag with listed features
+VBE-RB,3,irregular string
+NN-DE-PB-VBE,2,bound pronoun written -PB instead of -PRPB
+NN-DE-PL-PRPB-PX,2,combination of a listed base tag with listed features
+NN-DE-PL-VBE,2,combination of a listed base tag with listed features
+NUM-PX,2,combination of a listed base tag with listed features
+PRPT-VBE,2,listed
+SYM,2,listed
+VBIM-PRPB,2,listed
+VBT-PRPS,2,irregular string
+NN-DE-PL-PB,1,bound pronoun written -PB instead of -PRPB
+NN-INDE-PX,1,combination of a listed base tag with listed features
+NN-PL-VBE,1,combination of a listed base tag with listed features
+PRPD-TA,1,combination of a listed base tag with listed features
+PRPM-PX,1,listed
+PRPM-VBE,1,listed
+PRPR-VBE,1,listed
+PRPS-TA,1,combination of a listed base tag with listed features

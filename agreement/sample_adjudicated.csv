@@ -1,0 +1,401 @@
+dataset_id,parse_tree,consensus_source
+2787,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN مانگ)) (COMMA ،) (VP (NP (NN کاریگەری)) (VP (ADVP (RB لەسەر) (NP (INF-TA هەڵکشان) (NP (CC و) (INF-TA داکشانی) (NP (NN-TA ئاوی) (NN دەریا))))) (VBT هەیە))))) (SENT .)),A1
+2056,(S (Sc (SR (NP-SUB (NN شەو)) (VP (AVP (JJ درەنگ)) (VBE بوو)) (COMMA ،)) (SL-CC (CC کەچی) (SL (NP (NN-DE منداڵەکە)) (VP (VBI نەدەخەوت))))) (SENT .)),B
+1949,(S (NP-EMP (EMP )) (VP (NP (CNUM دوو) (NN دانە)) (VP (NP (NN-PRPB دەرگام)) (VBT بۆیەکرد))) (SENT .)),identical
+1641,(S (Sc (SR (NP-SUB (AVP (JJD ئەو)) (NP-D (NN-DE گوڵەی))) (VP (CC کە) (VP (PP (IN لە) (PRPD هەمووان)) (VP (AVP (JJR گەشتر)) (VBE بوو))))) (SL (VP (VBT-PRPB هێنای))) (SENT .))),B
+872,(S (NP-SUB ) (VP (PP (IN لە‏) (NP-D (NN-DE-PX تاقیکردنەوەکەدا))) (VP (ADVP (RB بەیەکەم)) (VP (VBI-PRPB دەرچووم)))) (SENT .)),identical
+2198,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB نازانم))) (SL (NP-SUB (ADVP (RB بۆچی)) (NNP ئازاد)) (VP (ADVP (RB ئەمڕۆ)) (VP (VP (VBI نەهات)) (PP (IN بۆ) (NP-D (NN-DE کۆبوونەوەکە))))))) (SENT .)),identical
+2053,(S (NP-SUB (NN-DE دارەوانەکە)) (VP (PP (IN بە) (NP (NP-D (NN-DE تەورە)) (JJ تیژەکەی))) (VP (NP (NP-D (NN-DE دارە)) (JJ-PRPB وشکبووەکەی)) (VBT بڕی))) (SENT .)),identical
+758,(S (NP-EMP (EMP)) (VP (NP-D (NN-DE-PRPB کتێبەکەی)) (NP (IN-PRPB بۆمان)) (VBT ناردووە)) (SENT .)),B
+2900,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-TA هاوسەنگیی) (NN سروشت)) (VP (VBI-PRPB تێکبچێت)))) (COMMA ،)) (SL (NP-SUB (NN مرۆڤایەتی)) (VP (PP (IN بەرەو) (NP (NN-TA وێرانکاریی) (AVP (JJ گەورە)))) (VBI-PRPB دەچێت)))) (SENT .)),identical
+2097,(S (NP-SUB (NN-DE-PL-TA زانکۆکانی) (NN-TA هەرێمی) (NNP کوردستان)) (VP (ADVP (RB ساڵانە)) (VP (NP (CNUM هەزاران) (NN خوێندکار)) (VBT-PRPB وەردەگرن))) (SENT .)),A1
+456,(S (SR (NP-EMP (EMP )) (VP (NP (NN-DE-PRPB ‎پیاوەکەم)) (VBT دیت)) (COMMA ،)) (SL-CC (CC کە) (SL (NP-EMP (EMP )) (VP (VBI دەشەلی)))) (SENT .)),identical
+1821,(S (NP-SUB (NN تەرزە) (CC و) (NN باران)) (VP (PP (AVP (JJR زیاتر)) (PP (IN لە) (NP (CNUM (CNUM سێ) (CNUM ملیار)) (NN دۆلار)))) (VP (NP (NN-PRPB زیانی)) (VP (PP (IN بە) (NP (NN-TA کشتوکاڵی) (NP (NNP سنە)))) (VBT گەیاندووە)))) (SENT .)),identical
+2578,(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NP (NN-TA شەڕی) (AVP (JJ جیهانیی))) (CNUM دووەم)) (VP (VBT دەستیپێکرد)))) (COMMA ،)) (SL (NP-SUB (NN جیهان)) (VP (NP (NN-TA دووچاری) (NP (NP-D (NN-INDE وێرانکارییەکی)) (AVP (JJ گەورە)))) (VBE بوو))) (SENT .)),A1
+3012,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB نازانرێت)))) (SL (NP-SUB (PRPT کێ)) (VP (NP (NN شووشەی) (NP-D (NN-DE-PRPB پەنجەرەکەی))) (VBT شکاندووە))) (SENT .)),A1
+2507,(S (NP-EMP (EMP )) (VP (NP (NP (NN-INDE-PRPB وێنەیەکی)) (AVP (JJ کۆنی) (NP-D (NN-DE-PRPB شارەکەم)))) (VP (PP (IN لە) (NP (NN ناو) (NP (NN-DE-PX جانتاکەدا)))) (VP (PP (IN بە) (NP (NP-D (NN-INDE ڕێکەوتێکی)) (JJ سەیر))) (VBT دۆزییەوە)))) (SENT .)),A1
+294,(S (NP-EMP (EMP )) (VP (NP (NN-DE-PB بەردەکەم)) (VP (VBT خستە) (NN-DE ئاوەکەوە))) (SENT .)),identical
+1983,(S (NP-SUB (NN دایکی) (JJ ڕۆشنبیر)) (VP (NP (NN منداڵ) (JJ باش)) (VBT-PRPB پەروەردەدەکات)) (SENT .)),B
+1105,(S (NP-EMP (EMP )) (VP (PP (UH وای) (PP (IN لە) (NP (AVP (JJD ئەم)) (NP-D (NN-DE منداڵە))))) (VP (JJ-VBE پیسوپۆخڵە))) (SENT !)),identical
+2109,(S (NP-SUB (NN-PL پزیشکان)) (VP (VP (NP (NN-TA ئامۆژگاریی) (NP (NN-PL دایکان))) (VBT-PRPB دەکەن)) (VP (CC کە) (VP (NP (NN-TA شیری) (AVP (JJ سرووشتی))) (VP (VBT-PRPB بدەن) (PP (IN بە) (NP-D (NN-DE-PLPB منداڵەکانیان))))))) (SENT .)),A1
+2174,(S (Sc (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (NN-DE منداڵەکە)) (VP (VBI گریا)) (COMMA ،)) (SL (NP (NN-PRPB دایکی)) (VP (VBI چوو) (PP (IN بۆ) (RB-PRPB لای))))) (SENT .)),B
+2979,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB نازانرێت)))) (SL (NP-SUB (PRPT کێ)) (VP (NP (NN-TA ئاوی) (NP (NN ناو) (NP-D (NN-DE-PRPB سەلاجەکەی)))) (VBT ڕژاندووە))) (SENT .)),identical
+503,(S (NP-SUB (NN تووی) (JJ ڕەش)) (VP (VBT-PRPB بکڕە)) (SENT .)),identical
+2329,(S (NP-SUB (NP-D (NN-INDE پۆلیسێکی)) (AVP (JJ ئازا))) (VP (NP-D (NN-DE-PRPB دزەکەی)) (VP (PP (IN لە) (NP (NN ناو) (NN-PX بازاڕدا))) (VP (PP (IN بە) (NP (NN-PL-TA چاوانێکی) (AVP (JJ ورد)))) (VBT دەستگیرکرد)))) (SENT .)),A1
+50,(S (NP (PRPS دڵژین)) (VP (NP (NN-PRPB دیاری)) (VP (PP (IN بۆ) (PRPS تۆ)) (VBT هێناوە))) (SENT .)),identical
+237,(S (NP-EMP (EMP )) (VP (ADVP (RB شەو)) (VP (PP (IN بۆ) (NN پارک)) (VP (VBI-PRPB چووم)))) (SENT .)),identical
+1422,(S (NP-SUB (NN شاعیر)) (VP (NP (PRPR-PRPB خۆی)) (VP (NP (INF-TA بەکارهێنانی) (NP (NN-TA وشەی) (NN بێگانە))) (VBT دورخستووەتەوە))) (SENT .)),identical
+2360,(S (NP-SUB (NN-TA حکوومەتی) (NNP هەرێم)) (VP (NP (NP (NN ڕێنمایی)) (AVP (JJ-PRPB نوێی))) (VP (PP (IN بۆ) (NP (NN-TA کەرتی) (NN وەبەرهێنان))) (VBT دەرکرد))) (SENT .)),A1
+921,(S (NP-SUB (NN-TA مرۆڤی) (PP (IN بەبێ) (NN ورە))) (VP (VBI-PRPB سەرناکەویێت)) (SENT .)),identical
+2194,(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN-TA بانگی) (NN ئێوارە)) (VP (VBT درا)))) (COMMA ،)) (SL (NP-SUB (AVP (JJ هەموو)) (NN گەڕەک)) (VP (AVP (JJ بێدەنگ)) (VBE بوو))) (SENT .)),identical
+2665,(S (Sc (SR (NP-SUB (NP (NN-INDE کاتێک)) (NP (NN-TA بارستەی) (NN مادە))) (VP (VBT-PRPB زیاددەکات)) (COMMA ،))) (SL (NP-SUB (NN-TA هێزی) (NP (INF-PRPB کێشکردنیشی))) (VP (AVP (JJ پتر)) (VBE-PRPB دەبێت))) (SENT .)),B
+1794,(S (NP-EMP (EMP )) (VP (PP (IN لە) (NP (NN-TA ورمێی) (NP (NN-TA ڕۆژهەڵاتی) (NNP کوردستان)))) (VP (NN-TA وەرزی) (VP (NN-TA چنینەوەی) (NN-VBE گوڵە)))) (SENT .)),identical
+517,(S (NP-SUB (NNP تەلار)) (VP (ADVP (RB دوێنێ)) (VP (NP (NN-DE-PRPB ڕۆمانەکەی)) (VP (ADVP (RB بەجوانی)) (VBT خوێندەوە)))) (SENT .)),identical
+523,(S (SR (NP-EMP (EMP )) (VP (VP (ADVP (RB جاران)) (VP (AVP (JJ هەموو)) (VP (NP (NN-PRPB شتێکیان)) (VP (ADVP (RB پێکەوە)) (VBT دەکرد))))) (COMMA ،))) (SL-CC (CC کەچی) (SL (NP-EMP (EMP )) (VP (ADVP (RB ئێستا)) (VP (NP (NN چارەی) (NP (JJ-PRPB یەکتریان))) (VP (VBT-PRPB ناوێت)))))) (SENT .)),A1
+1403,(S (NP-EMP (EMP )) (VP (ADVP (RB درەنگ)) (VP (NP (NN-PRPB دەستی)) (VP (PP (IN بە) (INF خوێندن)) (VBT کردووە)))) (SENT .)),A1
+513,(S (NP-EMP (EMP )) (VP (NP (NP (NN-TA تیشکی) (AVP (JJ زیوی))) (NP (RB بەسەر) (NP (NP (NN بەفری)) (NP (NN لاپاڵی) (NN-DE-PX شاخەکاندا))))) (VBT پەخشکرد)) (SENT .)),identical
+2043,(S (NP-SUB (NNP ئالان)) (VP (PP (IN لە) (NP-DT (NN-TA کتێبخانەی) (NP-D (NN-DE-PX زانکۆدا)))) (VP (NP-D (NN-DE-PRPB توێژینەوەکەی)) (VBT تەواوکرد))) (SENT .)),identical
+1825,(S (NP-SUB (NP-SUB (NN-TA گوتەبێژی) (NN حکوومەت)) (PUNC :)) (VP (PP (IN لە) (NP (AVP (JJD ئەم)) (NP (CNUM دوو) (NN-PX ڕۆژەدا)))) (VP (NP (NN-TA کێشەی) (NP (NN-TA مووچەی) (NP (NP-D (NN-DE-PL هێزە)) (NN ئەمنییەکان)))) (VP (VBT-PRPB چارەدەکرێت)))) (SENT .)),B
+2512,(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN-DE-PL تاقیکردنەوەکان)) (VP (VBI-PRPB نزیک دەبنەوە))))) (COMMA ،) (SL (NP-SUB (AVP (JJ هەموو)) (NP-D (NN-DE-PL شەقامەکان))) (VP (VP (VBI-PRPB پڕدەبن)) (PP (IN لە) (NN-PL قوتابیان)))) (SENT .)),A1
+1670,(S (NP-SUB (NNP لاپۆرتا)) (VP (NP (NP-D (NN-DE-PRPB هەواڵە)) (JJ خۆشەکەی)) (VBT ڕاگەیاند)) (SENT .)),A1
+2674,(S (NP-SUB (NN-TA وەزارەتی) (NN کارەبا)) (VP (NP (NN گرێبەستی)) (PP (IN لەگەڵ) (NP (NP-D (NN-INDE کۆمپانیایەکی)) (AVP (JJ بیانی)))) (VP (PP (IN بۆ) (NP (INF-TA بەرهەمهێنانی) (NN وزە))) (VBT واژۆکرد))) (SENT .)),B
+995,(S (NP-SUB (NNP نازدار)) (VP (NP (NP-D (NN-DE کچەکەی)) (NP (PRPR-PRPB خۆی))) (VP (VP (VBT نارد)) (PP (IN بۆ) (NP (NN-TA زانکۆی) (NP (NNP دهۆک)))))) (SENT .)),identical
+2398,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT زانراوە))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA زمانی) (NNP کوردی)) (VP (VP (NN-INDE-VBE یەکێکە)) (PP (IN لە) (NP (AVP (JJS دەوڵەمەندترین)) (NN-DE-PL زمانەکان))))))) (SENT .)),identical
+1202,(S (NP-SUB (NN-TA شاری) (NNP لەندەن)) (VP (ADVP (RB هەمیشە)) (VP (NP (NN نزیكەی)) (VP (CNUM (CNUM دوو) (CNUM ملیۆن)) (VP (NP (NN-PRPB گەشتیاری)) (VBE تێدایە))))) (SENT .)),identical
+1449,(S (NP-SUB (NN-TA وشەی) (NN پەخشان)) (VP (PP (IN لە) (NN-PX فەرهەنگدا)) (VP (PP (IN بە) (NP (NN-TA واتای) (NP-C (NN پەخش) (CC یان) (NN بڵاو)))) (VBI هاتووە))) (SENT .)),identical
+2448,(S (NP-SUB (NN-TA بەرپرسی) (AVP (JJ باڵای) (NNP یوئێن))) (VP (NP (NN-TA سەردانی) (NP (NN-TA کەمپی) (NP (NP-D (NN-DE-PL ئاوارەکانی))))) (VP (PP (IN لە) (NNP دهۆک)) (VBT کرد))) (SENT .)),identical
+2320,(S (Sc (SR (NP-SUB (CC تا) (NN-DE-PL تاقیکردنەوەکان)) (VP (AVP (JJ تەواو)) (VBE-PRPB نەبن)) (COMMA ،)) (SL (NP-SUB (NN-DE کچەکە)) (VP (VP (VBI-PRPB ناچێت)) (PP (IN بۆ) (NP-D (NN-DE گەشتەکە)))))) (SENT .)),identical
+1822,(S (NP (PP (IN لە) (NN-PX ئەمساڵدا)) (NP (NUM 33) (NP (NN پرۆژە)))) (VP (PP (IN لە) (NP (NN-TA سنووری) (NNP سۆران))) (VP (VBT خراوەتە)) (NP (NN-TA بواری) (NP (INF جێبەجێكردن)))) (SENT .)),B
+1354,(S (NP-SUB (NNP خانی)) (VP (NP (NP (NNP مەم)) (NP-C (CC و) (NP (NNP-PRPB زین)))) (PP (IN بە) (NP (NP-DT (NN-TA بەشە) (NP-D (NN-INDE دیالێکتی))) (NP (NNP بۆتانی) (NP (NN-TA کرمانجی) (AVP (JJ سەروو)))))) (VBT نووسیوە)) (SENT .)),B
+977,(S (NP-SUB (NN-TA مێژووی) (NP (NN-TA قەڵای) (NP (NNP دمدم)))) (VP (AVP (RB زۆر)) (VP (JJ-VBE کۆنە))) (SENT .)),B
+264,(S (NP-SUB (NNP نەوزاد)) (VP (ADVP (RB درەنگ)) (VP (VBI هاتەوە))) (SENT .)),identical
+1123,(S (Sc (SR (NP-EMP (EMP)) (VP (IN یا) (VBI-PRPB بخوێنە)) (COMMA ،)) (SL (NP-EMP (EMP)) (VP (PP (IN یا) (NP (NN واز) (PP (IN لە) (INF خوێندن)))) (VP (VBT-PRPB بهێنە)))) (SENT .))),B
+2069,(S (Sc (SR (NP-SUB (PRPS ئەوان)) (VP (AVP (JJ چاوەڕوان)) (VBE بوون)) (COMMA ،)) (SL-CC (CC کە) (SL (NP-SUB (NN-DE فڕۆکەکە)) (VP (VBI-PRPB بنیشێتەوە))))) (SENT .)),identical
+62,(S (NP-EMP (EMP )) (VP (NP (NN-INDE-PRPB مۆبایلێکم)) (VP (PP (IN بۆ) (PRPS ئەو)) (VBT هێناوە))) (SENT .)),identical
+387,(S (NP-SUB (NN-DE پیاوەکە)) (VP (ADVP (RB زۆر) (RB دوور)) (VP (VBI ڕۆیشت))) (SENT .)),identical
+2465,(S (Sc (SR (NP-SUB (CC تا) (NP (NP-D (NN-DE تاقیکردنەوە)) (JJ نیشتمانییەکان))) (VP (AVP (JJ تەواو)) (VBE-PRPB نەبن)))) (COMMA ،) (SL (NP-SUB (NN-PL خوێندکاران)) (VP (VP (VBI-PRPB ناچنە)) (NN سەیران))) (SENT .)),A1
+2938,(S (Sc (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (NN-DE منداڵەکە)) (VP (NP (NN یاری)) (VP (PP (IN بە) (NN چەقۆ)) (VBT دەکرد)))) (COMMA ،)) (SL (NP-SUB (NN-TA دەستی) (PRPR-PRPB خۆی)) (VP (AVP (JJ بریندار)) (VBT کرد))) (SENT .)),A1
+2037,(S (Sc (SR (NP-SUB (NNP رزگار)) (VP (NP-D (NN-DE شیعرەکە)) (VP (VBT-PRPB لەبەردەکات)))) (SL-CC (CC و) (SL (NP-SUB (NN-DE پەخشانەکە)) (VP (VBT-PRPB دەنوسێتەوە)))) (SENT .))),A1
+227,(S (NP-SUB (PRPS من)) (VP (PP (ADVP (RB بەیانی) (RB زوو)) (PP (IN لە) (NN بازار))) (VP (NP (NN-PRPB نانم)) (VP (PP (IN بۆ) (NN-DE نەخۆشەکە)) (VBT کڕی)))) (SENT .)),A1
+2845,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-TA وزەی) (AVP (JJ ناوکیی))) (VP (PP (IN بۆ) (NP (NN-TA مەبەستی) (AVP (JJ سەربازی)))) (VBT-PRPB بەکاربهێنرێت)))) (COMMA ،)) (SL (NP-SUB (NN مرۆڤایەتی)) (VP (VBI-PRPB لەناودەچێت)))) (SENT .)),identical
+1329,(S (NP-SUB (NN میر)) (VP (NP (PRPR-PRPB خۆی)) (VP (NP-D (NN-DE-PLPB خەرجییەکانی)) (VP (IN بۆ) (VP (VBT-PRPB دابینکردوون))))) (SENT .)),A1
+2233,(S (NP-SUB (NP (NN پێشمەرگە)) (AVP (JJ قارەمانەکان))) (VP (PP (IN بە) (NP (CNUM یەک) (NN دەنگ))) (VP (NP (NN-TA سروودی) (NP (NNP-PRPB نیشتمانییان))) (VBT دەگوت))) (SENT .)),A1
+108,(S (NP-SUB (NN هاوڕێی)) (VP (PP (IN لە) (RB نێوان)) (VP (NP (CNUM دوو) (NN-PX برادەردا)) (VP (JJ-VBE پێویستە)))) (SENT .)),identical
+1797,(S (NP-SUB (NNP سوودانی)) (VP (NP-D (NN-INDE لیژنەیەک)) (VP (PP (IN بۆ) (NP (INF-TA جێبەجێکردنی) (NP (NN-TA ڕێککەوتنی) (NN ئاو)))) (VP (PP (IN لەگەڵ) (NNP تورکیا)) (VP (VBT-PRPB پێکدەهێنێت))))) (SENT .)),identical
+167,(S (NP-SUB (NN ئاوی) (JJ گەرم)) (VP (NP (NN دەست)) (VP (VBT-PRPB دەسوتێنێت))) (SENT .)),identical
+1516,(S (NP-SUB (AVP (JJS باشترین)) (NP (NN-PRPB کتێبم))) (VP (VBT هەڵبژاردووە)) (SENT .)),identical
+1106,(S (NP-EMP (EMP )) (VP (PP (UH وای) (PP (IN لە) (NP (AVP (JJD ئەو)) (NP-D (NN-DE خانووە))))) (VP (JJ-VBE بەرزە))) (SENT !)),identical
+721,(S (NP-SUB (NN-DE کارەکە)) (VP (VBI تەواوبوو)) (SENT .)),identical
+2352,(S (NP-SUB (NP-D (NN-DE-PL کرێکارە)) (AVP (JJ ماندووەکان))) (VP (PP (IN لە) (NP (NN ژێر) (NP (NN-TA تیشکی) (NP (NN-TA گەرمی) (NN-PX خۆردا))))) (VP (NP (NN-PRPB کاریان)) (VBT دەکرد))) (SENT .)),identical
+473,(S (NP-SUB (NN گەلی) (NN کورد)) (VP (NP (CNUM پێنجی) (NN ئازار)) (VBI ڕاپەڕی)) (SENT .)),identical
+1828,(S (NP-SUB (NNP مەسرور) (NNP بارزانی)) (VP (NP (NN-TA بەردی) (NP (NN-TA بناغەی) (NP (AVP (JJ چەند)) (NP-D (NN-INDE-PRPB پرۆژەیەکی))))) (VP (PP (IN لە) (NNP چۆمان)) (VBT دانا))) (SENT .)),identical
+704,(S (NP-EMP (EMP)) (VP (NP (NN-DE قەڵەمەکە)) (VP (VBT-PRPB دامەنێ))) (SENT .)),B
+542,(S (NP-SUB (INF چاندنی) (NN درەخت)) (VP (NN-VBE پێویستە)) (SENT .)),identical
+515,(S (NP-EMP (EMP )) (VP (VBT-PRPB تێیانبگەن)) (SENT .)),identical
+324,(S (NP-SUB (NNP ئازاد)) (VP (NP (NN خانووە) (NP (JJ-PRPB بەرزەکەی))) (VBT کڕی)) (SENT .)),A1
+2002,(S (NP-SUB (NN-DE-PL دێھاتەکانی) (NNP کوردستان)) (VP (VBT-PRPB ئاوەدانکرانەوە)) (SENT .)),identical
+687,(S (Sc (SR (NP-SUB (NN قسە)) (VP (JJ-VBE هەزارە)) (COMMA ،)) (SL (NP-EMP (EMP)) (VP (AVP (JJ-PRPB دوانی)) (JJ-VBE بەکارە))) (SENT .))),B
+1435,(S (Sc (SR (NP-SUB (NP (NN-TA فشاری) (AVP (JJ دەروونی))) (NP (NN-TA هۆرمۆنی) (NNP کۆرتیزۆڵ))) (VP (VBT-PRPB زیاددەکات)) (COMMA ،)) (SL-CC (CC کە) (SL (NP-SUB (AVP (JJD ئەم)) (NP-D (NN-DE هۆرمۆنەش))) (VP (NP (NN چەوری)) (VP (ADVP (RB لەسەر) (NP (NP (NN ورگ)) (NP-C (CC و) (NP (NN جگەر))))) (VBT-PRPB کۆدەکاتەوە))))) (SENT .))),B
+397,(S (NP-EMP (EMP )) (VP (NP (NN-DE-PL بییە) (JJ سەوزەکان)) (VP (VBT-PRPB مەبرنەوە))) (SENT .)),identical
+696,(S (NP-SUB (NN-DE قوتابییەکە)) (VP (VP (PRPB-VBE دەبێت)) (PP (IN بە) (NN پزیشک))) (SENT .)),A1
+902,(S (NP-SUB (NN-TA ماستی) (NNP هەولێر)) (VP (JJ-VBE ترشە)) (SENT .)),identical
+606,(S (NP-SUB (NN خەڵک)) (VP (PP (IN لە) (NP (NP-D (NN-DE-PL گوندەکانی)) (NN دەوروبەریش))) (VP (NP (NN-PRPB ڕوویان)) (VP (PP (IN لە) (NP (AVP (JJD ئەو)) (NP-D (NN-DE سەیرانگایە)))) (VBT کرد)))) (SENT .)),B
+1771,(S (NP-SUB (ADVP (RB هێشتا)) (NP (NN-TA بۆنی) (NP (NN-TA میوەی) (NN خۆماڵی)))) (VP (PP (IN لە) (NP (NN-TA عەلوەی) (NNP سلێمانی))) (VP (VBI-PRPB نایەت))) (SENT .)),identical
+1746,(S (NP-SUB (NN-TA هەڵبژاردەی) (NNP فەرەنسا)) (VP (PP (IN لە) (NP (NN-TA شوێنی) (PRPR-PRPB خۆی))) (VP (PP (IN لە) (NP (NN-TA خانەی) (CNUM دووەم))) (VBI مایەوە))) (SENT .)),A1
+1523,(S (NP-SUB (NN-DE-PRPB براکەم)) (VP (NP-D (NN-DE-PRPB نامەکەی)) (VP (ADVP (RB خێرا)) (VBT نووسی))) (SENT .)),A1
+441,(S (NP-EMP (EMP )) (VP (NP (NP (NN-INDE پردێکی)) (AVP-C (JJ جوان) (CC و) (JJ-PRPB نوێیان))) (VBT دروستکرد)) (SENT .)),A1
+139,(S (NP-SUB (RB-PRPB کەمێکم)) (VP (IN بۆ) (VBT هێنا)) (SENT .)),identical
+217,(S (NP-EMP (EMP)) (VP (NP (NN-DE-PB خانووەکەم)) (PP (IN بە) (NP (NN-INDE گەنجێکی) (JJ باڵابەرز))) (VBT فرۆشت)) (SENT .)),B
+1631,(S (NP-SUB (NP-D (NN-DE-PL بەکارهێنەرانی)) (NP-D (NN-DE-PL تۆڕەکۆمەڵاتییەکان))) (VP (PP (IN لە) (NP (INF-TA قەدەغەکردنی) (NP (NNP تیکتۆک)))) (VP (JJ-VBE-PB نیگەرانن))) (SENT .)),identical
+241,(S (NP-SUB (NN-DE-PL ئەندازیاران)) (VP (ADVP (RB مەغریب)) (VP (VBI-PRPB چوون))) (SENT .)),identical
+1655,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB یەکناگرین)) (COMMA ،)) (SL-CC (CC بۆیە) (SL (NP-EMP (EMP )) (VP (VBI-PRPB سەرناکەوین)))) (SENT .))),identical
+1838,(S (NP-EMP (EMP )) (VP (AUXW ڕەنگە) (VP (NP-DT (NN-TA یارمەتیی) (NP-D (NN-DE-PRPB هاوڕێکەم))) (VP (VBT-PRPB بدەم)))) (SENT .)),identical
+1947,(S (NP-EMP (EMP )) (VP (NP (CNUM دوو) (NN پارچە)) (VP (NP (NN-TA قوماشی) (AVP (JJ-PRPB جوانی))) (VBT کڕی))) (SENT .)),identical
+856,(S (NP-SUB (NN گەلی) (NNP کوردستان)) (VP (ADVP (RB دلێرانە)) (VP (VBI ڕاپەڕی))) (SENT .)),identical
+978,(S (NP-SUB (NN-DE-PL میوانەکان)) (VP (ADVP (RB زۆر)) (VP (PRPB-VBE بوون))) (SENT .)),identical
+480,(S (NP-EMP (EMP )) (VP (NP (NN-DE پەخشانەکە)) (VP (VBT-PRPB بخوێنەوە))) (SENT .)),identical
+1476,(S (NP-SUB (AVP (JJ کورتە)) (NN چیڕۆک)) (VP (PP (IN لە) (NP (AVP (JJD ئەم)) (NP-D (NN-DE-PL بنیادانە)))) (VP (VBI پێکدێت))) (SENT .)),B
+19,(S (NP (CNUM دوو) (NN-DE براکە)) (VP (NP (NN-INDE-PRPB ماڵێکیان)) (VP (VBT کڕی))) (SENT .)),identical
+1002,(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB نامەکەم)) (VP (VBT-PRPB گەیاندیت))) (SENT .)),identical
+1688,(S (NP-SUB (NN-TA ئاهەنگی) (NNP ماڵئاوایی)) (VP (PP (IN بۆ) (NP (NP-D (NN-DE ڕاهێنەرە)) (NP (NNP ئەڵمانییەکە)))) (VP (PP (IN لە) (NP-D (NN-DE-PRPB یانەکەی))) (VBT ڕێکخرایەوە))) (SENT .)),identical
+2216,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-EMP (EMP )) (VP (VBI-PRPB یەکبگرین)))) (COMMA ،)) (SL (NP-SUB (NN دوژمن)) (VP (ADVP (RB هیچ) (NN کات)) (VP (VP (VBT-PRPB ناتوانێت)) (SP (NP-D (NN-DE-PRPB خاکەکەمان)) (VP (VBT داگیر بکات)))))) (SENT .)),A1
+1455,(S (NP-SUB (NN پەخشان)) (VP (NP (NP (INF-TA لەبەرکردنی) (AVP (JJR سەختتر))) (NP-C (CC و) (NP (INF-TA ڕاگرتنی) (NP-D (NN-DE-PRPB دەقەکەی))))) (VP (JJR-VBE زەحمەتترە))) (SENT .)),identical
+83,(S (NP-SUB (PRPS ئێمە)) (VP (VBI-PRPB هاتین)) (SENT .)),identical
+1138,(S (NP-SUB (NNP ئازاد)) (VP (VP (PRPB-VBE دەبێت)) (PP (IN بە) (NN ئەندازیار))) (SENT .)),identical
+308,(S (NP-SUB (PRPS من)) (VP (VBT-PRPB دەستملێهەڵگرت)) (SENT .)),A1
+2789,(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN هەور)) (VP (NP (NN-PRPB دەریای)) (VBT گرت)))) (COMMA ،)) (SL (NP (NP-D (NN-INDE بارانێکی)) (AVP (JJ بەخوڕ))) (VP (VBT دەستیپێکرد))) (SENT .)),B
+966,(S (NP-SUB (NN-DE منداڵەکە)) (VP (VBT-PRPB بانگمەکە)) (SENT .)),identical
+920,(S (NP-SUB (NP-D (NN-DE-PL مرۆڤە)) (AVP (JJ باشەکان))) (VP (PP (IN لە) (NP (NN-TA کاتی) (AVP (JJ تەنگانەدا)))) (VP (VBI-PRPB دەردەکەون))) (SENT .)),identical
+1388,(S (Sc (SR (NP-SUB (NNP مەولەوی)) (VP (NP (NN-TA یەکێتیی) (NP (NN-PRPB سەروای))) (VBT پەیڕەونەکردووە)) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NP (NN-PRPB جوتسەروای)) (VBT بەکارهێناوە))) (SENT .))),A1
+496,(S (NP-SUB (NN ترس)) (VP (NP (NN مرۆڤ)) (VP (VBT-PRPB دەتۆقێنێت))) (SENT .)),identical
+29,(S (NP (PRPS ئەو)) (VP (NP (NN-DE-PB کارەکەی)) (VP (VBT کرد))) (SENT .)),identical
+841,(S (NP-SUB (NN-DE-PL گۆڤارەکان)) (VP (VBT-PRPB چاپبکەن)) (SENT .)),identical
+279,(S (NP-SUB (NNP مژدە)) (VP (ADVP (RB فرە) (RB درەنگ)) (VBI دەڕوات)) (SENT .)),B
+1285,(S (NP-SUB (PRPS ئەوان‏)) (VP (ADVP (RB لەدوور)) (VP (VBI-PRPB هاتبوون))) (SENT .)),identical
+897,(S (NP-EMP (EMP )) (VP (PP (IN لە) (NP (JJ نزیک) (NN قەڵا))) (VP (NP (NNP-PRPB کاوەم)) (VBT دیت))) (SENT .)),identical
+1940,(S (NP-EMP (EMP )) (VP (AUXV دەبێت) (VP (NP-D (NN-DE چیڕۆکەکە)) (VP (VBT-PRPB بخوێنیتەوە)))) (SENT .)),identical
+2455,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-PRPB بڕوامان)) (VP (PP (IN بە) (NP (PRPR-PRPB خۆمان))) (VBT هەبێت))))) (COMMA ،) (SL (NP (AVP (JJ هیچ)) (NN هێزێک)) (VP (VP (VBT-PRPB ناتوانێت)) (SP (VBT-PRPB بمانڕوخێنێت)))) (SENT .)),B
+896,(S (NP-EMP (EMP)) (VP (NP (ADVP (RB لەمەودوا)) (NP (NN-TA کاری) (AVP (JJ خراپ)))) (VBT-PRPB ناکەین)) (SENT .)),B
+347,(S (NP-SUB (NNP نەرمین)) (VP (NP (NN-PRPB کچی)) (VP (PRPT-VBE کێیه))) (SENT ؟)),identical
+1924,(S (Sc (SR (NP-EMP (EMP )) (VP (AUXV دەبوو) (VP (NP-D (NN-DE-PRPB بارەکەتان)) (VP (VBT ئامادەکردبا))))) (SL-CC (CC پاشا) (SL (VP (VP (VBI-PRPB چووبا)) (PP (IN بۆ) (NNP هەولێر))))) (SENT .))),A1
+99,(S (NP-EMP (EMP )) (VP (NP (NN-INDE قاوەیەکی) (NP (JJ-PRPB گەرمم))) (VP (IN بۆ) (VBT بێنە))) (SENT .)),identical
+2355,(S (NP-SUB (NN-TA مۆزەخانەی) (NP (NN-DE نیشتمانی))) (VP (PP (IN لە) (NNP هەولێر)) (VP (NP (NP (NN-TA پارچە) (NN شوێنەواری)) (AVP (RB زۆر) (JJ-PRPB گرنگی))) (VBE تێدایە))) (SENT .)),B
+2745,(S (Sc (SR-CC (CC کە) (SR (NP (NN جەنگ)) (VP (VBT-PRPB دەستپێدەکات)))) (COMMA ،)) (SL (NP-SUB (CNUM یەکەم) (NN قوربانی)) (VP (NN-DE-PL-VBE ڕاستییەکانن))) (SENT .)),B
+2063,(S (NP-SUB (NNP ئەحمەد)) (VP (PP (IN بەو) (NP (NN پەڕی) (NP (NN-PX ئازایەتییەوە)))) (VP (NP (NN بەرگری)) (VP (PP (IN لە) (NN وڵات)) (VBT کرد)))) (SENT .)),identical
+1850,(S (NP-EMP (EMP )) (VP (NP (NN-PRPB دەموچاوتان)) (VP (PP (IN بە) (NP-C (NN ئاو) (CC و) (NN سابوون))) (VP (VBT-PRPB بشۆن)))) (SENT .)),identical
+1529,(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB خانووەکەی)) (VP (ADVP (RB یەکجار)) (VP (VBI گونجاوە)))) (SENT .)),identical
+1481,(S (NP-SUB (NN-TA زمانی) (NNP لاتینی)) (VP (NP (ADVP (RB بەسەر)) (NP (INF نووسیندا))) (VBI زاڵبوو)) (SENT .)),identical
+655,(S (NP-EMP (EMP )) (VP (NP (NN شتی) (JJ هین)) (VP (VBT-PRPB مەفرۆشە))) (SENT .)),identical
+488,(S (NP-EMP (EMP )) (VP (NP (NP (NN-DE-PL تابلۆکانی)) (NP (NN-DE-PRPB ژوورەکەم))) (VBT هەڵواسیوەتەوە)) (SENT .)),identical
+1200,(S (NP-SUB (PRPS ئێمە)) (VP (PP (IN لە) (NP (NN ناو) (NP-D (NN-DE دۆڵەکە)))) (VP (VBI-PRPB دانیشتین))) (SENT .)),identical
+635,(S (NP-SUB (CNUM سەد) (NN فەرمانبەر)) (VP (NP (NN خانەنشین)) (VP (VBE-PRPB بوون))) (SENT .)),identical
+1695,(S (NP-SUB (NP-D (NN-INDE یاریزانێکی)) (NP (NNP ئیتاڵی))) (VP (NP (PRPR-PRPB خۆی)) (VP (NP (NN-TA پێشکەشی) (NNP بەرشەلۆنە)) (VBT کردووە))) (SENT .)),identical
+2817,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (INF-TA پاراستنی) (NP (NN-TA مافی) (NN مرۆڤ))) (VP (VBT-PRPB پەیڕەو بکرێت)))) (COMMA ،)) (SL (NP-SUB (NN دادپەروەریی)) (VP (AVP (JJ جێگیر)) (VBE-PRPB دەبێت)))) (SENT .)),identical
+2519,(S (Sc (SR (NP-SUB (AVP (JJD ئەو)) (NP-D (NN-DE کچەی))) (VP (CC کە) (VP (PP (IN لە) (NP (NN-TA زانکۆی) (NNP تاران))) (VBT-PRPB دەیخوێند)))) (COMMA ،) (SL (NP-SUB (ADVP (RB ئەمڕۆ)) (EMP)) (VP (VP (VBI گەڕایەوە)) (PP (IN بۆ) (NN-PX ماڵەوە)))) (SENT .))),B
+1083,(S (NP-SUB (PRPD هەموو)) (VP (PP (IN بۆ) (NP (INF-TA بینینی) (NP-D (NN-DE پێشانگاکە)))) (VP (VBI-PRPB هاتبوون))) (SENT .)),identical
+1571,(S (NP-SUB (NN پرسیار)) (VP (NP-D (NN-INDE تیرێکە)) (VP (ADVP (RB کویرانە)) (VP (VBT دەهاوێژرێت)))) (SENT .)),B
+1979,(S (NP-SUB (CNUM دەیان) (NN پێشمەرگە)) (VP (VBT-PRPB خەڵاتکران)) (SENT .)),identical
+1213,(S (Sc (SR (NP-SUB (NNP عێراق)) (VP (PP (IN لە) (NP (NN-TA دژی) (NP (NNP ئێران)))) (VP (NP (NN-PRPB جەنگی)) (VBT داگیرساند)))) (SL-CC (CC و) (SL (NP-SUB (NN جەنگ)) (VP (PP (IN لە) (NP (NN-TA ساڵی) (NUM 1988))) (VP (VBI وەستا.))))) (SENT ))),A1
+2772,(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN-TA پلەی) (NP (NN-TA گەرمای) (NN جیهان))) (VP (VBI-PRPB بەرزدەبێتەوە)))) (COMMA ،)) (SL (NP (NN-TA ئەگەری) (NP (INF-TA ڕوودانی) (NN لافاو))) (VP (VBT زیاد دەکات))) (SENT .)),B
+1039,(S (NP-SUB (NN نەوت)) (VP (ADVP (RB چۆن)) (VP (VBT-PRPB دەردەهێنرێت))) (SENT .)),identical
+1566,(S (NP-SUB (PP (CNUM چلویەک) (PP (IN لە) (CNUM سەدی))) (NP (NN-TA کۆمەڵگەی) (NP-C (NP (NNP ئێران)) (CC و) (NP (NN-TA ڕۆژهەڵاتی) (NNP کوردستان))))) (VP (NN-TA سەرقاڵی) (VP (NN-TA یاری) (NN-VBE ئەلیکترۆنین))) (SENT .)),identical
+1575,(S (NP-EMP (EMP )) (VP (PP (IN لە) (NP-D (NN-DE-PX دەرگاکەوە))) (VBI هاتەژوورێ)) (SENT .)),identical
+971,(S (NP-SUB (NN-DE منداڵەکە)) (VP (NP-D (NN-DE-PRPB هێلکەیەکی)) (VP (VBT خوارد))) (SENT .)),identical
+2989,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-PRPB ئاگات)) (VP (PP (IN لە) (NP (NN-PRPB دەستت))) (VBE-PRPB نەبێت)))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (AUXW ڕەنگە) (VP (PP (IN بە) (NN چەقۆ)) (VBT-PRPB بیبڕیت)))) (SENT .)),identical
+2228,(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN-DE-PL میوانەکان)) (VP (VBI هاتن)))) (COMMA ،)) (SL (NP-SUB (NN-PRPB دایکم)) (VP (NP (NP-D (NN-INDE چێشتێکی)) (AVP (JJ-PRPB خۆشی))) (VP (PP (IN بۆ)) (VBT-PRPB ئامادەکردن))))) (SENT .)),identical
+96,(S (NP-SUB (NN فرۆکەی) (JJ بچووک)) (VP (PP (IN لە) (NN-DE فرۆکەخانەکە)) (VP (VBI نیشتەوە))) (SENT .)),identical
+2261,(S (NP-SUB (NP-D (NN-INDE هونەرمەندێکی)) (AVP (JJ شێوەکار))) (VP (NP (NP-D (NN-INDE تابلۆیەکی)) (AVP (JJ نایابی))) (VP (PP (IN لەسەر) (NP (NN-TA جینۆسایدی) (NN کورد))) (VBT کێشا))) (SENT .)),identical
+2579,(S (NP-SUB (NP-DT (NN-TA پاشای) (NNP سۆران)) (OPBR -LRB-) (NP (NN-TA میری) (NNP کۆرە)) (CLBR -RRB-)) (VP (NP (CNUM یەکەمین) (NP (NN-TA کارگەی) (NN چەکی))) (VP (PP (IN لە) (NNP ڕواندز)) (VBT دروستکرد))) (SENT .)),B
+2170,(S (Sc (SR-CC (CC هەرچەندە) (SR (NP-SUB (NN-PRPB نانی)) (VP (AVP (JJ زۆر)) (VBT خواردبوو)) (COMMA ،))) (SL-CC (CC بەڵام) (SL (NP-SUB (ADVP (RB هێشتا)) (EMP )) (VP (AVP (JJ برسی)) (VBE بوو))))) (SENT .)),A1
+501,(S (NP-EMP (EMP)) (VP (VP (VBT-PRPB توانیم)) (SL (NP-EMP (EMP)) (VP (NP (NN-INDE بەشێکی) (AVP (JJ زۆر))) (VP (PP (IN لە) (NP (NN دەغڵودانی) (PRPR-PRPB خۆمان))) (VP (PP (IN لە) (NP-C (INF ڕزین) (CC و) (INF زایەبوون))) (VP (VBT-PRPB ڕزگاربکەم))))))) (SENT .)),B
+624,(S (NP-EMP (EMP )) (VP (NP (NP (CNUM سێ) (NN بەرگ)) (NP (NN-TA کتێبی) (NP (NN-PRPB ڕێزمانم)))) (VBT کڕی)) (SENT .)),identical
+1912,(S (NP-SUB (NN-PRPB کەسمان)) (VP (PP (IN لە) (NN-PX ماڵەوە)) (VP (VBE نییە))) (SENT .)),identical
+697,(S (NP-SUB (PRPS ئێمە)) (VP (PP (IN لە) (NP (NN-TA سەرەتای) (NP (NN-TA ساڵی) (AVP (JJ داهاتوو))))) (VP (NP (NP-D (NN-INDE فیلمێک)) (NP (NP (NN لەبارەی)) (NP (NNP سەدام) (NNP حوسێن)))) (VP (VBT-PRPB بڵاودەکەینەوە)))) (SENT .)),A1
+2423,(S (NP-SUB (NN-DE-PL پێشمەرگەکان)) (VP (PP (IN بە) (NP (NP-D (NN-INDE ئازایەتییەکی)) (JJ بێوێنە))) (VP (NP (NN بەرگرییان)) (VP (PP (IN لە) (NP (NN-TA خاکی) (NN وڵات))) (VBT کرد)))) (SENT .)),identical
+1726,(S (NP-SUB (NNP ڕۆمیۆ)) (VP (PP (IN لە) (NP (NN-TA هاوینی) (AVP (JJ ڕابردوو)))) (VP (NP (NN-PRPB ڕووی)) (VP (PP (IN لە) (NNP بەرشەلۆنە)) (VBT کردووە)))) (SENT .)),identical
+1216,(S (Sc (SR (NP-SUB (NNP ئەحمەد)) (VP (CC کە) (NP-D (NN-INDE هاندەرێکی)) (VP (JJ سەرسەختی) (NNP-VBE بەرشەلۆنەیە))) (COMMA ،)) (SL (NP-EMP (EMP)) (VP (VBI نەهاتبوو))) (SENT .))),B
+1218,(S (NP-SUB (NP (NNP ئەدیسۆنی)) (AVP (JJ زانا))) (VP (NP (NN-TA خزمەتی) (NN مرۆڤایەتی)) (VBT کردووە)) (SENT .)),identical
+1848,(S (NP-EMP (EMP )) (VP (NP (NN ڕۆژی) (NP-D (NN-DE-PRPB تاقیکردنەوەم))) (VBT بیرخستەوە)) (SENT .)),identical
+1107,(S (NP-EMP (EMP)) (VP (NP-D (NN-DE-PRPB وتارەکەی)) (ADVP (RB بەجوانی)) (VBT خوێندەوە)) (SENT .)),B
+2269,(S (NP-SUB (NP-D (NN-DE-PL باڵندە)) (AVP (JJ کۆچەرییەکان))) (VP (PP (IN لە) (NP (NN-TA وەرزی) (NN-PX بەهاردا))) (VP (VBI-PRPB دەگەڕێنەوە) (PP (IN بۆ) (NNP کوردستان)))) (SENT .)),identical
+364,(S (NP-EMP (EMP )) (VP (NP (NN-PRPB باوکیان)) (VP (PP (IN لە) (NN خەو)) (VBI ڕابوو))) (SENT .)),identical
+1315,(S (Sc (SR (NP-EMP (EMP )) (VP (NP (NN-PRPB شیعری)) (VP (PP (IN بۆ) (PRPD کەس)) (VBT نەگوتووە)))) (SL-CC (CC و) (SL (NP-EMP (EMP )) (VP (NP (NN-TA ستایشی) (NP (PRPD-PRPB کەسی))) (VBT نەکردووە)))) (SENT .))),A1
+2,(S (NP (NN-DE پیاوەکە)) (VP (NP (RB لەژێر) (NN-DE دارەکە)) (VP (VBI دانیشت))) (SENT .)),identical
+2931,(S (Sc (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (PP (IN لە) (NP-D (NN-DE-PL پەیژەکان)))) (VP (VBI-PRPB دەچووە) (RB سەرەوە))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (VP (NP-D (NN-INDE-PRPB پازێکی)) (VBT دا)) (SL-CC (CC و) (SL (NP-SUB (NN-PRPB قاچی)) (VP (PP (IN لەجێ)) (VBI چوو)))))) (SENT .)),identical
+1046,(S (NP-SUB (NNP هاوکار)) (VP (NP-D (NN-DE-PRPB قەڵەمەکەی)) (VP (VBT بەخشیوە))) (SENT .)),A1
+2899,(S (Sc (SR (NP-EMP (EMP)) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NP-D (NN-DE-PL ڤایرۆسە)) (AVP (JJ نوێیەکان))) (COMMA ،) (VP (VBE دەبێتە) (NP (NN-TA هۆی) (NP (NN گۆڕانکاری)) (PP (IN لە) (NP (NN-TA شێوازی) (NP (NN-TA ژیانی) (NN مرۆڤ))))))))) (SENT .),B
+1542,(S (NP-SUB (CNUM سێ) (NP (NN-TA پیاوی) (NN چەکدار))) (VP (PP (IN بە) (NN غار)) (VP (VBI-PRPB هاتنەخوارێ))) (SENT .)),identical
+230,(S (NP-SUB (PRPS ئەوان)) (VP (PP (ADVP (RB ئێوارە) (RB درەنگ)) (PP (IN لە) (NN خواردنگە))) (VP (NP (NN-PRPB کەبابیان)) (VP (PP (IN بۆ) (NN-DE خانەوادەکە)) (VBT هێنا)))) (SENT .)),A1
+520,(S (NP-EMP (EMP )) (VP (NP (NN-PRPB تەمەنت)) (VP (JJ کورت) (VP (VBI-PRPB بێت)))) (SENT !)),A1
+250,(S (NP-SUB (NN-DE-PL یاریزانەکان)) (VP (ADVP (RBF تاقم) (RBF تاقم)) (VP (VBI-PRPB یاریانکرد))) (SENT .)),identical
+2034,(S (Sc (SR (NP-SUB (ADVP (RB دوێنێ) (NP (AVP (JJD ئەم)) (NP-D (NN-DE-PL کاتانە)))) (NP (PRPS تۆ))) (VP (VBI-PRPB نەنووستبوویت))) (SL-CC (CC و) (SL (NP-SUB (PRPS منیش)) (VP (VBT-PRPB یاریمدەکرد)))) (SENT .))),B
+785,(S (NP-SUB (NP-D (NN-DE کوڕە)) (AVP (JJ نانەواکە))) (VP (JJ-VBE دەستپاکە)) (SENT .)),identical
+398,(S (NP-EMP (EMP )) (VP (PP (IN بە) (INF تێکۆشان)) (VP (VP (VBI-PRPB دەگەین)) (PP (IN بە) (NN ئامانج)))) (SENT .)),identical
+1932,(S (VP (AUXV دەبوایە) (VP (NP (PRPS ئەوان)) (VP (VBI-PRPB هاتبووبان)))) (SENT .)),identical
+1167,(S (NP-EMP (EMP )) (VP (NP (NN-PRPB ئاواتم)) (VP (NP (INF خوێندن)) (VBE بوو))) (SENT .)),identical
+2853,(S (NP-SUB (NP-D (NN-DE-PL هێزە)) (AVP (JJ تایبەتەکانی) (NNP ئێران))) (VP (NP (AVP (JJ چەندین)) (NP (NN-TA ڕاهێنانی) (AVP (JJ-PRPB سەربازییان)))) (PP (IN لە) (NP (JJ نزیک) (NP (NN-DE-PL سنوورەکان)))) (VBT ئەنجامدا)) (SENT .)),B
+2910,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-TA بڕیاری) (AVP (JJ سیاسی))) (VP (VBT هەبێت)))) (COMMA ،)) (SL (NP-SUB (NN-TA کێشەی) (NP (NN-TA بودجەی) (NP (NN-TA نێوان) (NP-C (NNP هەولێر) (CC و) (NNP بەغدا))))) (VP (VBT-PRPB چارەسەر دەبێت)))) (SENT .)),identical
+231,(S (NP-SUB (PRPS ئەو)) (VP (PP (ADVP (RB بەیانی) (RB زوو)) (PP (IN لە) (NN تاقیگە))) (VP (NP (NN-PRPB پشکنینی)) (VP (PP (IN بۆ) (NN-DE نەخۆشەکە)) (VBT ئەنجامدا)))) (SENT .)),identical
+1768,(S (NP-SUB (NN-TA مۆڵەتی) (NN بینا)) (VP (PP (IN بۆ) (NP (NN-TA دروستکردنی) (NN خانوو))) (VP (PP (IN بەپێی) (NP (NN-TA نەخشەی) (NP (NN-TA کەرتیی) (AVP (JJ پەسەندکراو))))) (VBT دەدرێت))) (SENT .)),identical
+675,(S (NP-SUB (NP-D (NN-DE شەیە)) (AVP (JJ بچووکەکە))) (VP (VBT-PRPB بکڕە)) (SENT .)),identical
+507,(S (NP-SUB (PRPS تۆ)) (VP (NP (JJD ئەم) (NN کارە)) (VP (ADVP (RB دروست)) (VP (VBT نازانیت)))) (SENT .)),B
+2689,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-TA مافی) (NN مرۆڤ)) (VP (VBT-PRPB پێشێل بکرێت)) (COMMA ،)))) (SL (NP-SUB (NN کۆمەڵگە)) (VP (PP (IN بەرەو) (NN نائارامی)) (VBI-PRPB دەچێت))) (SENT .)),identical
+2129,(S (NP-SUB (NNP ئیسپانیا)) (VP (PP (IN بە) (NN شایستەیی)) (VP (NP (NN-TA نازناوی) (NP (NNP-TA یۆرۆی) (NUM ٢٠٢٤ی))) (VBT بەدەستهێنا))) (SENT .)),identical
+689,(S (NP-SUB (NN-PL قوتابیان)) (VP (NP (AVP (JJ هەموو)) (NP-D (NN-INDE شەوێک))) (VP (ADVP (RB زوو)) (VP (VBI-PRPB بنوون)))) (SENT .)),identical
+2991,(S (Sc (SR (NP-SUB (AVP (JJD ئەو)) (NP-D (NN-DE کوڕەی))) (VP (CC کە) (VP (ADVP (RB دوێنێ)) (VBT-PRPB بینیت)))) (COMMA ،)) (SL (NP-SUB (EMP)) (VP (NN-TA برای) (VP (PRPS من) (VBE-PRPB نییە)))) (SENT .)),B
+2983,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN-DE-PRPB نانەکەت)) (VP (VBT-PRPB نەخۆیت)))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (AUXW ڕەنگە) (VP (NP-DT (NN-TA تووشی) (NP (NN-TA ئازاری) (NN گەدە))) (VBE-PRPB ببیت)))) (SENT .)),A1
+59,(S (NP-EMP (EMP )) (VP (NP (NN-INDE-PRPB کتێبێکم)) (VP (PP (IN بۆ) (NNP ڕۆژین)) (VBT هێنا))) (SENT .)),identical
+643,(S (NP-SUB (NP-D (NN-INDE پیاوێکی)) (AVP (JJ زۆر) (PP (AVP (JJR زیرەکتر)) (PP (IN لە) (NNP شێرزاد))))) (VP (NP-D (NN-INDE-PRPB کتێبەکەی)) (VP (VBT نوسیوە))) (SENT .)),A1
+266,(S (NP-SUB (PRPD فلان)) (VP (ADVP (RB ئێستا)) (VP (VBI-PRPB گەڕایەوە))) (SENT .)),identical
+740,(S (NP-SUB (NNP-TA کاوەی) (NN ئاسنگەر)) (VP (NP (NN-PRPB شۆڕشی)) (VP (PP (IN لە) (NP (NN-TA دژی) (NN زۆرداری))) (VBT بەرپاکرد))) (SENT .)),identical
+2917,(S (Sc (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (PP (IN بەرەو) (NP (NN سەر) (NN کار)))) (VP (VBI-PRPB دەڕۆیشت))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (NP-DT (NN-TA تووشی) (NP (NN-TA پێکدادانی) (NN ئۆتۆمبێل))) (VBE-PRPB بوو))) (SENT .)),identical
+2822,(S (NP-SUB (NP-D (NN-DE-PL سەرکردە)) (AVP (JJ نێودەوڵەتییەکان))) (VP (PP (IN لە) (NP (NN-TA کۆبوونەوەی) (NP (NNP-TA نەتەوە) (NNP-PX یەکگرتووەکاندا)))) (VP (NP (NN-TA باسی) (NP (NN-TA ئاسایشی) (NP (NN-PRPB خۆراکیان)))) (VBT کرد))) (SENT .)),identical
+1394,(S (NP-SUB (NP (NN-TA شیعری) (NP (NNP کوردی) (NP (ADVP (RB لەنێوان)) (NP (CNUM هەردوو) (NP (NN-TA جەنگی) (AVP (JJ جیهانیدا))))))) (COMMA ،)) (VP (NP (INF-TA گۆڕانی) (AVP (JJ بنچینەیی))) (VP (PP (IN بە) (PRPR-PX خۆیەوە)) (VBT بینیوە))) (SENT .)),B
+2778,(S (Sc (SR-CC (CC ئەگەر) (SR (NP (NN-TA زیرەکیی) (AVP (JJ دەستکرد))) (VP (PP (IN بە) (NN دروستی)) (VBT-PRPB بەکاربهێنرێت)))) (COMMA ،)) (SL (NP-SUB (EMP)) (VP (NP (NN-TA خزمەتی) (NN مرۆڤایەتی)) (VP (VBT-PRPB دەکات)))) (SENT .)),B
+2433,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NN مرۆڤ)) (VP (NP (NN گرنگی)) (PP (IN بە) (NN زانست)) (VP (VBT-PRPB نەدات))))) (COMMA ،) (SL (NP-EMP (EMP)) (VP (ADVP (RB هەرگیز)) (VP (VP (VBT-PRPB ناتوانێت)) (SP (PP (IN لە) (NN-PX ژیاندا)) (VP (VBI پێشبکەوێت))))))) (SENT .)),B
+950,(S (NP-SUB (NP (PRPS من)) (CC و) (NP (NNP-TA کاوەی) (NN-PRPB برادەریشم))) (VP (NP (NN-PRPB ڕوومان)) (VP (ADVP (RB لەوێ)) (VBT کرد))) (SENT .)),identical
+2521,(S (Sc (SR-CC (CC کە) (SR (NP-EMP (EMP )) (VP (VBT-PRPB بانگدرا))))) (COMMA ،) (SL (NP-SUB (AVP (JJ هەموو)) (NP-D (NN-DE خەڵکەکە))) (VP (PP (IN لە) (NN-PX بازاڕەوە)) (VP (PP (IN بەرەو) (NP-D (NN-DE-PL مزگەوتەکان))) (VBI-PRPB ڕۆیشتن)))) (SENT .)),identical
+600,(S (NP-EMP (EMP )) (VP (NP (PRPR-PRPB خۆیان)) (VP (VBT-PRPB خەڵاتکران))) (SENT .)),identical
+377,(S (SR (NP-EMP (EMP)) (VP (VP (VBI-PRPB بڕۆن)) (COMMA ،))) (SL (NP-EMP (EMP)) (VP (RB ئێوارە) (RB زوو) (VP (VBI-PRPB وەرنەوە)))) (SENT .)),B
+727,(S (Sc (SR (NP-EMP (EMP )) (VP (AUXW کاشکی) (VP (VBT-PRPB دیتبام)))) (SL-CC (CC و) (SL (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB کتێبەکەم)) (VP (VBT لێوەرگرتبا))))) (SENT .))),identical
+2553,(S (NP-SUB (NP-D (NN-DE-PL هێزە)) (AVP (JJ ئاسمانییەکانی) (NN-PL هاوپەیمانان))) (VP (PP (IN لە) (NP (NN-TA ساڵی) (NUM-PX ١٩٩١دا))) (VP (NP (NN-PRPB پارێزگارییان)) (VP (PP (IN لە) (NN هەرێم)) (VBT کرد)))) (SENT .)),A1
+2155,(S (NP-SUB (NP-D (NN-INDE گەنجێکی)) (AVP (JJ لێهاتوو))) (VP (NP (NP-D (NN-INDE داهێنانێکی)) (AVP (JJ نوێی))) (VP (PP (IN لە) (NP (NN-TA بواری) (NN-PX کارەبا))) (VBT ئەنجامدا))) (SENT .)),identical
+2287,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT زانراوە))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA زیرەکیی) (AVP (JJ دەستکرد))) (COMMA ،) (VP (NP (NN گۆڕانکاریی)) (VP (PP (IN لە) (NP (AVP (JJ هەموو)) (NP-D (NN-DE-PL-PX بوارەکاندا)))) (VBT-PRPB دەکات)))))) (SENT .)),identical
+1089,(S (NP-SUB (ADVP (RB هەمیشە)) (NP (NN-TA تروسکەی) (NP (NN هیوا)))) (VP (VBI-PRPB ناکوژێتەوە)) (SENT .)),identical
+2799,(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN شەو)) (VP (VBI-PRPB دادێت)))) (COMMA ،)) (SL (NP-SUB (NN ئاسمان)) (VP (VP (AVP (JJ پڕ)) (VBE-PRPB دەبێت)) (PP (IN لە) (NP (NP-D (NN-DE-PL ئەستێرە)) (AVP (JJ گەشەکان)))))) (SENT .)),identical
+984,(S (NP-SUB (NN-TA میوەی) (AVP (JJ بژاردە))) (VP (VBT بکڕە)) (SENT .)),B
+2124,(S (Sc (SR-CC (CC هەرچەندە) (SR (NP-SUB (NN-DE ڕێگەکە)) (VP (AVP (JJ درێژ)) (VBE بوو)) (COMMA ،))) (SL-CC (CC بەڵام) (SL (NP-SUB (NNP هەڤاڵ)) (VP (PP (IN بە) (NP-D (NN-DE-PRPB ئۆتۆمبێلەکەی))) (VP (ADVP (RB زوو)) (VBI گەیشت)))))) (SENT .)),A1
+2591,(S (NP-SUB (NP (NN-TA زانای) (NN فەلەکناسی)) (NNP گالیلۆ)) (VP (VBT توانی) (SP (NP (NN-TA مێژووی) (NP (NN-TA زانستی) (NN گەردوون))) (VP (VBT بگۆڕێت)))) (SENT .)),identical
+1520,(S (NP-SUB (INF-TA بەرزبوونەوەی) (NP (NN-TA نرخی) (NN زێڕ))) (VP (PP (IN لە) (NP (NNP-PX جیهاندا))) (VP (NP (NN-TA کاریگەریی) (NN-PRPB بەرچاوی)) (VP (ADVP (RB لەسەر) (NP (NN-TA نرخی) (NN زێڕ))) (VP (PP (IN لە) (NP (NN-TA هەرێمی) (NNP کوردستانیش))) (VBT داناوە))))) (SENT .)),B
+2218,(S (Sc (SR-CC (CC هەرچەندە) (SR (NP-SUB (EMP )) (VP (AVP (JJ برسیم)) (VBE بوو)))) (COMMA ،)) (SL-CC (CC بەڵام) (SL (NP-EMP (EMP )) (VP (NP (NN-TA چاوەڕێی) (NP (INF-TA هاتنەوەی) (NP (NN-PRPB باوکمم)))) (VBT دەکرد))))) (SENT .)),A1
+1927,(S (Sc (SR (NP-SUB (ADVP (RB دوێنێ) (NP (AVP (JJD ئەم)) (NP-D (NN-DE-PL کاتانە)))) (NP (PRPS تۆ))) (VP (VBI-PRPB نەنووستبوویت))) (SL-CC (CC و) (SL (NP-SUB (PRPS منیش)) (VP (VBT-PRPB یاریمدەکرد)))) (SENT .))),B
+699,(S (NP-SUB (NN قەراج)) (VP (NP-D (NN-INDE دەشتێکی)) (AVP (JJ پانوبەرین)) (VP (CC و) (VP (JJ-VBE بەپیتە)))) (SENT .)),B
+403,(S (NP-EMP (EMP )) (VP (PP (IN بە) (NP (JJ کام) (NN-PX قوتابیدا))) (VP (NP (NN-DE-PRPB نامەکەت)) (VP (IN بۆ) (VP (VBT-PRPB ناردم))))) (SENT ؟)),identical
+2601,(S (NP-SUB (NP-D (NN-DE-PL مێژوونووسە)) (AVP (JJ ئەڵمانییەکان))) (VP (NP (NN-TA مێژووی) (NP (NN-DE-PL-PRPB مادەکانیان))) (VP (ADVP (RB بە) (JJ وردی)) (VBT تۆمارکردووە))) (SENT .)),identical
+2277,(S (NP-SUB (NP-D (NN-DE باخەوانە)) (AVP (JJ دڵسۆزەکە))) (VP (NP (AVP (JJ هەموو)) (NP (NP-D (NN-DE-PL-TA گوڵە نێرگزەکانی)) (NP-D (NN-DE-PX باخەکەدا)))) (VBT ڕواند)) (SENT .)),A1
+2771,(S (Sc (SR (NP-EMP (EMP)) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA زیرەکیی) (AVP (JJ دەستکرد))) (COMMA ،) (VP (NP (NN-TA توانای) (NP (INF-TA شیکردنەوەی) (NP-D (NN-DE-PLPB داتاکانی)))) (PP (IN بە) (NN خێرایی)) (VBT هەیە)))) (SENT .)),B
+1368,(S (NP-SUB (NP-SUB (NNP قەڵاچوالان)) (COMMA ،)) (VP (NP (CNUM یەکەم) (NP (NN-TA پایتەختی) (NP (NN-TA میرنشینی) (NP (NNP بابان))))) (VBE بوو)) (SENT .)),identical
+2798,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA تیشکی) (NN لەیزەر)) (COMMA ،) (VP (PP (IN لە) (NP (NN-TA بواری) (NN-PX پزیشکیدا))) (VP (NP (NN سوودی)) (VP (AVP (JJ-PRPB زۆرە)) (VBE )))))) (SENT .)),identical
+2326,(S (Sc (SR (NP-EMP (EMP )) (VP (CC یان) (VP (AUXV دەبێت) (VP (NP-D (NN-DE-PRPB نامەکە)) (VBT-PRPB بنووسیتەوە)))) (COMMA ،)) (SL-CC (CC یان) (SL (NP-EMP (EMP )) (VP (AUXV دەبێت) (VP (NP (PRPR-PRPB خۆت)) (VP (VBI-PRPB بێیت) (PP (IN بۆ) (RB ئێرە)))))))) (SENT .)),A1
+431,(S (NP-SUB (RB پار) (NN-INDE کچێک)) (VP (ADVP (RB بەیەکەم)) (VP (VBI دەرچوو))) (SENT .)),A1
+2380,(S (NP-SUB (NP-D (NN-DE-PL باخەوانە)) (AVP (JJ شارەزاکان))) (VP (NP (AVP (JJ هەموو)) (NP-D (NN-DE-PL-PRPB گوڵەکان))) (VP (PP (IN لە) (NP (NN-TA وەرزی) (NN-PX بەهاردا))) (VBT-PRPB دەچێنن))) (SENT .)),identical
+2067,(S (NP-SUB (NN-TA گەلی) (AVP (JJ تێكۆشەر))) (VP (ADVP (RB هەرگیز)) (VP (NP (NN-PRPB ملی)) (VP (PP (IN بۆ) (NN-PL داگیرکەران)) (VP (NP (JJ کەچ)) (VBT نەکردووە))))) (SENT .)),identical
+2513,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (INF-TA پاراستنی) (NN ژینگە)) (VP (NP (VBT-PRPB نەکەینە)) (NN ئەرک))))) (COMMA ،) (SL (NP-SUB (NN-PL-TA نەوەکانی) (AVP (JJ داهاتوو))) (VP (AVP (JJ زەرەرمەند)) (VBE-PRPB دەبن))) (SENT .)),A1
+691,(S (NP-SUB (NN-PL قوتابیان)) (VP (PP (IN لە) (NP (NP (NN ڕۆژی)) (NP (NN نمایشی) (NN-PX وەرزشیدا)))) (VP (ADVP (RB چۆن)) (VP (VBI-PRPB دەڕۆیشتن)))) (SENT ؟)),identical
+2600,(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN-DE-PL ڕاپۆرتەکان)) (VP (VBI-PRPB گەیشتنە) (NN پایتەخت)))) (COMMA ،)) (SL (NP-SUB (NN سەرۆک)) (VP (NP (NN-TA بڕیاری) (NP (INF-TA بەرگریکردنی) (NN وڵاتی))) (VBT دا))) (SENT .)),A1
+1793,(S (NP-SUB (NN-TA پارێزگاری) (NNP دهۆک)) (VP (PP (IN لەگەڵ) (NP (NP-D (NN-DE-PL لایەنە)) (JJ پەیوەندیدارەکان))) (VP (NP (NN-TA جێبەجێکردنی) (NP (NN-TA پرۆژەی) (NN هشکەڕۆ))) (VP (VBT-PRPB تاوتوێدەکات)))) (SENT .)),A1
+1763,(S (NP-SUB (INF پێکان)) (VP (PP (AVP (JJR زیاتر)) (PP (IN لە) (NP-D (NN-INDE مانگێک)))) (VP (NP (NP-D (NN-INDE ئەستێرەیەکی)) (NP (NNP بایرن میونخ))) (VP (VBT-PRPB دووردەخاتەوە)))) (SENT .)),identical
+1080,(S (NP-SUB (NN-INDE هەڵۆیەک)) (VP (PP (IN لە) (NN-PX ئاسماندا)) (VP (NP-D (NN-INDE-PRPB نێچیرێکی)) (VP (VBT گرتبوو)))) (SENT .)),identical
+1733,(S (NP-EMP (EMP )) (VP (VP (NN-TA شایەنی) (NN-VBE باسە)) (SP (NP (PRPS ئەو)) (VP (NP (NN-TA پلەی) (NP (CNUM-PRPB سێیەمی))) (VP (PP (IN لە) (NP (NN-TA ریزبەندی) (NNP باڵۆندۆر))) (VBT بەدەستهێنا))))) (SENT .)),identical
+2330,(S (NP-SUB (NP-D (NN-TA یانەی) (AVP (JJ وەرزشیی))) (NNP سلێمانی)) (VP (NP (NN-TA نازناوی) (NP-D (NN-DE-PRPB خولەکەی))) (VP (PP (IN بە) (NN شایستەیی)) (VBT بەدەستهێنا))) (SENT .)),B
+532,(S (NP-SUB (NN-PL جوتیاران)) (VP (NP (NN دارهەرمێ) (COMMA ،)) (VP-C (CC یان) (VP (NP (NN دارقەیسی)) (VP (VBT-PRPB دەچێنن))))) (SENT .)),A1
+2169,(S (NP-SUB (NN-DE-PL پێشمەرگەکان)) (VP (PP (IN بە) (NN ئازایەتی)) (VP (NP (NN بەرگرییان)) (VP (PP (IN لە) (NN خاک)) (VBT کرد)))) (SENT .)),identical
+1858,(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PLPB زیندانییەکانمان)) (VP (VBT-PRPB ئازادکران))) (SENT .)),identical
+1770,(S (NP-SUB (CNUM نیوەی) (NP (NN-TA داهاتی) (NP (NN-TA ناوخۆی) (NP (NN-TA مانگی) (NP (NN-TA شوباتی) (NP (NN-TA هەرێمی) (NNP کوردستان))))))) (VP (PP (IN بۆ) (NNP عێراق)) (VBT نێردرا)) (SENT .)),identical
+333,(S (NP-SUB (PRPS من)) (VP (VP (VP (NP (NN-PRPB داوام)) (VP (PP (IN لە) (NNP نەسرین)) (VBT کرد))) (COMMA ،)) (VP (CC کە) (VP (PP (IN بۆ) (NNP دهۆک)) (VP (VBI بڕوات))))) (SENT .)),identical
+1811,(S (NP-SUB (NP-SUB (NP (NNP گوهدار)) (NNP شێخۆ)) (PUNC :)) (VP (NP-D (NN-INDE شۆرشێک)) (VP (NP (PP (IN لە) (NP-C (NP (NNP ئاوەدانیی)) (CC و) (INF-TA پێشکەوتنی))) (NP (NNP زاخۆ))) (VBI بەرپابووە))) (SENT .)),identical
+262,(S (NP-SUB (PRPR خۆت)) (VP (NP (NN-DE-PB پاڵەوانەتیەکەت)) (VP (ADVP (RB شێرانە)) (VBT بردەوە))) (SENT .)),identical
+1054,(S (NP-SUB (NP-SUB (UH هۆ) (NP (NN مام) (NNP بایز))) (COMMA ،)) (VP (NP (NN-TA ئاسایشی) (NN خۆراک)) (VP (PP (IN لە) (NP (NN-TA دەستی) (NP (PRPS-PRPB تۆی)))) (VP (NN-VBE جوتیارە)))) (SENT .)),A1
+2201,(S (NP-SUB (NN-TA خوشکی) (PRPS من)) (VP (PP (IN لە) (NP (NN-TA بەشی) (NP (NN-TA ئەندازیاریی) (NP (NN-TA زانکۆی) (NNP سۆران))))) (VBT-PRPB وەردەگیرێت)) (SENT .)),identical
+2173,(S (NP-SUB (NN-DE مامۆستاکە)) (VP (NP (NN-DE-PRPB وانەکەی)) (VP (PP (ADVP (RB بە) (JJ جوانی)) (PP (IN بۆ) (NP-D (NN-DE-PL قوتابییەکان)))) (VBT باس کرد))) (SENT .)),identical
+492,(S (NP-EMP (EMP )) (VP (NP (NN-DE-PRPB تاقیکردنەوەکەم)) (VP (PP (IN لە) (NP (NN تاقیگەی) (PRPM-PX ئەمانەدا))) (VBT ئەنجامدا))) (SENT .)),identical
+1613,(S (NP-SUB (ADVP (RB دوێنێ) (NP (NN بەیانی))) (NN-DE دایکەکە)) (VP (ADVP (RB بەپەلە)) (VP (NP-D (NN-DE-PRPB منداڵەکەی)) (VP (PP (IN لە) (NN-PX بێشکەدا )) (VBT نواند)))) (SENT .)),identical
+1584,(S (NP-SUB (NN-TA باڵیۆزی) (NNP هیندستان)) (VP (VP-P (VP (VBI-PRPB ڕایگەیاند)) (COMMA ،)) (SP (CC کە) (VP (NP (NN ڤیزا)) (VP (PP (IN بە) (NP (PP (CNUM یەک) (PP (IN یا) (CNUM دوو))) (NP (NN ڕۆژ)))) (VP (PP (IN بە) (NP (NN-PL-TA هاووڵاتییانی) (NNP کوردستان))) (VP (VBT-PRPB دەدەین))))))) (SENT .)),A1
+245,(S (NP-SUB (NN-DE-PL خوێندکارەکان)) (VP (ADVP (RBF پۆل) (RBF پۆل)) (VP (VBI-PRPB هاتنەوە))) (SENT .)),A1
+2776,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN ئۆکسجین)) (COMMA ،) (VP (PP (IN بۆ) (NP (NN-TA ژیانی) (NP (AVP (JJ هەموو)) (NN-PL زیندەوەران)))) (VP (NN-VBE پێویستە)))))) (SENT .)),A1
+1267,(S (NP-SUB (JJD ئەو) (NP-D (NN-DE کەوه))) (VP (ADVP (RB باش)) (VP (VBT-PRPB دەخوێنێت))) (SENT .)),A1
+1261,(S (Sc (SR (NP-SUB (PRPS ئەو)) (VP (NP (NN-PRPB حەزی)) (VP (PP (IN لە) (NN ئاهەنگ)) (VBE نەبوو))) (COMMA ،)) (SL-CC (CC بەڵام) (SL (NP-SUB (NN-DE-PL خوشکەکانی)) (VP (VBT-PRPB حەزیانلێدەکرد)))) (SENT .))),identical
+240,(S (NP-SUB (NN-DE-PL کچەکان)) (VP (ADVP (RBF دوودوو)) (VP (VBI-PRPB هاتن))) (SENT .)),A1
+1247,(S (NP-SUB (PRPM ئەمە)) (VP (PP (IN بۆ) (NN گومان)) (VP (VBI-PRPB بەکاردێت))) (SENT .)),identical
+1277,(S (NP-SUB (PRPS ئەوان)) (VP (PP (IN بە) (NN دەم)) (VP (NP (NN-TA شنەبای) (AVP (JJ فێنک))) (VP (VBI-PRPB پێدەکەنین)))) (SENT .)),A1
+2672,(S (NP-SUB (NN-TA ئەنجوومەنی) (NN-PL وەزیران)) (VP (NP (NP (NN بودجەی)) (AVP (JJ-PRPB پێویستی))) (VP (PP (IN بۆ) (NP (NP-D (NN-DE-PL پڕۆژە)) (AVP (JJ خزمەتگوزارییەکان)))) (VBT تەرخانکرد))) (SENT .)),identical
+2395,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT زانراوە))) (SL-CC (CC کە) (SL (NP-SUB (NNP کوردستان)) (VP (NN-TA خاوەنی) (VP (CNUM سەدان) (NP (NN-TA ناوچەی) (AVP (JJ-VBE گەشتیارییە)))))))) (SENT .)),identical
+2096,(S (NP-SUB (NN-TA مۆبایلی) (AVP (JJ زیرەک))) (VP (NP (NP-D (NN-INDE گۆڕانکارییەکی)) (AVP (JJ گەورەی))) (VP (PP (IN لە) (NP-D (NN-DE-PL-PX پەیوەندییە کۆمەڵایەتییەکاندا))) (VBT دروستکردووە))) (SENT .)),identical
+1326,(S (NP-EMP (EMP )) (VP (NP (NP-D (NN-DE-PL هونەرەکانی)) (NP (NN-PRPB ڕەوانبێژی))) (VBT بەکارهێناوە)) (SENT .)),identical
+650,(S (NP-SUB (NNP شازاد)) (VP (NP-D (NN-DE-PRPB وێنەکەی)) (VP (VBT دەکێشا))) (SENT .)),A1
+1220,(S (Sc (SR (NP-SUB (NP-SUB (UH ئەرێ) (NP (NN مامۆستا))) (COMMA ،)) (VP (NP (NN-PRPB ڕێگام)) (VP (VBT-PRPB دەدەیت))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (VBI-PRPB بچمەدەرەوە))) (SENT ؟))),identical
+35,(S (NP (NN سەگ)) (VP (NP (NN-INDE ئاژەڵێکی)) (JJ-VBE بەوەفایە)) (SENT .)),B
+2685,(S (Sc (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (NP (NN-TA پەستانی) (NN هەوا))) (VP (VBI-PRPB دادەبەزێت)) (COMMA ،))) (SL (NP (NN-TA ئەگەری) (NP (INF-TA بارینی) (NN باران))) (VP (VBT-PRPB زیاددەکات))) (SENT .)),B
+406,(S (NP-EMP (EMP )) (VP (PP (IN بە) (NN-PX ئینتەرنێتەوە)) (VP (ADVP (RB زۆر)) (VP (VBI-PRPB خەریکیانم)))) (SENT .)),identical
+2468,(S (Sc (SR-CC (CC هەرچەندە) (SR (NP-SUB (NN-TA بارودۆخی) (NP-D (NN-DE ناوچەکە))) (VP (AVP (JJ ئاڵۆز)) (VBE بوو))))) (COMMA ،) (SL (CC بەڵام) (SL (NP-SUB (NN-PL کاسبکاران)) (VP (NP (NN-PRPB کۆڵیان)) (VBT نەدا)))) (SENT .)),B
+952,(S (Sc (SR (NP-SUB (PRPS من)) (VP (VBI-PRPB یاریمدەکرد)) (COMMA ،)) (SL-CC (CC بەڵام) (SL (NP-SUB (PRPS ئەو)) (VP (VBI-PRPB سەیریدەکرد)))) (SENT .))),identical
+2655,(S (Sc (SR (NP-EMP (EMP )) (VP (CC یان) (VP (AUXV دەبێت) (VP (NP (NN-TA لێکۆڵینەوەی) (AVP (JJ زانستی))) (VBT بکەیت)))))) (COMMA ،) (SL-CC (CC یان) (SL (NP-EMP (EMP )) (VP (VP (VBT-PRPB ناتوانیت)) (SP (NP (NN-TA پلەی) (NN پڕۆفیسۆر)) (VP (VBT وەربگریت)))))) (SENT .)),identical
+136,(S (NP-EMP (EMP )) (VP (NP (RB قیچەک) (NN-PRPB میوەم)) (VP (IN بۆ) (VBT هێنا))) (SENT .)),identical
+2709,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (INF-TA پاراستنی) (NP (NN-TA مافی) (NN خاوەندارێتی))) (VP (VBT-PRPB fەرامۆش بکرێت)) (COMMA ،)))) (SL (NP-SUB (NN داهێنان)) (VP (VBI-PRPB کەم دەبێتەوە))) (SENT .)),identical
+2971,(S (Sc (SR-CC (CC چونکە) (SR (NP-SUB (NN-PRPB قاچی)) (VP (VBI شکابوو)))) (COMMA ،)) (SL (NP-EMP (EMP)) (VP (VBT-PRPB نەیدەتوانی) (SP (PP (IN بە) (AVP (JJ تەنیا))) (VP (VBT-PRPB ڕێبکات))))) (SENT .)),B
+2424,(S (Sc (SR-CC (CC هەرچەندە) (SR (NP-SUB (NN-PRPB نانی)) (VP (AVP (JJ زۆر)) (VBT خواردبوو)) (COMMA ،))) (SL-CC (CC بەڵام) (SL (ADVP (RB هێشتا)) (VP (NP (NN-PRPB هەستی)) (VP (PP (IN بە) (NN برسیەتی)) (VBT دەکرد)))))) (SENT .)),A1
+1074,(S (NP-SUB (NNP هەڤاڵ)) (VP (ADVP (RB بەدڵخۆشی)) (VP (VP (VBI گەڕایەوە)) (NN ماڵ))) (SENT .)),identical
+1712,(S (NP-SUB (NNP میلان)) (VP (AUXV دەیەوێت) (VP (NP (NNP نۆڤاک) (NNP جۆکۆڤیچ)) (VP (VBT-PRPB بگوازێتەوە)))) (SENT .)),identical
+208,(S (NP-EMP (EMP )) (VP (NP (NN-PRPB خانوومان)) (VP (PP (IN لە) (RB باشوری)) (VP (NN-DE-VBE شارەکەیە)))) (SENT .)),identical
+2582,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (INF-TA تێکۆشانی) (NN پێشمەرگە)) (VP (VBE-PRPB نەبوایە)))) (COMMA ،)) (SL (NP-SUB (NP-D (NN-DE-TA ئاسایشی) (NP (ADVP (RB ئەمڕۆمان)) (EMP )))) (VP (VBT-PRPB نەدەبوو))) (SENT .)),identical
+1157,(S (NP-SUB (NN-TA ئاڵای) (NNP کورستان)) (VP (JJ-VBE شەکاوەیە)) (SENT .)),identical
+1732,(S (NP-SUB (AVP (JJD ئەو)) (NP (PP (IN لەگەڵ)) (NP (NNP هالاند)))) (VP (NP-D (NN-INDE وەرزێکی)) (VP (AVP (JJ نایابیان)) (VBT بەسەربردووە))) (SENT .)),B
+1119,(S (NP-SUB (NP-D (NN-DE وێنەیەکی)) (AVP (JJ وەها))) (VP (VBT-PRPB دەکێشم)) (SENT .)),identical
+489,(S (NP-SUB (NN-DE تابلۆکە)) (VP (ADVP (RB هەندێک)) (VP (JJ-VBE جوانە))) (SENT .)),identical
+726,(S (NP-EMP (EMP )) (VP (NP (NP-D (NN-DE کارەکەی)) (NP (PRPS-PRPB تۆمان))) (VBT دواخست)) (SENT .)),identical
+2369,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-EMP (EMP )) (VP (PP (IN بە) (NP (NN-PX دڵسۆزییەوە))) (VBI-PRPB کاربکەیت)) (COMMA ،))) (SL (ADVP (RB زوو)) (VP (PP (IN بە) (NP (NN-DE-PL-PRPB ئامانجەکانت))) (VBI-PRPB دەگەیت)))) (SENT .)),A1
+1569,(S (NP-SUB (NP (NUM 80) (NP (NN کۆمپانیا))) (CC و) (NP (NN-TA ناوەندی) (NP (INF خوێندن)))) (VP (NP (NN بەشداری)) (VP (PP (IN لە) (NP (NN-TA پێشانگەی) (NP-C (NP (NN زانکۆ)) (CC و) (NP-D (NN-DE-PL قوتابخانەکان))))) (VP (PP (IN لە) (NP (NNP هەولێر))) (VBT کرد)))) (SENT .)),identical
+1375,(S (NP-SUB (AVP (JJ زۆر)) (NP (NN-TA شاعیری) (AVP (JJ بەتوانا)))) (VP (PP (IN لە) (NP (NN-TA چوارچێوەی) (NP (JJD ئەم) (NP-D (NN-DE-PX زارەدا))))) (VP (VBI-PRPB هەڵکەوتوون))) (SENT .)),A1
+229,(S (NP-SUB (NNP هەڤاڵ)) (VP (PP (ADVP (RB بەیانی) (RB زوو)) (PP (IN لە) (NN کتێبخانە))) (VP (NP (NN-PRPB پەرتووکی)) (VP (PP (IN بۆ) (NN-DE مامۆستاکە)) (VBT هێنا)))) (SENT .)),A1
+2442,(S (NP-SUB (NP-D (NN-INDE مامۆستایەکی)) (AVP (JJ لێهاتووی) (NN زانکۆ))) (VP (NP (NP-D (NN-INDE-PRPB توێژینەوەیەکی)) (AVP (JJ زانستی))) (VP (PP (IN لەسەر) (NNP شێرپەنجە)) (VBT بڵاوکردەوە))) (SENT .)),A1
+2815,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA زمانی) (NNP سۆمەری)) (COMMA ،) (VP (VP (NN-INDE-VBE یەکێکە)) (PP (IN لە) (NP (AVP (JJS کۆنترین)) (NN-DE-PL زمانەکان))))))) (SENT .)),identical
+2253,(S (NP-SUB (NN-TA پیشەسازیی) (AVP (JJ گەشتیاری))) (VP (PP (IN لە) (NNP کوردستان)) (VP (NP (NP (NN ساڵ)) (PP (IN لە) (NP (NN دوای) (NN ساڵ)))) (VBI-PRPB گەشەدەکات))) (SENT .)),A1
+613,(S (NP-SUB (NP-D (NN-INDE دارستانێکی)) (AVP (JJ چڕ))) (VP (PP (IN لە) (NP (AVP (JJ نزیک)) (NP-D (NN-DE-PRPB دێیەکەمان)))) (VBT هەیە)) (SENT .)),identical
+954,(S (Sc (SR (NP (PRPS من)) (VP (CNUM یەکەم) (NP (NNP-PRPB جارم)) (VBE بوو)) (COMMA ،)) (SL-CC (CC کە) (SL (NP-EMP (EMP)) (VP (VP (VBI-PRPB دەچووم)) (PP (IN بۆ) (NP (JJD ئەو) (NP (NN-TA جۆرە) (NN ڕاوە))))))) (SENT .))),B
+254,(S (NP-SUB (NN-DE بەڕێوەبەرەکە)) (VP (ADVP (RBF پۆلاوپۆل)) (VP (VBI گەڕا))) (SENT .)),identical
+930,(S (NP-SUB (NN-TA مرۆڤی) (AVP (JJ نووسەر))) (VP (NN-VBE ڕوناکبیرە)) (SENT .)),identical
+1913,(S (NP-SUB (NN-TA دایکی) (NN شەهید)) (VP (NP (NN-TA فرمێسکی) (AVP (JJ خوێنین))) (VP (VBT-PRPB دەڕێژێت))) (SENT .)),identical
+2018,(S (NP-SUB (NN-PRPB دوژمنمان)) (VP (VBT هێنایەگریان)) (SENT .)),identical
+2892,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA ژیریی) (AVP (JJ دەستکرد))) (COMMA ،) (VP (NP (NN-TA توانای) (NP (INF-TA پێشبینیکردنی) (NP (NN-DE-PL-TA گۆڕانکارییەکانی) (NN بازاڕی)))) (VBT هەیە))))) (SENT .)),identical
+183,(S (NP-SUB (PRPS ئەوان)) (VP (JJ-VBE دڵسۆزن)) (SENT .)),identical
+2610,(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN-TA نامەی) (NP (NN-TA سوڵتان)) (PP (IN بۆ) (NN میر))) (VP (VBI گەیشت)))) (COMMA ،)) (SL (NP-SUB (NN میر)) (VP (ADVP (RB دەستبەجێ)) (NP (NN-TA فەرمانی) (NP (INF-TA ئامادەکردنی) (NN سوپای))) (VBT دا))) (SENT .)),B
+2366,(S (NP-SUB (NN-TA شارەوانیی) (NP-D (NN-DE شارەکە))) (VP (NP (NN-TA پڕۆژەی) (NP (INF-TA فراوانکردنی) (NP (NP-D (NN-DE-PL-PRPB شەقامەکانی))))) (VBT دەستپێکردووە)) (SENT .)),identical
+2545,(S (NP-SUB (NN-TA قەڵای) (NNP دمدم)) (VP (PP (IN لە) (NP (NN-TA مێژووی) (NNP-PX کورددا))) (VP (VBE بووەتە) (NP (NN-TA هێمای) (NP-C (NN خۆڕاگری) (CC و) (NN تێکۆشان))))) (SENT .)),A1
+1121,(S (Sc (SR (NP-EMP (EMP )) (VP (VBI-PRPB وەرە))) (SL-CC (CC بەڵام) (SL (NP-EMP (EMP )) (VP (VBI-PRPB قسەمەکە)))) (SENT .))),A1
+1168,(S (NP-SUB (NN-DE-PL داتا) (NP (NN-TA ئابورییە) (NP (JJ-TA لاوازەکانی) (NNP چین)))) (VP (NP (NN-PRPB کاریگەریان)) (VP (ADVP (RB لەسەر) (NP (NN بازاڕ))) (VBT دروستکردووە))) (SENT .)),identical
+1489,(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB دیوانەکەی)) (VP (PP (IN تاکو) (RB ئێستا)) (VP (NP (NP (JJ چەند) (NN جار)) (PP (PP (IN لە) (NNP کوردستان)) (CC و) (PP (IN لە) (NP (NN-TA دەرەوەی) (NNP-PX کوردستاندا))))) (VBT چاپکراوە)))) (SENT .)),A1
+1044,(S (NP-SUB (NN-DE هاوڕێکەی) (PRPS من)) (VP (VBI نەهاتووە)) (SENT .)),identical
+1092,(S (NP-EMP (EMP )) (VP (NP (AVP (JJ هەندێک)) (NP (NN-PRPB هاوڕێت))) (VP (PP (IN لە) (NP (AVP (JJ ئەم)) (NP-D (NN-DE زانکۆیە)))) (VP (VBT-PRPB وەرگیراون)))) (SENT .)),A1
+2871,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NP-D (NN-DE-PL گرژییەکانی)) (NP (NN-TA نێوان) (NP-C (NNP تاران) (CC و) (NNP واشنتۆن)))) (VP (VBT زیاد بکەن)))) (COMMA ،)) (SL (NP-SUB (NN-TA بازاڕی) (NN نەوت)) (VP (VBI-PRPB تێکدەچێت)))) (SENT .)),A1
+2388,(S (Sc (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (NP-D (NN-DE-PRPB هەواڵەکەمان))) (VP (VBT بیست)) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (ADVP (RB یەکسەر)) (VP (NP (NN-PRPB تەلەفۆنمان)) (VP (PP (IN بۆ) (NN-PRPB باوکمان)) (VBT کرد)))))) (SENT .)),A1
+1817,(S (NP (NP-SUB (NN-TA وەزیری) (NP (INF ئاوەدانکردنەوە))) (PUNC :)) (VP (NP (NN-TA پرۆژەی) (AVP (JJR زیاتر))) (PP (IN لە) (NP (NN-TA دەڤەری) (NNP ڕاپەڕین))) (VP (VBT جێبەجێدەکرێن))) (SENT .)),B
+1311,(S (NP-SUB (PRPS ئەو)) (VP (NP-D (NN-INDE کتێبێکی)) (VP (PP (IN بە) (NP (NN-TA ناوی) (FW کلمات القصار))) (VP (PP (IN بە) (NP (NN-TA زمانی) (NP (NNP عەرەبی)))) (VBT نوسیوە)))) (SENT .)),identical
+1593,(S (NP-SUB (NP-DT (NN-DE-PL-TA هێڵەکانی)) (NP (NN شەمەندەفەر))) (VP (PP (IN لە) (NNP بەریتانیا)) (VP (VBT-PRPB ڕاگیران))) (SENT .)),identical
+1418,(S (NP-SUB (NN-DE شیعرەکە)) (VP (AVP (JJ هەمووی)) (VP (PP (IN بە) (NP (NN-TA کێشی) (NP (NNP بڕگەیی) (NNP پەنجەیی)))) (VP (VBT نووسراوە)))) (SENT .)),identical
+881,(S (NP-SUB (PP (IN لە) (NP-C (NN گەشت) (CC و) (NN-PX سەیراندا))) (NP (NN خەڵک))) (VP (AVP (JJR زیاتر)) (VP (NP (NN-TA گۆشتی) (AVP (JJ برژاو))) (VP (VBT-PRPB دەخۆن)))) (SENT .)),identical
+1512,(S (NP-SUB (AVP (JJ هەندێک)) (NP (NN-PRPB شتم))) (VP (VBT هێناوە)) (SENT .)),identical
+2134,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانیم)) (COMMA ،)) (SL-CC (CC کە) (SL (NP-SUB (PRPS تۆ)) (VP (PP (IN بە) (NN ڕاستی)) (VP (NP (NN-PRPB هەوڵت)) (VP (PP (IN بۆ) (INF سەرکەوتن)) (VBT داوە))))))) (SENT .)),A1
+2265,(S (NP-SUB (NP-D (NN-INDE پزیشکێکی)) (AVP (JJ نەشتەرگەر))) (VP (NP (NN-TA سەرکەوتنی) (AVP (JJ-PRPB گەورەی))) (VP (PP (IN لە) (NP (INF-TA چاندنی) (NN-PX گورچیلەدا))) (VBT تۆمارکرد))) (SENT .)),identical
+2615,(S (NP-SUB (NN-TA شاعیر) (NNP نالی)) (VP (PP (IN بە) (NP-D (NN-INDE یەکێک))) (VP (PP (IN لە) (NP (NP-D (NN-DE-PL پایە)) (NP (AVP (JJ-TA بەرزەکانی) (NN-TA ئەدەبی) (NN-TA کلاسیکی) (NN کورد))))) (VBT دادەنرێت))) (SENT .)),B
+1399,(S (NP-SUB (NN-TA شیعری) (NP (NP (NN لیریکی)) (NP-C (CC و) (NP (NN شۆڕشگێڕی))))) (VP (PP (IN لە) (PRPS ئەو)) (VP (NP-D (NN-DE-PX سەردەمەدا)) (VP (VBI-PRPB برەویانسەند)))) (SENT .)),identical
+1882,(S (NP-SUB (NN ڕۆژ)) (VP (PP (IN لە) (NN-PX ڕۆژهەڵاتەوە)) (VP (VBI-PRPB هەڵدێت))) (SENT .)),identical
+1598,(S (NP-SUB (AVP (JJ هەندێک)) (NP (PRPD کەس))) (VP (ADVP (RB لەژێر) (NP (INF لێداندا))) (VP (VBI-PRPB دەمرن))) (SENT .)),identical
+719,(S (NP-SUB (NN-DE کارەساتەکە)) (VP (NP (NN-DE-PRPB منداڵەکەی)) (VBT هێنایەقیژاندن)) (SENT .)),B
+736,(S (NP-SUB (NNP کاوە‏)) (VP (NN-VBE مامۆستایە)) (SENT .)),identical
+2257,(S (NP-SUB (NP (NN-TA هێزی) (AVP (JJ ئاسمانیی))) (NN-DE وڵاتەکە)) (VP (NP (NP-D (NN-DE-PL-PRPB بنکەکانی)) (NP (NN دوژمنی))) (VP (ADVP (RB بە) (JJ وردی)) (VBT بۆردومانکرد))) (SENT .)),A1
+1903,(S (NP-SUB (NNP دڵخواز)) (VP (NP-D (NN-INDE ڕۆمانێکی)) (VP (VBT نوسیوە))) (SENT .)),identical
+818,(S (NP-EMP (EMP )) (VP (RB کەی) (VP (VP (VBI-PRPB دەچیت)) (PP (IN بۆ) (NN لادێ)))) (SENT ؟)),identical
+2749,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA تیشکی) (NN گەردوون)) (COMMA ،) (VP (NP (NN مەترسی)) (VP (PP (IN بۆ) (NP (ADVP (RB سەر)) (NP (NN-TA تەندروستیی) (NP (NN-PL-TA گەشتیارانی) (NN ئاسمان))))) (VBT هەیە))))) (SENT .)),identical
+677,(S (NP-SUB (NN-DE فرۆکەکە)) (VP (VBI-PRPB دەنیشێتەوە)) (SENT .)),identical
+684,(S (NP-SUB (NN-INDE قارەمانێک)) (VP (NP-D (NN-DE فرۆکەیەکی)) (VP (NP (NN دوژمنی)) (VBT خستەخوارەوە))) (SENT .)),identical
+945,(S (NP-SUB (NN-DE-PL کوردەکان)) (VP (PP (IN بە) (NP (NN-TA درێژایی) (NN مێژوو))) (VP (PP (IN لە) (NP (NN ناوچە) (NP (NP-DT (NN-DE-PL-TA شاخاوییەکانی)) (NP (NN-TA باشووری) (NP (NN-TA دەریاچەی) (NP-C (NNP وان) (CC و) (NNP ورمێ))))))) (VP (VBI-PRPB ژیاون)))) (SENT .)),identical
+2536,(S (NP-SUB (NN-TA پەیمانی) (NNP سێڤر)) (VP (PP (IN لە) (NP (NN-TA ساڵی) (NUM-PX ١٩٢٠دا))) (VP (NP (NN-TA مافی) (NN دەوڵەتی)) (VP (PP (IN بە) (NP (NN-TA گەلی) (NN کورد))) (VBT بەخشیبوو)))) (SENT .)),identical
+1385,(S (Sc (SR (NP-EMP (EMP )) (VP (NP (NN-TA هیوای) (PP (IN بە) (NP (NN-TA دیداری) (NN دۆست)))) (VP (VBI-PRPB نامێنێت)))) (SL-CC (CC و) (SL (NP-SUB (NN ژیانیش)) (VP (NN-TA مانای) (VP (VBI-PRPB تێدانامینێت))))) (SENT .))),A1
+557,(S (NP-EMP (EMP )) (VP (NP (AVP (JJ چۆن)) (NP-D (NN-DE-PRPB یارییەکەتان))) (VBT بردەوە)) (SENT ؟)),A1
+1396,(S (NP-SUB (INF-TA نوێکردنەوەی) (NP (NN شیعر))) (VP (PP (IN بە) (NP (NP-D (NN-INDE شێوەیەکی)) (JJ دیار))) (VP (PP (IN لە) (NP (NP-D (NN-DE-PL سییەکانی)) (NP (NN-TA سەدەی) (CNUM بیستەمدا)))) (VBI گەڵاڵەبووە))) (SENT .)),identical
+1310,(S (Sc (SR (NP-SUB (NN بابا) (NNP تاهیر)) (VP (NP (CNUM هەشتا) (NP (NN-PRPB چوارینی))) (VBT نوسیوە)) (COMMA ،)) (SL-CC (CC بەڵام) (SL (NP-SUB (NN-TA نزیکەی) (NP (CNUM (CNUM پێنج) (CNUM سەد)) (NN چوارین))) (VP (PP (IN بە) (NP (NN-TA ناوی) (PRPS ئەوەوە))) (VBT بڵاوکراوەتەوە)))) (SENT .))),identical
+1601,(S (NP-SUB (AVP (JJ چەند)) (NP (NP-D (NN-INDE فڕۆکەخانەیەکی)) (NP (NNP فەرەنسا)))) (VP (NP-D (NN-DE-PRPB گەشتەکانیان)) (VP (VBT ڕاگرت))) (SENT .)),identical
+2478,(S (NP-SUB (NP-D (NN-DE باخەوانە)) (AVP (JJ ماندووەکە))) (VP (NP (NP-D (NN-DE-PL گوڵە)) (AVP (JJ-PRPB گەشەکانی))) (VP (PP (IN لە) (NP-D (NN-DE-PX باخەکەدا))) (VP (PP (PP (IN بە) (NN جوانی)) (CC و) (PP (IN بە) (NN دڵسۆزی))) (VBT ڕواند)))) (SENT .)),A1
+2306,(S (Sc (SR (NP-SUB (AVP (JJD ئەو)) (NP-D (NN-DE کچەی))) (VP (CC کە) (VP (ADVP (RB-PRPB باشی)) (VBT دەخوێند))) (COMMA ،)) (SL (NP-SUB (ADVP (RB ئەمڕۆ)) (EMP)) (VP (NP (NN-TA خەڵاتی) (CNUM یەکەمی)) (VBT وەرگرت)))) (SENT .)),B
+2467,(S (Sc (SR (NP-SUB (AVP (JJ ئەو)) (NP-D (NN-DE ڕۆمانەی))) (VP (CC کە) (VP (NP (IN-PRPB بۆت)) (VBT-PRPB ناردبووم)))) (COMMA ،) (SL (NP-EMP (EMP )) (VP (ADVP (RB زۆر)) (VP (NP (NN-PRPB کاریگەریی)) (VP (ADVP (RB لەسەر) (NP (INF-PRPB بیرکردنەوەم))) (VBT هەبوو)))))) (SENT .)),A1
+2154,(S (Sc (SR-CC (CC کە) (SR (NP-EMP (EMP )) (VP (VBT-PRPB بانگدرا)) (COMMA ،))) (SL (NP-SUB (PRPD-PRPB هەمووان)) (VP (VP (VBI-PRPB چوون)) (PP (IN بۆ) (NP-D (NN-DE مزگەوتەکە)))))) (SENT .)),A1
+1804,(S (NP-SUB (PRPS ئێمە)) (VP (PP (IN لە) (NP (NN-TA پرۆژەی) (NP (NN-TA هەژماری) (PRPS مندا)))) (VP (NP (NP (AVP (JJ هیچ)) (NP-D (NN-INDE گرێبەستێکی))) (AVP-C (JJ نهێنی) (CC و) (JJ-PRPB شاراوەمان))) (VP (VBT-PRPB پێئیمزاناکرێت)))) (SENT .)),A1
+1365,(S (NP-SUB (NNP هەژار)) (VP (NP (NP-D (NN-INDE پەیکەرێکی)) (JJ-PRPB جوانی)) (VP (PP (IN لە) (NNP ئەڵمانیا)) (VBT ئامادەکرد))) (SENT .)),A1
+2929,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (INF-TA بەکارهێنانی) (NP (NN مۆبایل) (PP (IN لە) (NP (NN-TA کاتی) (NN-PX لێخوڕیندا))))) (COMMA ،) (VP (NN-TA هۆکاری) (VP (NN-TA سەرەکیی) (NN-VBE ڕووداوە))))) (SENT .)),A1
+648,(S (Sc (SL (NP-SUB (NNP شادان)) (VP (VP (VBI چوو)) (PP (IN بۆ) (NN زانکۆ)))) (SR-CC (CC و) (SR (NP-SUB (NNP کەژاڵ)) (VP (VP (VBI چوو)) (PP (IN بۆ) (NN پەیمانگا))))) (SENT .))),A1
+2841,(S (Sc (SR (NP-EMP (EMP )) (VP (VBT-PRPB زانراوە)))) (SL-CC (CC کە) (SL (NP-SUB (NN-TA تیشکی) (NN خۆر)) (COMMA ،) (VP (NP-D (NN-INDE سەرچاوەیەکی)) (VP (VP (AVP (JJ بێپایانی)) (VP (NN-VBE وزەیە))) (PP (IN بۆ) (NP (INF-TA پەرەپێدانی) (NN کشتوکاڵ)))))))) (SENT .)),A1
+634,(S (NP-SUB (CNUM سەد) (NP (NN پارچە) (NN زەوی))) (VP (PP (IN بە) (NP (NN سەر) (NN-PX مامۆستایاندا))) (VBT دابەشکرا)) (SENT .)),A1
+1393,(S (NP-EMP (EMP )) (VP (PP (IN بە) (NP (NN-TA دوای) (NP (NN-TA داڕشتنی) (AVP (JJ ئاڵۆزدا))))) (VBI نەگەڕاوە)) (SENT .)),identical
+1109,(S (Sc (SR (NP-SUB (NN-PL وڵاتان)) (VP (NP (NN بیر)) (PP (IN لە) (PRPM ئەوە)) (VP (VBT-PRPB دەکەنەوە)))) (SL (NP-SUB (AVP (JJD ئەو)) (NP (NN-DE گرفتە))) (VP (VBT-PRPB چارەبکەن))) (SENT .))),B
+2190,(S (Sc (SR (NP-EMP (EMP )) (VP (PP (IN نە)) (VP (NP (NN-PRPB تەلەفۆنی)) (VP (PP (IN بۆ) (PRPS-PRPB کردم)))))) (COMMA ،)) (SL (NP-EMP (EMP )) (VP (PP (IN نە)) (VP (NP (NN-PRPB نامەی)) (VP (PP (IN بۆ) (VBT-PRPB ناردم)))))) (SENT .)),identical
+1302,(S (NP-SUB (NNP قانیع)) (VP (PP (IN لە) (NP (NN خزمەت) (NP (NN-TA مەلای) (AVP (JJ گەورەدا))))) (VP (PP (IN لە) (NP (NNP کۆیە))) (VP (VBT-PRPB خوێندویەتی)))) (SENT .)),identical
+1441,(S (NP-SUB (PRPS ئەو)) (VP (NP (NN-TA وێنەی) (NP (NN-PL ڕەنجخۆران))) (VP (VBT-PRPB دەکێشێت))) (SENT .)),identical
+558,(S (NP-EMP (EMP )) (VP (NP-D (NN-INDE چیرۆکێک)) (VP (PP (IN بۆ) (PRPS من)) (VP (VP (VBT-PRPB بخوێنەوە)) (NP-C (CC یان) (NP-D (NN-INDE ڕۆمانێک)))))) (SENT .)),A1
+2914,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-SUB (NP-D (NN-DE-PL سیستمە)) (AVP (JJ پەروەردەییەکان))) (VP (VBT-PRPB نوێنەکرێنەوە)))) (COMMA ،)) (SL (NP-SUB (NN-PL-TA nەوەی) (AVP (JJ نوێ))) (VP (PP (IN لەگەڵ) (NN سەردەم)) (VBI-PRPB ناگونجێن)))) (SENT .)),A1
+878,(S (NP-SUB (PP (IN لە) (CNUM دەدا)) (NP (CNUM نۆی) (NP (NN-PL خوێندکاران)))) (VP (PP (IN لە) (NP-D (NN-DE تاقیکردنەوەکە))) (VP (VBT-PRPB بەشداریدەکەن))) (SENT .)),A1
+460,(S (NP-SUB (NN پێشمەرگە)) (VP (PP (IN بە) (INF قوربانیدان)) (VP (NP (NNP-PRPB کوردستانی)) (VBT ڕزگارکرد))) (SENT .)),A1
+70,(S (NP-SUB (PRPS ئەوان)) (VP (NP (NN-DE-PB دارەکەیان)) (VBT چاند)) (SENT .)),A1
+1488,(S (NP-SUB (NN شێخ) (NNP رەزا)) (VP (PP (IN لە) (NP (NN-TA مزگەوتی) (NP (NN شێخ) (NP (NNP-TA عەبدولقادری) (NNP گەیلانی))))) (VBT نێژراوە)) (SENT .)),identical
+927,(S (NP-SUB (NN-TA مرۆڤی) (AVP (JJ زانا))) (VP (VBT-PRPB خزمەتدەکات)) (SENT .)),identical
+2675,(S (Sc (SR (NP-EMP (EMP )) (VP (CC یان) (VP (AUXV دەبێت) (VP (NP (NP-D (NN-DE-PL مەرجە)) (AVP (JJ یاساییەکان))) (VBT-PRPB جێبەجێبکەیت)))))) (COMMA ،) (SL-CC (CC یان) (SL (NP-SUB (NN-DE-PRPB مۆڵەتەکەت)) (VP (VBI-PRPB هەڵدەوەشێتەوە)))) (SENT .)),A1
+1784,(S (NP-SUB (NNP کارگرووپ)) (VP (NP (NN-TA مۆڵەتی) (NP (INF-PRPB پەرەپێدانی))) (VP (PP (IN لە) (NP (CNUM دوو) (NP (NN-TA کێڵگەی) (NP (NN-TA نەوتیی) (AVP (JJ نوێ)))))) (VP (PP (IN لە) (NNP عێراق)) (VBT وەرگرت)))) (SENT .)),A1
+627,(S (NP-SUB (CNUM چوار سێ) (NN کەس)) (VP (VBI-PRPB هاتن)) (SENT .)),A1
+1902,(S (NP-SUB (NNP دانا)) (VP (NP-D (NN-INDE-PRPB سێوێکی)) (VP (VBT خوارد))) (SENT .)),identical
+1003,(S (Sc (SR (NP-SUB (NN-TA نامەی) (PRPS تۆ)) (VP (VBI هاتووە)) (COMMA ،)) (SL (NP-SUB (PRPP هیی)) (VP (NP (PRPS ئەو)) (VBI نەهاتووە))) (SENT .))),identical
+2339,(S (NP-SUB (NP-D (NN-DE باخەوانە)) (AVP (JJ شارەزاکە))) (VP (NP (AVP (JJ هەموو)) (NP (NP-D (NN-DE-PL درەختە)) (JJ-PRPB وشکبووەکانی))) (VP (PP (IN بە) (NN تەور)) (VBT بڕییەوە))) (SENT .)),identical
+2924,(S (Sc (SR (NP-SUB (AVP (JJD ئەو)) (NP (NN-DE کچەی))) (VP (CC کە) (VP (PP (IN لە) (NP-D (NN-DE-PX باڵکۆنەکەدا))) (VBI کەوتەخوارەوە)))) (COMMA ،)) (SL (NP-SUB (ADVP (RB ئێستا)) (EMP)) (VP (IN لە) (ADVP (RB لەژێر) (NP (NN-TA چاودێری) (NP (NN-PX پزیشکدایە)))))) (SENT .)),B
+714,(S (NP-SUB (NNP کاروان)) (VP (PP (IN لەگەڵ) (PRPT کێ)) (VP (VP (VBI چوو)) (PP (IN بۆ) (NN سەیران)))) (SENT ؟)),identical
+455,(S (NP-SUB (NN-DE پیاوەکە)) (VP (NP (NN-PRPB دەرگاکەی)) (VP (ADVP (RB توند)) (VP (VBT پێوەدا)))) (SENT .)),identical
+1615,(S (Sc (SR (NP-SUB (NP (NP-D (NN-DE-PL تۆڕە)) (NNP-TA کۆمەڵایەتییەکانی)) (NP-C (NNP فەیسبووک) (CC و) (NNP ئینستا))) (VP (ADVP (RB ئێستا)) (VP (JJ-VBE چاڵاکە)))) (SL-CC (CC و) (SL (NP-SUB (NN-PL بەکارهێنەران)) (VP (VP (VBT-PRPB دەتوانن)) (SP (NP-D (NN-DE-PLPB هەژمارەکانییان)) (VP (VBT-PRPB بەکاربهێنن)))))) (SENT .))),A1
+1240,(S (NP-SUB (PRPM ئەمانە)) (VP (ADVP (RB چالاکانە)) (VP (VBI-PRPB کاردەکەن))) (SENT .)),A1
+1098,(S (NP-SUB (NN هەور)) (VP (VP (ADVP (RB لەناکاو)) (VP (VBT-PRPB کردی))) (PP (IN بە) (NP-C (NP (NN هەورە تریشقە)) (CC و) (NP (NN-TA لێزمەی) (NN باران))))) (SENT .)),identical
+2393,(S (Sc (SR (NP-SUB (AVP (JJ ئەو)) (NP-D (NN-DE ڕۆمانەی))) (VP (NP (IN-PRPB بۆت)) (VBT-PRPB ناردبووم))) (COMMA ،)) (SL (NP-SUB (EMP )) (VP (ADVP (RB زۆر)) (VP (NP (NN-PRPB کاریگەریی)) (VBT هەبوو)))) (SENT .)),A1
+2793,(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN خۆر)) (VP (VBI هەڵدێت)))) (COMMA ،)) (SL (NP-SUB (NN ژیان)) (VP (VP (VBI-PRPB دەگەڕێتەوە)) (PP (IN بۆ) (NP (NN ناو) (NP-C (NN کوچە) (CC و) (NP-D (NN-DE-PL کۆڵانەکان))))))) (SENT .)),identical
+2098,(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NNP شێرکۆ) (NNP بێکەس)) (VP (NP-D (NN-DE-PLPB شیعرەکانی)) (VBT دەخوێندەوە)) (COMMA ،))) (SL (NP-SUB (AVP (JJ هەموو)) (NP-D (NN-DE-PL گوێگرەکان))) (VP (AVP (JJ بێدەنگ)) (VP (VBE-PRPB دەبوون))))) (SENT .)),identical
+962,(S (NP-SUB (NN-TA منداڵی) (AVP (JJ نابینا))) (VP (NN-TA شایانی) (VP (INF-VBE یارمەتیدانە))) (SENT .)),A1
+591,(S (NP-EMP (EMP )) (VP (NP (INF-PRPB خوێندنم)) (VBT تەواوکردووە)) (SENT .)),identical
+2137,(S (NP-SUB (NNP مباپێ)) (VP (PP (IN بە) (NN فەرمی)) (VP (NP (NN گرێبەستی)) (VP (PP (IN بۆ) (NP (CNUM پێنج) (NN وەرز))) (VP (PP (IN لەگەڵ) (NNP ڕیاڵ مەدرید)) (VBT ئیمزاکرد))))) (SENT .)),identical
+1100,(S (NP-SUB (NNP هەولێر)) (VP (PP (IN بە) (NP-D (NN-INDE یەکێک))) (PP (IN لە) (NP (AVP (JJS کۆنترین)) (NP (NP-D (NN-DE-PL شارەکانی)) (NN جیهان)))) (VP (VBT-PRPB دادەنرێت))) (SENT .)),B
+1231,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-EMP (EMP )) (VP (VBI-PRPB یەکبگرین)) (COMMA ،))) (SL (NP-EMP (EMP )) (VP (VBI-PRPB سەردەکەوین))) (SENT .))),identical
+1468,(S (NP-SUB (NN وتار)) (VP (NP (NP (NN پێشەکی)) (NP-C (CC و) (NP-C (NP (AVP (JJ چەند)) (NP-D (NN-INDE پەرەگرافێک))) (CC و) (NP (NN ئەنجام))))) (VP (VBI-PRPB پێکدێت))) (SENT .)),A1
+2359,(S (Sc (SR (NP-SUB (NP-D (NN-INDE کاتێک)) (NNP ئازاد)) (VP (VBI هاتەوە) (NP (NN-PX ماڵەوە))) (COMMA ،)) (SL (NP-SUB (PRPD-PRPB هەموومان)) (VP (NN-TA خەریکی) (VP (NP (NN نانخواردن)) (VBE-PRPB بووین))))) (SENT .)),identical
+1637,(S (Sc (SR (NP-SUB (AVP (JJD ئەو)) (NP-D (NN-DE قوتابییەی))) (VP (CC کە) (VP (ADVP (RB-PRPB باشی)) (VBT دەخوێند))) (COMMA ،)) (SL (VP (ADVP (RB بەیەکەم)) (VP (VBI دەرچوو)))) (SENT .))),B
+903,(S (NP-SUB (NN-TA ماسیی) (AVP (JJ گەورە))) (VP (PP (IN لە) (NN-PX تاڤگەدا)) (VP (VBT-PRPB ناگیرێت))) (SENT .)),A1
+17,(S (NP (CNUM دوو) (NN-DE خۆشەویستەکە)) (VP (NP (NN-PRPB زەواجیان)) (VP (VBT کرد))) (SENT .)),identical
+2304,(S (Sc (SR-CC (CC کە) (SR (NP-EMP (EMP )) (VP (VBT-PRPB بانگدرا)) (COMMA ،))) (SL (NP-SUB (AVP (JJ هەموو)) (NP-D (NN-DE خەڵکەکە))) (VP (PP (IN بەرەو) (NP-D (NN-DE مزگەوتەکە))) (VBI-PRPB ڕۆیشتن)))) (SENT .)),A1
+821,(S (NP-EMP (EMP )) (VP (NP-D (NN-DE-PRPB گورگەکەتان)) (VP (VBT گرت))) (SENT .)),identical
+1099,(S (NP-SUB (NN-TA هەوری) (AVP (JJ ڕەش))) (VP (AVP (JJ سەرتاپا)) (VP (NP-DT (NN-TA ئاسمانی) (NP-D (NN-DE-PRPB ناوچەکەی))) (VP (VBT داپۆشیبوو)))) (SENT .)),B
+2814,(S (Sc (SR-CC (CC ئەگەر) (SR (NP-EMP (EMP )) (VP (NP (NN وەرزش)) (VBT-PRPB بکەیت)))) (COMMA ،)) (SL (NP-SUB (NN-PRPB لەشولارت)) (VP (AVP-C (JJ ڕێک) (CC و) (JJ تەندروست)) (VBE-PRPB دەبێت))) (SENT .)),A1
+39,(S (NP (NN بزن)) (VP (NP (NN-INDE ئاژەڵێکی)) (VP (JJ ماڵیە -VBE))) (SENT .)),identical
+2760,(S (Sc (SR (NP-SUB (AVP (JJD ئەو)) (NP-D (NN-DE کەسەی))) (VP (CC کە) (VP (PP (IN لە) (NP (NN-TA بواری) (NP (NN-TA زیرەکیی) (AVP (NN-PX دەستکرددا))))) (VBT-PRPB کاردەکات)))) (COMMA ،)) (SL (NP-SUB (EMP)) (VP (NP (NP-D (NN-INDE داهاتوویەکی)) (AVP (JJ ڕوونی))) (VBT هەیە))) (SENT .)),B
+497,(S (NP-SUB (NN-DE ترێ)) (VP (VBI پێگەیشت)) (SENT .)),identical
+2784,(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN زستان)) (VP (VBI دێت)))) (COMMA ،)) (SL (NP-SUB (NN بەفر)) (VP (AVP (JJ سەرتاپا)) (VP (NP-D (NN-DE-PL-TA چیاکانی) (NNP کوردستان)) (VP (AVP (JJ سپی)) (VBT-PRPB دەکات))))) (SENT .)),identical
+1957,(S (NP-EMP (EMP )) (VP (NP (NN-PRPB دەموچاوتان)) (VP (PP (IN بە) (NP-C (NN ئاو) (CC و) (NN سابوون))) (VP (VBT-PRPB بشۆن)))) (SENT .)),A1
+55,(S (NP (NNP قادر)) (VP (NP (NN-PRPB دەستی)) (VP (VBT شوست))) (SENT .)),A1
+1953,(S (NP-EMP (EMP )) (VP (NP (CNUM دوو) (NP (NN-PRPB کتێبمان))) (VBT کڕی)) (SENT .)),identical
+2479,(S (Sc (SR-CC (CC کە) (SR (NP-SUB (NN شەو)) (VP (VBI داهات))))) (COMMA ،) (SL (NP-SUB (NN-DE-PL باڵندەکان)) (VP (PP (IN لە) (NP (NN ناو) (NP-D (NN-DE-PL-PRPB-PX هێلانەکانیاندا)))) (VP (PP (IN بە) (NNP بێدەنگی)) (VP (AVP (JJ بێدەنگ)) (VBE بوون))))) (SENT .)),A1
+1955,(S (NP-EMP (EMP )) (VP (NP (NN ڕۆژی) (NP-D (NN-DE-PRPB تاقیکردنەوەم))) (VBT بیرخستەوە)) (SENT .)),identical
+46,(S (NP (PRPS من)) (VP (NP (INF-PRPB خواردنم)) (VP (PP (IN بۆ) (NN-DE جوتیارەکە)) (VBT هێنا))) (SENT .)),identical
+223,(S (NP-SUB (PRPS تۆ)) (VP (PP (IN لە) (NNP کەنەداوە)) (VP (VBI-PRPB هاتی))) (SENT .)),A1
+49,(S (NP (PRPS ئەو)) (VP (NP (NN-PRPB سەرینی)) (VP (PP (IN بۆ) (PRPS من)) (VBT هێنا))) (SENT .)),A1
+1229,(S (NP-SUB (NN-TA قەڵای) (NNP هەولێر)) (VP (NP (NN-TA خاوه‌نى) (NP (CNUM دوو) (NP (NN-TA ده‌روازه‌ى) (AVP (JJ سه‌ره‌كى))))) (VP (PRPB-VBE بووه))) (SENT .)),A1
+2835,(S (NP-SUB (INF-TA کەمبوونەوەی) (NP (NN-TA ئاوی) (NP (NN-DE-PL-TA ڕووبارەکانی) (NP-C (NNP فورات) (CC و) (NNP دیجلە))))) (COMMA ،) (VP (NP (NN-TA کاریگەریی) (AVP (JJ نەرێنی))) (VP (ADVP (RB لەسەر) (NP (NN-TA ئاسایشی) (NN خۆراک))) (VBT دروستکردووە))) (SENT .)),identical
+1124,(S (NP-SUB (UH ئاخ) (EMP)) (VP (VP (VP (PP (IN نە) (NN-PRPB سەرمان)) (VBI ما)) (COMMA ،)) (PP (IN نە) (NN ماڵ))) (SENT !)),B
+1896,(S (NP-SUB (NN-DE-PL ڕاوکەران)) (VP (PP (IN لە) (NN-PL ڕوباران)) (VP (NP (NN-PL ماسییان)) (VP (VBT-PRPB دەگرن)))) (SENT .)),identical
+622,(S (NP-SUB (NNP سۆران)) (VP (VBI مردووە)) (SENT .)),A1
+826,(S (NP-SUB (NN-TA گوڵی) (NP-C (NN نێرگز) (CC و) (NN شلێر))) (VP (NP (AVP (JJD ئەو)) (NP-D (NN-DE-PRPB ناوەیان))) (VBT خەمڵاندبوو)) (SENT .)),B
+1755,(S (Sc (SR (NP-SUB (NN-TA سەرۆکی) (NP (NN-TA یانەی) (NNP بارسێلۆنا))) (VP (NN-VBE پێیوایە)) (COMMA ،)) (SL (VP (NP (NN-PRPB توانایان)) (VBT هەیە))) (SENT .))),A1
+273,(S (NP-SUB (PRPD کابرا)) (VP (ADVP (RB نیوەڕۆ)) (VP (PP (IN بۆ) (NN گوند)) (VP (VBI-PRPB دەڕاوت)))) (SENT .)),identical
+2167,(S (NP-SUB (NN-DE باخەوانەکە)) (VP (NP (NP-D (NN-DE-PL گوڵە)) (AVP (JJ-PRPB گەشەکانی))) (VP (PP (IN بۆ) (NN دیاری)) (VBT کڕی))) (SENT .)),identical
+1587,(S (NP-EMP (EMP )) (VP (PP (IN بە) (NP (PRPS-PRPB منی))) (VP (VBT دا) (NP-D (NN-DE کتێبەکە)))) (SENT .)),identical
+2957,(S (Sc (SR (NP-EMP (EMP)) (VP (VBT نازانرێت)))) (SL (NP-SUB (ADVP (RB کەی)) (NP (NN-TA پرۆسەی) (NP (INF-TA چاککردنەوەی) (NP (NN-DE-PL جادەکان))))) (VP (VBT-PRPB دەستپێدەکات))) (SENT .)),B
